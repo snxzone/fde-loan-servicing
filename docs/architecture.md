@@ -1,65 +1,36 @@
-# Architecture and trade-offs
+# Architecture
 
-Fastify serves the React desk, Swagger and authenticated servicing routes. The borrower’s signed HTTP-only cookie selects a PostgreSQL conversation. The browser sends a question or confirms an existing action. The server derives ownership from the session on every lookup. The synthetic persona selector lets a reviewer exercise both sides of the ownership check.
+The local Docker setup is exposed through a Cloudflare Tunnel. Text and live voice share one Node.js app backed by PostgreSQL.
 
-| Operation | Source of truth | What the borrower receives |
-| --- | --- | --- |
-| Explain the EMI | Previous and current loan schedules plus the recorded rate event | Difference in paise, both schedule references and the cause if known |
-| Explain the borrower's options | Current loan, effective loan clauses and the borrower's six-month loan ledger | Current instalment, verified repayment terms and any eligible failed payment, with a source for each |
-| Estimate a prepayment | Posted principal, regular EMI, remaining term and effective fee policy | Current estimate with fee, savings, remaining payments and evidence |
-| Dispute a loan payment | Owned failed payment in the six-month interval | Preview of amount and ledger status, then a receipt after explicit confirmation |
-| Dispute a card charge | Owned posted card charge and card policy | Card-specific preview followed by the same case and receipt contract |
+```mermaid
+flowchart LR
+    UI["React chat"]
+    API["Node.js / Fastify"]
+    AI["OpenAI"]
+    SYS["Mock enterprise systems"]
+    DB[("PostgreSQL")]
+    UI <-->|Chat and results| API
+    UI <-->|Live audio via WebRTC| AI
+    API <-->|Intent and voice control| AI
+    API <-->|Private HTTP| SYS
+    SYS <--> DB
+    API <-->|Sessions and actions| DB
+```
 
-The loan-options read fetches the current schedule, effective policy clauses and recent loan payments in parallel. Each account lookup uses the borrower from the signed session. If Policy is offline, the answer can still report the verified instalment and explain which terms it could not check. If Loans is offline, the assistant withholds personal eligibility. The displayed source IDs make those choices inspectable. [Loan options](../server/account-answers.ts)
+<a name="problem-c-integrations"></a>
 
-## Problem D in the interview
+The five mock systems cover customer profiles and history (CRM), loan schedules (Loans), ledger entries (Payments), published rules (Policy), and case filing and escalation (Service Operations).
 
-The reusable capability opens a case from reviewed evidence. The loan rule selects a failed instalment and the card rule selects a posted charge. Each supplies its own payment, policy version and reason. From review onward, both use the same payment snapshot, read-back, explicit confirmation, fresh evidence check, case write and receipt. PostgreSQL records the case and audit entry together. If the reply is lost, retrying the action recovers its original receipt. [Confirmation](../server/servicing.ts) · [Case transaction](../server/store.ts)
+## Key decisions
 
-1. Start a new chat as Asha. Type “Dispute PAY-804”. Show the failed ₹8,400 instalment and its policy. Confirm on screen and keep the case number.
-2. In the same chat, connect voice and say “Dispute card two four five”. Show the posted ₹2,450 Market Lane Books charge and its different policy. Say “I confirm”, then say it again. The second confirmation refers to the same card case.
-3. Ask for your interaction history and point out one opening for each payment in this run. In **View request trace**, expand both confirmation requests. Each checked payments and policy and committed through the same case service. [Recorded concurrent confirmation test](performance/actions.json)
+- The signed session identifies the borrower for every account lookup. Switching from Asha to Dev changes which records the assistant can see.
+- Node calculates money in integer paise and cites the records behind each answer. If a rate change is missing, it reports the EMI difference and leaves the cause open.
+- Common questions skip the model call. Ambiguous wording goes to the model, and independent lookups run in parallel. The app caches versioned policies and reads the current balance for each new estimate.
+- Loan and card disputes share one workflow. After explicit confirmation, it rechecks the payment and policy, then saves the case and audit entry together. Retrying a lost reply returns the original case number.
+- Each turn has a trace across the model, integrations and database. Browser tests also measure when the answer appears and when the borrower first hears it.
 
-## Problem C integrations
+## Trade-offs
 
-All five systems run behind private HTTP routes in `server/enterprise.ts`. PostgreSQL holds the synthetic records. The servicing engine calls these routes for both text and voice.
-
-| System in the assignment | Implemented scope | How to exercise it |
-| --- | --- | --- |
-| Customer CRM | `GET /crm` reads the signed-in borrower's profile, synthetic email, phone and mailing address. The history view returns their ten most recent dated interactions across chats, including prior support calls and text or voice servicing activity. | Ask “What email do you have for me?” and “Show my interaction history.” Switch borrowers to see a different profile and timeline. |
-| Loan Management | `GET /loans` returns the owned loan’s posted principal, interest rate, current and previous instalment and available rate-change evidence. | Ask “Why did my EMI increase?” |
-| Payments | `GET /payments` returns the borrower’s dated loan or card ledger entries in the six-month window, including amount, description and status. | Ask “Show my failed payments.” |
-| Policy Knowledge | `GET /policy` selects the effective policy version. The knowledge view reads its published clauses. Amount-based quotes use the fee from the same version. | Ask “Tell me company policies,” then “What about the card one?” Try an unpublished insurance rule or the `policy-offline` fault to hear the difference. |
-| Service Operations | `POST /cases` opens the reviewed dispute. `GET /cases` looks up an owned case. After a separate review and confirmation, `POST /cases/escalate` updates its status to Escalated and records the channel and time. Both loan and card disputes use these operations. | File a dispute, ask “Escalate my dispute,” then say “I confirm.” In a new chat, use the case number on the receipt. |
-
-The CRM timeline combines short servicing summaries with committed case events. Opening and escalation each appear once even when a caller retries. Viewing the timeline doesn’t add another entry. Escalation binds the confirmation to the selected case and conversation. The service locks the case and records the state change and audit event in one PostgreSQL transaction. If the reply times out, the assistant reads the case back before reporting success. A supervisor handoff is represented by the case status in this mock.
-
-An intelligible voice question can arrive without a provider delegation. After speech settles the server runs the lookup once, attaches the spoken words to the result, and forwards the verified reply to chat and voice. A new microphone sound pauses a pending read briefly. Recognized new words can supersede it. Silence and nonverbal noise leave the read intact. The chat uses audio offsets to keep a later question visible when an earlier answer arrives.
-
-When a handoff ends on an unfinished phrase such as “what if I prepay”, the controller gives the amount a short, bounded window to arrive. A standalone “prepayment” still asks for an amount. The quote parser accepts rupee adjectives such as “fifty thousand-rupee prepayment” and retains its checks for ambiguous amounts and numeric ranges.
-
-The conversation trace labels ordinary provider handoffs `voice.turn.delegated` and recovered transcripts `voice.turn.settled`. A policy question also shows `query.policy` and the private HTTP call under `enterprise.policy`. These spans record duration and outcome.
-
-Text and live voice share an ordered plan of account questions. Each read uses the borrower’s own account and returns its answer with its supporting records. Independent reads run concurrently, and reads of a shared loan schedule use the same in-flight result for that turn. Each answered part can carry a pair of comparable values or dated ledger rows alongside its text. Interest bars use the two totals from the amortization calculation, in integer paise. React renders those values as labelled bars or a table, and both views use the same result already in the browser. If a dependency fails, the other verified parts still reach the borrower. An action continues to use the separate review and confirmation flow.
-
-Clear requests use local routing. For ambiguous language the Responses model identifies the requested reads and quotes the borrower’s words for each. Node validates the selections and calculates amounts. “Prepayment” prompts for the missing amount immediately. The next turn can supply it by voice or text, including after a reconnect. A change of subject closes that follow-up. The complete previous answer and the dated estimate are stored separately for conversational recall. Older estimates need supporting borrower input before the system can reuse them.
-
-Node calculates the money and executes authorized actions. Monthly interest uses integer arithmetic and half-up rounding. The final instalment clears the remaining balance at maturity. A repeat returns the dated quote. A fresh calculation reads the posted balance and resolves the effective policy. The app caches immutable policy bodies by lender, product and version.
-
-The browser sends microphone audio to GPT-Live 1.1 over WebRTC. Node groups timestamped transcript fragments from a control WebSocket and runs the servicing engine on a client delegation. The verified result arrives in chat through server-sent events. The sideband sends the same facts as commentary so GPT-Live can say them naturally. Monetary facts use explicit rupee and paise wording. A browser playback gate checks the microphone against the recent speaker signal so speaker echo does not interrupt the reply or feed back into the model. A short microphone buffer retains the first syllable of genuine interruptions. If a recognized read lacks a delegation, a quiet transcript can still trigger it. The server matches late delegations to the same lookup. [OpenAI client delegation](https://developers.openai.com/api/docs/guides/live-delegation?delegation-mode=client)
-
-PostgreSQL remembers the previous completed servicing question, answer and account topics for each signed conversation. “Okay” keeps that context. During a review it can remind the borrower how to confirm. After an account answer it acknowledges them. “Can you give me the cause?” checks the same borrower’s schedules or payment selection. After a multi-topic answer it asks which part the borrower means. The dated estimate remains available for explicit replay, and the case receipt persists across reconnects.
-
-Each new voice session starts with a short English greeting in the same GPT-Live voice. The microphone stays open so the borrower can speak over the greeting. The greeting creates no borrower turn or CRM entry. [OpenAI voice startup](https://developers.openai.com/api/docs/guides/live-conversations#greet-before-the-caller-speaks)
-
-**Payment read-back.** Both products use the conversation's GPT-Live 1.1 voice preset, `marin`. A separate Live connection renders a short clip from the frozen payment snapshot. The app checks the Live transcript and independently transcribes the recorded audio before releasing it. Both checks compare the description, full reference, amount in integer paise and ledger status. The first play waits for verification. A bounded five-minute cache keeps the verified bytes for the same payment details in the same conversation. Replays during preparation wait on the existing recording. If verification fails, the borrower can review the exact details and confirm in chat. [OpenAI speech playback controls](https://developers.openai.com/api/docs/guides/voice-server-controls#check-speech-before-playback)
-
-The browser compares recent microphone samples with the clip at possible acoustic delays, so amplified playback can be identified as echo. Caller speech stops the clip, invalidates that playback attempt and alerts the voice controller before the new transcript arrives. An audio-only review counts when the verified clip ends. A visual review counts when the full payment summary appears in the foreground viewport. The browser reports the action ID to Fastify for either event. These are delivery signals. The borrower still gives explicit consent separately.
-
-On speech onset the browser identifies which review was presented. The server checks that the confirmation still applies to that action in the signed conversation. If Live transcribes explicit consent and omits the delegation event, the server waits for both a settled transcript and the matching browser end-of-speech signal. A late delegation reuses that turn. Before accepting the case, the executor fetches the current payment and policy and checks them against the reviewed snapshot. Only one request transitions the stored action to accepted. Further confirmations read the existing case. A request to hear the filed payment replays its verified snapshot. [OpenAI transcript and delegation events](https://developers.openai.com/api/docs/guides/live-delegation?delegation-mode=client#react-to-transcript-fragments)
-
-**Failure recovery and reuse.** Five private HTTP contracts model CRM, Loans, Payments, Policy and Service Operations on one loopback listener. A scoped fault can fail CRM, delay a payment, remove a rate event, withhold policy or lose a receipt after commit. Loan and card disputes pass their product-specific selection into the same pending-action and confirmation code. PostgreSQL enforces one case for a borrower and request key. Service Operations commits the case and audit row together. The executor checks the selected payment and policy against the reviewed snapshot before accepting the first confirmation. After an uncertain reply, the caller looks up the key before claiming success.
-
-**Well-Architected decisions.** Two Compose services make a local review repeatable and keep operating cost low. One PostgreSQL pool per process limits open connections while a borrower speaks. Bounded waits, short transactions and borrower-scoped queries protect responsiveness and data access. Traces expose model, adapter, pool checkout, query and commit time. Browser measurements cover rendering and playback. Human review of spoken amounts still matters. [AWS Well-Architected Framework](https://docs.aws.amazon.com/wellarchitected/latest/userguide/waf.html)
-
-**Pilot boundary.** At one turn per active conversation every 20 seconds, 1,000 conversations offer about 50 turns per second. The backend load test exercises that traffic with a local intent parser. A bank pilot would also need a verified provider session quota, customer identity integration, managed database failover, a controller per active live call and a connection budget across Node replicas. Replace the five mock adapters with customer-approved interfaces and agree which source resolves a reported bank debit. Keep operator traces access-controlled and define retention with the customer.
+- One app and five mock integrations keep setup small and make failures easy to reproduce. A bank pilot would need bank sign-in, live integrations and database failover.
+- Checking the spoken payment details adds delay. With a deliberately slow backend, the first verified read-back took about 14 to 16 seconds. The borrower can review the same details on screen and confirm sooner.
+- The load test ran 1,000 staggered conversations at 50 requests per second, with zero backend errors. Simultaneous live voice capacity needs a separate test. [Latency, load and failure-test results](performance/README.md)

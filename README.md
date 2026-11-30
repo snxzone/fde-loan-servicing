@@ -2,7 +2,7 @@
 
 A borrower can investigate an EMI change, compare a prepayment and dispute a failed payment by text or live voice. Card disputes use the same case executor. All account records are synthetic and use 26 November 2026 as the servicing date.
 
-[Architecture and trade-offs](docs/architecture.md) · [Performance results](docs/performance/README.md)
+[Live demo](https://bm1.snxlabs.in/) · [Quickstart](docs/quickstart.md) · [Architecture and trade-offs](docs/architecture.md) · [Performance results](docs/performance/README.md)
 
 ## Run locally
 
