@@ -1,0 +1,41 @@
+{
+  "mode": "voice-policy",
+  "requested": 1,
+  "results": [
+    {
+      "spoken": "Tell me company policies.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "playoutSpanMs": 16360,
+      "transcript": " The published policies say you can prepay part of your loan for a fee of one percent of that prepayment amount. You can dispute a loan payment marked failed in the last six months and dispute a posted card charge from the last six months. Which of those would you like to go into?",
+      "reconnected": false,
+      "customerPrompt": "Tell me company policies",
+      "voiceRoute": "voice.turn.delegated",
+      "firstAudibleMs": 4633
+    },
+    {
+      "spoken": "What about the card one?",
+      "correctCard": true,
+      "spokenVerified": true,
+      "playoutSpanMs": 10621,
+      "transcript": " You can dispute a posted card charge from the last six months. We review the charge with you, and open a case once you confirm. What's the charge you're asking about?",
+      "reconnected": true,
+      "customerPrompt": "What about the card one",
+      "voiceRoute": "voice.turn.delegated",
+      "firstAudibleMs": 3672
+    },
+    {
+      "spoken": "What is the company's pet insurance policy?",
+      "correctCard": true,
+      "spokenVerified": true,
+      "playoutSpanMs": 8041,
+      "transcript": " I couldn't find a published rule for that in the servicing policies I can access. I can help with partial prepayments or payment disputes.",
+      "reconnected": false,
+      "customerPrompt": "What is the company's pet insurance policy",
+      "voiceRoute": "voice.turn.delegated",
+      "firstAudibleMs": 4290,
+      "noiseOnlyCreatedTurn": false,
+      "noiseOnlyProducedAudio": false
+    }
+  ]
+}

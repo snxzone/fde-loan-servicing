@@ -1,0 +1,606 @@
+{
+  "mode": "voice-audit",
+  "borrower": "dev",
+  "requested": 16,
+  "completed": 16,
+  "complete": false,
+  "results": [
+    {
+      "prompt": "Why did my EMI change",
+      "visibleMs": 1250,
+      "firstAudioMs": 2541,
+      "spoken": " Your loan records don’t give a reason for the change, but your EMI went up by forty rupees.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "Why did my E M I change?",
+      "audibleTranscript": "Your loan records don't give a reason for the change, but your EMI went up by 40 rupees.",
+      "borrower": "dev",
+      "reply": [
+        "Your EMI on loan 9127 went up by ₹40.00. The cause still needs verification."
+      ],
+      "tables": [
+        "Previous EMI\tCurrent EMI\n₹8,950.00\t₹8,990.00"
+      ]
+    },
+    {
+      "prompt": "Why did my EMI go up and how much interest could I save if I prepay fifty thousand rupees today",
+      "visibleMs": 1688,
+      "firstAudioMs": 2530,
+      "spoken": " Your loan records don’t give a reason for the change, but your EMI went up by forty rupees. And on fifty thousand rupees, you’d save eight thousand eight hundred seventy rupees and forty-four paise in interest, or eight thousand four hundred seventy rupees and forty-four paise after the five hundred rupee fee.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "Why did my E M I go up and how much interest could I save if I prepay fifty thousand rupees today?",
+      "audibleTranscript": "Your loan records don't give a reason for the change, but your EMI went up by 40 rupees. And on 50,000 rupees, you'd save 8,870 rupees and 44 paise in interest, or 8,470 rupees and 44 paise after the 500 rupee fee.",
+      "borrower": "dev",
+      "reply": [
+        "Your EMI on loan 9127 went up by ₹40.00. The cause still needs verification.",
+        "Prepaying ₹50,000.00 today would save about ₹8,970.44 in interest. After the ₹500.00 prepayment fee, you’d save ₹8,470.44 overall, assuming you keep your current EMI."
+      ],
+      "tables": [
+        "Previous EMI\tCurrent EMI\n₹8,950.00\t₹8,990.00"
+      ]
+    },
+    {
+      "prompt": "Show my failed payments in October",
+      "visibleMs": 1905,
+      "firstAudioMs": 2303,
+      "spoken": " Your payment of four thousand nine hundred ninety rupees is marked failed. Payment reference PAY nine zero one.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "Show my failed payments in October.",
+      "audibleTranscript": "Your payment of 4,990 rupees is marked Failed. Payment Reference PAY901.",
+      "borrower": "dev",
+      "reply": [
+        "I found 1 failed loan payment in October 2026."
+      ],
+      "tables": [
+        "Loan payment history\nDate\tReference\tStatus\tAmount\n4 Oct 2026\tPAY-901\tFailed\t₹4,990.00"
+      ]
+    },
+    {
+      "prompt": "Show my successful payments",
+      "visibleMs": 1656,
+      "firstAudioMs": 2740,
+      "spoken": " I found no matching posted loan payments in the last six months.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "Show my successful payments.",
+      "audibleTranscript": "I found no matching posted loan payments in the last six months.",
+      "borrower": "dev",
+      "reply": [
+        "I found no matching posted loan payments in the last six months."
+      ]
+    },
+    {
+      "prompt": "If I prepay twenty thousand rupees every month, how much interest would I save",
+      "visibleMs": 1761,
+      "firstAudioMs": 2586,
+      "spoken": " My estimate covers a single prepayment today. To compare that with your current schedule, how much would you pay just one time?",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "If I prepay twenty thousand rupees every month, how much interest would I save?",
+      "audibleTranscript": "My estimate covers a single prepayment today. To compare that with your current schedule, how much would you pay just one time?",
+      "borrower": "dev",
+      "reply": [
+        "My estimate covers a single prepayment today. To compare that with your current schedule, how much would you pay just once?"
+      ]
+    },
+    {
+      "prompt": "Can I prepay five thousand yen",
+      "visibleMs": 1982,
+      "firstAudioMs": 2913,
+      "spoken": " I can estimate a prepayment in Indian rupees. What amount in INR would you like to compare as a single payment today?",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "Can I prepay five thousand yen?",
+      "audibleTranscript": "I can estimate a prepayment in Indian rupees. What amount in INR would you like to compare as a single payment today?",
+      "borrower": "dev",
+      "reply": [
+        "I can estimate a prepayment in Indian rupees. What amount in INR would you like to compare as a single payment today?"
+      ]
+    },
+    {
+      "prompt": "I want to dispute my failed loan payment.",
+      "correctCard": true,
+      "audibleTranscript": "Loan installment. Reference PAY901. Amount 4,990 rupees. Status FAILED.",
+      "spokenVerified": true,
+      "verifiedReadbackPlayed": true,
+      "handoffSuppressed": true,
+      "providerHandoffsDropped": 1,
+      "recoveredFromTranscript": true,
+      "borrower": "dev",
+      "reply": [
+        "PAY-901 · Loan instalment · ₹4,990.00 · ledger status failed. Borrower disputes a failed payment. Any bank debit still needs verification. Confirm to open a servicing case."
+      ]
+    },
+    {
+      "prompt": "What if I prepay twenty thousand rupees today",
+      "visibleMs": 1683,
+      "firstAudioMs": 2999,
+      "spoken": " You’d save about three thousand seven hundred eighty-one rupees and four paise after the two hundred rupee fee if you prepay twenty thousand rupees today. You’d have twenty-one payments left.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "What if I prepay twenty thousand rupees today?",
+      "audibleTranscript": "You'd save about 3,781 rupees and 4 paise after the 200 rupee fee if you prepay 20,000 rupees today. You'd have 21 payments left.",
+      "borrower": "dev",
+      "reply": [
+        "As of 2026-11-26, prepaying ₹20,000.00 on loan 9127 leaves 21 payments at your current EMI. Gross interest saved ₹3,981.04, fee ₹200.00, estimated net saving ₹3,781.04."
+      ]
+    },
+    {
+      "prompt": "I confirm",
+      "visibleMs": 2052,
+      "firstAudioMs": 3044,
+      "spoken": " What would you like to confirm? If you meant the earlier dispute for payment reference PAY nine zero one, just ask me to review that payment again.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "I confirm.",
+      "audibleTranscript": "What would you like to confirm? If you meant the earlier dispute for payment reference PAY901, just ask me to review that payment again.",
+      "borrower": "dev",
+      "reply": [
+        "What would you like to confirm? If you mean the earlier dispute for PAY-901, ask me to review that payment again."
+      ]
+    },
+    {
+      "prompt": "I want to dispute my failed loan payment.",
+      "correctCard": true,
+      "audibleTranscript": "Loan installment. Reference PAY901. Amount 4,990 rupees. Status FAILED.",
+      "spokenVerified": true,
+      "verifiedReadbackPlayed": true,
+      "borrower": "dev",
+      "reply": [
+        "PAY-901 · Loan instalment · ₹4,990.00 · ledger status failed. Borrower disputes a failed payment. Any bank debit still needs verification. Confirm to open a servicing case."
+      ]
+    },
+    {
+      "prompt": "I confirm",
+      "visibleMs": 2057,
+      "firstAudioMs": 3147,
+      "spoken": " Your dispute for payment reference PAY nine zero one is open. The case reference is in the chat.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "I confirm.",
+      "audibleTranscript": "Your dispute for payment reference PAY901 is open. The case reference is in the chat.",
+      "borrower": "dev",
+      "reply": [
+        "Case c344d2e3-afb9-41d9-b638-82e178388a3a is open for PAY-901. Servicing will review it. Your case number is 1001."
+      ]
+    },
+    {
+      "prompt": "I want to dispute my posted card charge",
+      "visibleMs": 2398,
+      "firstAudioMs": 3570,
+      "spoken": " I found no eligible records in the last six months.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "I want to dispute my posted card charge.",
+      "audibleTranscript": "I found no eligible records in the last six months.",
+      "borrower": "dev",
+      "reply": [
+        "No eligible records in the last six months."
+      ]
+    },
+    {
+      "prompt": "What is the status of my dispute for PAY nine zero one",
+      "visibleMs": 1780,
+      "firstAudioMs": 3070,
+      "spoken": " Case one zero zero one for payment reference PAY nine zero one is open.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "What is the status of my dispute for pay nine zero one?",
+      "audibleTranscript": "Case 1001 for payment reference PAY901 is open.",
+      "borrower": "dev",
+      "reply": [
+        "Case 1001 for PAY-901 is Open."
+      ],
+      "cases": [
+        {
+          "payment": "PAY-901",
+          "status": "Open",
+          "case_number": 1001,
+          "audits": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Please escalate my loan dispute",
+      "visibleMs": 1991,
+      "firstAudioMs": 3353,
+      "spoken": " Case number one zero zero one for payment reference PAY nine zero one is open. To send it to a servicing supervisor, say I confirm.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "Please escalate my loan dispute.",
+      "audibleTranscript": "Case number 1001 for payment reference PAY901 is open. To send it to a servicing supervisor, say, I confirm.",
+      "borrower": "dev",
+      "reply": [
+        "Case 1001 for PAY-901 is open. I can send this existing dispute to a servicing supervisor. Say “I confirm” or choose Confirm escalation."
+      ]
+    },
+    {
+      "prompt": "I confirm the",
+      "visibleMs": 1356,
+      "firstAudioMs": 2279,
+      "spoken": " Say ‘I confirm’ to escalate this case, or you can cancel. Case number one zero zero one for payment reference PAY nine zero one is open. To send it to a servicing supervisor, say I confirm.",
+      "correctCard": false,
+      "spokenVerified": true,
+      "input": "I confirm the escalation.",
+      "audibleTranscript": "Say, I confirm to escalate this case, or you can cancel. Case number 1001 for payment reference PAY901 is open. To send it to a servicing supervisor, say, I confirm.",
+      "error": "I confirm the escalation. on screen: Loan assistant\nEscalation review\n\nI’m waiting for your explicit confirmation. Say I confirm to escalate the selected case, or say cancel.",
+      "borrower": "dev",
+      "reply": [
+        "I’m waiting for your explicit confirmation. Say I confirm to escalate the selected case, or say cancel."
+      ]
+    },
+    {
+      "prompt": "Show me my interaction history",
+      "visibleMs": 2086,
+      "firstAudioMs": 2715,
+      "spoken": " On November twenty-eight, your latest recorded interaction was by voice and you checked dispute status. The previous entry says opened dispute case one zero zero one for payment reference PAY nine zero one.",
+      "correctCard": false,
+      "spokenVerified": true,
+      "input": "Show me my interaction history.",
+      "audibleTranscript": "On November 28th, your latest recorded interaction was by voice and you checked dispute status. The previous entry says Open Dispute Case 1001 for Payment Reference PAY901.",
+      "error": "Show me my interaction history. on screen: Loan assistant\nInteraction history\n\nHere are your latest 9 recorded interactions.\n\nServicing interaction history\nDate and time (IST)\tChannel\tInteraction\n28 Nov 2026, 1:08 pm\tVoice\tChecked dispute status.\n28 Nov 2026, 1:08 pm\tVoice\tOpened dispute case 1001 for PAY-901.\n28 Nov 2026, 1:08 pm\tVoice\tReviewed a payment dispute before filing.\n28 Nov 2026, 1:07 pm\tVoice\tRequested a prepayment estimate.\n28 Nov 2026, 1:07 pm\tVoice\tReviewed a payment dispute before filing.\n28 Nov 2026, 1:05 pm\tVoice\tChecked payment history.\n28 Nov 2026, 1:05 pm\tVoice\tReviewed the loan instalment. Requested a prepayment estimate.\n28 Nov 2026, 1:05 pm\tVoice\tReviewed the loan instalment.\n19 Nov 2026, 11:30 am\tPhone\tAsked about the next instalment date.\n9 sources",
+      "borrower": "dev",
+      "reply": [
+        "Here are your latest 9 recorded interactions."
+      ],
+      "tables": [
+        "Servicing interaction history\nDate and time (IST)\tChannel\tInteraction\n28 Nov 2026, 1:08 pm\tVoice\tChecked dispute status.\n28 Nov 2026, 1:08 pm\tVoice\tOpened dispute case 1001 for PAY-901.\n28 Nov 2026, 1:08 pm\tVoice\tReviewed a payment dispute before filing.\n28 Nov 2026, 1:07 pm\tVoice\tRequested a prepayment estimate.\n28 Nov 2026, 1:07 pm\tVoice\tReviewed a payment dispute before filing.\n28 Nov 2026, 1:05 pm\tVoice\tChecked payment history.\n28 Nov 2026, 1:05 pm\tVoice\tReviewed the loan instalment. Requested a prepayment estimate.\n28 Nov 2026, 1:05 pm\tVoice\tReviewed the loan instalment.\n19 Nov 2026, 11:30 am\tPhone\tAsked about the next instalment date."
+      ],
+      "cases": [
+        {
+          "payment": "PAY-901",
+          "status": "Open",
+          "case_number": 1001,
+          "audits": 1
+        }
+      ]
+    },
+    {
+      "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n+   'Open'\n-   'Escalated'\n  ]\n",
+      "events": [
+        {
+          "time": 288526.10000002384,
+          "type": "session.output_transcript.delta",
+          "delta": " a servicing",
+          "start": 286400,
+          "end": 286600
+        },
+        {
+          "time": 288918.7000000179,
+          "type": "session.output_transcript.delta",
+          "delta": " supervisor,",
+          "start": 286800,
+          "end": 287000
+        },
+        {
+          "time": 289712.60000002384,
+          "type": "session.output_transcript.delta",
+          "delta": " say",
+          "start": 287600,
+          "end": 287800
+        },
+        {
+          "time": 290358.3000000119,
+          "type": "session.output_transcript.delta",
+          "delta": " I confirm",
+          "start": 288200,
+          "end": 288400
+        },
+        {
+          "time": 290541.10000002384,
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 288400,
+          "end": 288600
+        },
+        {
+          "time": 299853,
+          "type": "session.input_transcript.delta",
+          "delta": " Show me",
+          "start": 297800,
+          "end": 298000
+        },
+        {
+          "time": 300013.7000000179,
+          "type": "session.input_transcript.delta",
+          "delta": " my",
+          "start": 298000,
+          "end": 298200
+        },
+        {
+          "time": 300824.90000000596,
+          "type": "session.input_transcript.delta",
+          "delta": " interaction",
+          "start": 298800,
+          "end": 299000
+        },
+        {
+          "time": 301159.60000002384,
+          "type": "session.usage.updated"
+        },
+        {
+          "time": 301207.10000002384,
+          "type": "session.input_transcript.delta",
+          "delta": " history",
+          "start": 299200,
+          "end": 299400
+        },
+        {
+          "time": 302714.8000000119,
+          "type": "session.output_transcript.delta",
+          "delta": " On",
+          "start": 300600,
+          "end": 300800
+        },
+        {
+          "time": 302716.40000000596,
+          "type": "session.commentary.appended",
+          "start": 300600,
+          "end": 300800
+        },
+        {
+          "time": 302925.7000000179,
+          "type": "session.output_transcript.delta",
+          "delta": " November",
+          "start": 300800,
+          "end": 301000
+        },
+        {
+          "time": 303612.60000002384,
+          "type": "session.output_transcript.delta",
+          "delta": " twenty-eight",
+          "start": 301400,
+          "end": 301600
+        },
+        {
+          "time": 303806,
+          "type": "session.output_transcript.delta",
+          "delta": ",",
+          "start": 301600,
+          "end": 301800
+        },
+        {
+          "time": 304335.7000000179,
+          "type": "session.output_transcript.delta",
+          "delta": " your",
+          "start": 302200,
+          "end": 302400
+        },
+        {
+          "time": 304526.10000002384,
+          "type": "session.output_transcript.delta",
+          "delta": " latest",
+          "start": 302400,
+          "end": 302600
+        },
+        {
+          "time": 304952,
+          "type": "session.output_transcript.delta",
+          "delta": " recorded",
+          "start": 302800,
+          "end": 303000
+        },
+        {
+          "time": 305323.40000000596,
+          "type": "session.output_transcript.delta",
+          "delta": " interaction",
+          "start": 303200,
+          "end": 303400
+        },
+        {
+          "time": 305909.8000000119,
+          "type": "session.output_transcript.delta",
+          "delta": " was",
+          "start": 303800,
+          "end": 304000
+        },
+        {
+          "time": 306346.7000000179,
+          "type": "session.output_transcript.delta",
+          "delta": " by",
+          "start": 304200,
+          "end": 304400
+        },
+        {
+          "time": 306560.90000000596,
+          "type": "session.output_transcript.delta",
+          "delta": " voice",
+          "start": 304400,
+          "end": 304600
+        },
+        {
+          "time": 307123.10000002384,
+          "type": "session.output_transcript.delta",
+          "delta": " and",
+          "start": 305000,
+          "end": 305200
+        },
+        {
+          "time": 307531.90000000596,
+          "type": "session.output_transcript.delta",
+          "delta": " you",
+          "start": 305400,
+          "end": 305600
+        },
+        {
+          "time": 307722.3000000119,
+          "type": "session.output_transcript.delta",
+          "delta": " checked",
+          "start": 305600,
+          "end": 305800
+        },
+        {
+          "time": 308120.8000000119,
+          "type": "session.output_transcript.delta",
+          "delta": " dispute",
+          "start": 306000,
+          "end": 306200
+        },
+        {
+          "time": 308555.60000002384,
+          "type": "session.output_transcript.delta",
+          "delta": " status.",
+          "start": 306400,
+          "end": 306600
+        },
+        {
+          "time": 309826.2000000179,
+          "type": "session.output_transcript.delta",
+          "delta": " The",
+          "start": 307600,
+          "end": 307800
+        },
+        {
+          "time": 311064.8000000119,
+          "type": "session.output_transcript.delta",
+          "delta": " previous",
+          "start": 307800,
+          "end": 308000
+        },
+        {
+          "time": 311064.8000000119,
+          "type": "session.output_transcript.delta",
+          "delta": " entry",
+          "start": 308200,
+          "end": 308400
+        },
+        {
+          "time": 311064.8000000119,
+          "type": "session.output_transcript.delta",
+          "delta": " says",
+          "start": 308600,
+          "end": 308800
+        },
+        {
+          "time": 311263.3000000119,
+          "type": "session.output_transcript.delta",
+          "delta": " opened",
+          "start": 309200,
+          "end": 309400
+        },
+        {
+          "time": 311774.90000000596,
+          "type": "session.output_transcript.delta",
+          "delta": " dispute",
+          "start": 309600,
+          "end": 309800
+        },
+        {
+          "time": 312096.60000002384,
+          "type": "session.output_transcript.delta",
+          "delta": " case",
+          "start": 310000,
+          "end": 310200
+        },
+        {
+          "time": 312368,
+          "type": "session.output_transcript.delta",
+          "delta": " one",
+          "start": 310400,
+          "end": 310600
+        },
+        {
+          "time": 312560.2000000179,
+          "type": "session.output_transcript.delta",
+          "delta": " zero",
+          "start": 310600,
+          "end": 310800
+        },
+        {
+          "time": 312988.60000002384,
+          "type": "session.output_transcript.delta",
+          "delta": " zero",
+          "start": 311000,
+          "end": 311200
+        },
+        {
+          "time": 313158.7000000179,
+          "type": "session.output_transcript.delta",
+          "delta": " one",
+          "start": 311200,
+          "end": 311400
+        },
+        {
+          "time": 313749.7000000179,
+          "type": "session.output_transcript.delta",
+          "delta": " for payment",
+          "start": 311800,
+          "end": 312000
+        },
+        {
+          "time": 314140.10000002384,
+          "type": "session.output_transcript.delta",
+          "delta": " reference",
+          "start": 312200,
+          "end": 312400
+        },
+        {
+          "time": 314744,
+          "type": "session.output_transcript.delta",
+          "delta": " PAY",
+          "start": 312800,
+          "end": 313000
+        },
+        {
+          "time": 315369.60000002384,
+          "type": "session.output_transcript.delta",
+          "delta": " nine",
+          "start": 313400,
+          "end": 313600
+        },
+        {
+          "time": 315773.8000000119,
+          "type": "session.output_transcript.delta",
+          "delta": " zero",
+          "start": 313800,
+          "end": 314000
+        },
+        {
+          "time": 316162.90000000596,
+          "type": "session.usage.updated"
+        },
+        {
+          "time": 316176.90000000596,
+          "type": "session.output_transcript.delta",
+          "delta": " one.",
+          "start": 314200,
+          "end": 314400
+        }
+      ],
+      "cards": [
+        "Loan assistant\nYour instalment\n\nYour EMI on loan 9127 went up by ₹40.00. The cause still needs verification.\n\nMonthly instalment\nChart\nTable\nPrevious EMI\tCurrent EMI\n₹8,950.00\t₹8,990.00\n2 sources",
+        "Loan assistant\nYour loan questions\n\nYour EMI on loan 9127 went up by ₹40.00. The cause still needs verification.\n\nMonthly instalment\nChart\nTable\nPrevious EMI\tCurrent EMI\n₹8,950.00\t₹8,990.00\n\nPrepaying ₹50,000.00 today would save about ₹8,970.44 in interest. After the ₹500.00 prepayment fee, you’d save ₹8,470.44 overall, assuming you keep your current EMI.\n\nEstimated remaining interest\nChart\nTable\nWithout prepayment\n₹18,799.31\nWith prepayment\n₹9,828.87\nCalculation details\n3 sources",
+        "Loan assistant\nPayment history\n\nI found 1 failed loan payment in October 2026.\n\nLoan payment history\nDate\tReference\tStatus\tAmount\n4 Oct 2026\tPAY-901\tFailed\t₹4,990.00\n1 source",
+        "Loan assistant\nPayment history\n\nI found no matching posted loan payments in the last six months.",
+        "Loan assistant\nPrepayment estimate scope\n\nMy estimate covers a single prepayment today. To compare that with your current schedule, how much would you pay just once?",
+        "Loan assistant\nPrepayment estimate scope\n\nI can estimate a prepayment in Indian rupees. What amount in INR would you like to compare as a single payment today?",
+        "Loan assistant\nReview your dispute\n\nPAY-901 · Loan instalment · ₹4,990.00 · ledger status failed. Borrower disputes a failed payment. Any bank debit still needs verification. Confirm to open a servicing case.\n\n2 sources",
+        "Loan assistant\nPrepayment estimate\n\nAs of 2026-11-26, prepaying ₹20,000.00 on loan 9127 leaves 21 payments at your current EMI. Gross interest saved ₹3,981.04, fee ₹200.00, estimated net saving ₹3,781.04.\n\nEstimated remaining interest\nChart\nTable\nWithout prepayment\n₹18,799.31\nWith prepayment\n₹14,818.27\nCalculation details\n2 sources",
+        "Loan assistant\nWhich action?\n\nWhat would you like to confirm? If you mean the earlier dispute for PAY-901, ask me to review that payment again.",
+        "Loan assistant\nReview your dispute\n\nPAY-901 · Loan instalment · ₹4,990.00 · ledger status failed. Borrower disputes a failed payment. Any bank debit still needs verification. Confirm to open a servicing case.\n\n2 sources",
+        "Loan assistant\nDispute received\n\nCase c344d2e3-afb9-41d9-b638-82e178388a3a is open for PAY-901. Servicing will review it. Your case number is 1001.\n\n1 source",
+        "Loan assistant\nPayment history\n\nNo eligible records in the last six months.",
+        "Loan assistant\nCase status\n\nCase 1001 for PAY-901 is Open.\n\n1 source",
+        "Loan assistant\nReview escalation\n\nCase 1001 for PAY-901 is open. I can send this existing dispute to a servicing supervisor. Say “I confirm” or choose Confirm escalation.\n\n1 source",
+        "Loan assistant\nEscalation review\n\nI’m waiting for your explicit confirmation. Say I confirm to escalate the selected case, or say cancel.",
+        "Loan assistant\nReview escalation\n\nCase 1001 for PAY-901 is open. I can send this existing dispute to a servicing supervisor. Say “I confirm” or choose Confirm escalation.\n\nConfirm escalation\n1 source",
+        "Loan assistant\nInteraction history\n\nHere are your latest 9 recorded interactions.\n\nServicing interaction history\nDate and time (IST)\tChannel\tInteraction\n28 Nov 2026, 1:08 pm\tVoice\tChecked dispute status.\n28 Nov 2026, 1:08 pm\tVoice\tOpened dispute case 1001 for PAY-901.\n28 Nov 2026, 1:08 pm\tVoice\tReviewed a payment dispute before filing.\n28 Nov 2026, 1:07 pm\tVoice\tRequested a prepayment estimate.\n28 Nov 2026, 1:07 pm\tVoice\tReviewed a payment dispute before filing.\n28 Nov 2026, 1:05 pm\tVoice\tChecked payment history.\n28 Nov 2026, 1:05 pm\tVoice\tReviewed the loan instalment. Requested a prepayment estimate.\n28 Nov 2026, 1:05 pm\tVoice\tReviewed the loan instalment.\n19 Nov 2026, 11:30 am\tPhone\tAsked about the next instalment date.\n9 sources"
+      ],
+      "audioAfterLastInput": {
+        "inputEnded": 300212.2166666786,
+        "first": 302927.2000000179,
+        "last": 317129.10000002384,
+        "samples": 604,
+        "mutes": [],
+        "muted": false,
+        "prompts": [
+          "I confirm the",
+          "escalation",
+          "Show me my interaction history"
+        ]
+      }
+    }
+  ]
+}

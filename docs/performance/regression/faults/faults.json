@@ -1,0 +1,1037 @@
+[
+  {
+    "scenario": "crm-offline",
+    "http": 503
+  },
+  {
+    "scenario": "missing-event",
+    "outcome": "Amounts available, cause withheld",
+    "traces": [
+      {
+        "id": "8d0d5996-7c67-4040-89b7-3449b0a0128c",
+        "spans": [
+          {
+            "operation": "db.checkout",
+            "ms": 0.09,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 1.84,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.15,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 3.86,
+            "outcome": "ok"
+          },
+          {
+            "operation": "loans.http",
+            "ms": 4.99,
+            "outcome": "ok"
+          },
+          {
+            "operation": "enterprise.loans",
+            "ms": 5.19,
+            "outcome": "ok"
+          },
+          {
+            "operation": "query.emi",
+            "ms": 32.2,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.11,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 1.36,
+            "outcome": "ok"
+          },
+          {
+            "operation": "turn.total",
+            "ms": 45.93,
+            "outcome": "ok"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "scenario": "loans-timeout",
+    "outcome": "Unverified quote withheld",
+    "traces": [
+      {
+        "id": "76c46b5b-056c-4706-a2a3-4797563aaf5d",
+        "spans": [
+          {
+            "operation": "db.checkout",
+            "ms": 0.03,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 0.96,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.02,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 0.86,
+            "outcome": "ok"
+          },
+          {
+            "operation": "policy.http",
+            "ms": 1.7,
+            "outcome": "ok"
+          },
+          {
+            "operation": "enterprise.policy",
+            "ms": 1.78,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.02,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 0.39,
+            "outcome": "ok"
+          },
+          {
+            "operation": "policy.http",
+            "ms": 0.99,
+            "outcome": "ok"
+          },
+          {
+            "operation": "enterprise.policy",
+            "ms": 1.05,
+            "outcome": "ok"
+          },
+          {
+            "operation": "policy.cache.miss",
+            "ms": 1.07,
+            "outcome": "ok"
+          },
+          {
+            "operation": "loans.http",
+            "ms": 1107.69,
+            "outcome": "error"
+          },
+          {
+            "operation": "enterprise.loans",
+            "ms": 1107.73,
+            "outcome": "error"
+          },
+          {
+            "operation": "query.quote",
+            "ms": 1107.86,
+            "outcome": "error"
+          },
+          {
+            "operation": "turn.total",
+            "ms": 1112.08,
+            "outcome": "error"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "scenario": "slow-payment",
+    "outcome": "Previous lookup superseded",
+    "traces": [
+      {
+        "id": "c623c365-71f0-4676-82bc-eb9e992dc86f",
+        "spans": [
+          {
+            "operation": "db.checkout",
+            "ms": 0.15,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 4.9,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.22,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 2.25,
+            "outcome": "ok"
+          },
+          {
+            "operation": "loans.http",
+            "ms": 4.57,
+            "outcome": "ok"
+          },
+          {
+            "operation": "enterprise.loans",
+            "ms": 4.96,
+            "outcome": "ok"
+          },
+          {
+            "operation": "query.emi",
+            "ms": 5.77,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.15,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 4.1,
+            "outcome": "ok"
+          },
+          {
+            "operation": "turn.total",
+            "ms": 15.96,
+            "outcome": "ok"
+          }
+        ]
+      },
+      {
+        "id": "b80b32a6-9303-4d10-8982-3182ba9f2185",
+        "spans": [
+          {
+            "operation": "db.checkout",
+            "ms": 0.04,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 1.63,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.17,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 5.57,
+            "outcome": "ok"
+          },
+          {
+            "operation": "payments.http",
+            "ms": 758.13,
+            "outcome": "ok"
+          },
+          {
+            "operation": "enterprise.payments",
+            "ms": 758.51,
+            "outcome": "ok"
+          },
+          {
+            "operation": "query.payments",
+            "ms": 759.47,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.17,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 2.65,
+            "outcome": "ok"
+          },
+          {
+            "operation": "turn.total",
+            "ms": 765.16,
+            "outcome": "error"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "scenario": "policy-offline",
+    "outcome": "Unverified quote withheld",
+    "traces": [
+      {
+        "id": "fde6ffdb-b8ff-4413-907f-db5fae6fe9ca",
+        "spans": [
+          {
+            "operation": "db.checkout",
+            "ms": 0.07,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 3.1,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.1,
+            "outcome": "ok"
+          },
+          {
+            "operation": "policy.http",
+            "ms": 8.12,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 2.6,
+            "outcome": "ok"
+          },
+          {
+            "operation": "loans.http",
+            "ms": 9.56,
+            "outcome": "ok"
+          },
+          {
+            "operation": "enterprise.loans",
+            "ms": 9.84,
+            "outcome": "ok"
+          },
+          {
+            "operation": "policy.http",
+            "ms": 16.76,
+            "outcome": "ok"
+          },
+          {
+            "operation": "enterprise.policy",
+            "ms": 51.68,
+            "outcome": "error"
+          },
+          {
+            "operation": "query.quote",
+            "ms": 52.28,
+            "outcome": "error"
+          },
+          {
+            "operation": "turn.total",
+            "ms": 56.84,
+            "outcome": "error"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "scenario": "case-ack-lost",
+    "outcome": "Recovered original receipt, one case and audit entry",
+    "traces": [
+      {
+        "id": "0a2e632d-70c8-473b-af4c-673b7b61c771",
+        "spans": [
+          {
+            "operation": "db.checkout",
+            "ms": 0.03,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 1.31,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.03,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 1.16,
+            "outcome": "ok"
+          },
+          {
+            "operation": "payments.http",
+            "ms": 1.79,
+            "outcome": "ok"
+          },
+          {
+            "operation": "enterprise.payments",
+            "ms": 1.88,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 9.3,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 3.85,
+            "outcome": "ok"
+          },
+          {
+            "operation": "policy.http",
+            "ms": 13.9,
+            "outcome": "ok"
+          },
+          {
+            "operation": "enterprise.policy",
+            "ms": 14.01,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.06,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 4.34,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.02,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 5.21,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.02,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 3.34,
+            "outcome": "ok"
+          },
+          {
+            "operation": "turn.total",
+            "ms": 29.55,
+            "outcome": "ok"
+          }
+        ]
+      },
+      {
+        "id": "de8105e6-c4e8-4a80-9d4c-a0cd6b72ef28",
+        "spans": [
+          {
+            "operation": "db.checkout",
+            "ms": 0.04,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 2.05,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.02,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 1.04,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.03,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.03,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 0.83,
+            "outcome": "ok"
+          },
+          {
+            "operation": "policy.http",
+            "ms": 1.61,
+            "outcome": "ok"
+          },
+          {
+            "operation": "enterprise.policy",
+            "ms": 1.71,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 1.52,
+            "outcome": "ok"
+          },
+          {
+            "operation": "payments.http",
+            "ms": 2.19,
+            "outcome": "ok"
+          },
+          {
+            "operation": "enterprise.payments",
+            "ms": 2.25,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.03,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 1.07,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.04,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.commit",
+            "ms": 0.54,
+            "outcome": "ok"
+          },
+          {
+            "operation": "cases.http",
+            "ms": 1101.82,
+            "outcome": "error"
+          },
+          {
+            "operation": "enterprise.cases",
+            "ms": 1101.84,
+            "outcome": "error"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.03,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 2.54,
+            "outcome": "ok"
+          },
+          {
+            "operation": "cases.http",
+            "ms": 3.42,
+            "outcome": "ok"
+          },
+          {
+            "operation": "enterprise.cases",
+            "ms": 3.52,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.02,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 2.21,
+            "outcome": "ok"
+          },
+          {
+            "operation": "turn.total",
+            "ms": 1114.55,
+            "outcome": "ok"
+          }
+        ]
+      },
+      {
+        "id": "dfa85d2f-d1c4-4cd7-9d7e-3c28d9b3dd3e",
+        "spans": [
+          {
+            "operation": "db.checkout",
+            "ms": 0.02,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 1.15,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.01,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 0.87,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.02,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 0.67,
+            "outcome": "ok"
+          },
+          {
+            "operation": "cases.http",
+            "ms": 0.97,
+            "outcome": "ok"
+          },
+          {
+            "operation": "enterprise.cases",
+            "ms": 1.02,
+            "outcome": "ok"
+          },
+          {
+            "operation": "turn.total",
+            "ms": 3.15,
+            "outcome": "ok"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "scenario": "escalation-ack-lost",
+    "outcome": "Verified the saved escalation after a timeout. Retrying kept one case and one escalation entry.",
+    "traces": [
+      {
+        "id": "0d8a82a8-3883-45c7-8034-c6c89f753a93",
+        "spans": [
+          {
+            "operation": "db.checkout",
+            "ms": 0.01,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 1.19,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.01,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.01,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 0.81,
+            "outcome": "ok"
+          },
+          {
+            "operation": "payments.http",
+            "ms": 1.09,
+            "outcome": "ok"
+          },
+          {
+            "operation": "enterprise.payments",
+            "ms": 1.13,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 1.04,
+            "outcome": "ok"
+          },
+          {
+            "operation": "policy.http",
+            "ms": 1.35,
+            "outcome": "ok"
+          },
+          {
+            "operation": "enterprise.policy",
+            "ms": 1.5,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.04,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 1.72,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.01,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 1.63,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.01,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 1.44,
+            "outcome": "ok"
+          },
+          {
+            "operation": "turn.total",
+            "ms": 7.93,
+            "outcome": "ok"
+          }
+        ]
+      },
+      {
+        "id": "be5f3083-efb3-491f-920c-c431b53aa628",
+        "spans": [
+          {
+            "operation": "db.checkout",
+            "ms": 0.01,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 1.12,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 0.61,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.02,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.01,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 0.52,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 0.67,
+            "outcome": "ok"
+          },
+          {
+            "operation": "policy.http",
+            "ms": 0.94,
+            "outcome": "ok"
+          },
+          {
+            "operation": "enterprise.policy",
+            "ms": 0.99,
+            "outcome": "ok"
+          },
+          {
+            "operation": "payments.http",
+            "ms": 1.15,
+            "outcome": "ok"
+          },
+          {
+            "operation": "enterprise.payments",
+            "ms": 1.19,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.01,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 1.19,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.01,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.commit",
+            "ms": 0.59,
+            "outcome": "ok"
+          },
+          {
+            "operation": "cases.http",
+            "ms": 3.66,
+            "outcome": "ok"
+          },
+          {
+            "operation": "enterprise.cases",
+            "ms": 3.71,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.02,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 0.77,
+            "outcome": "ok"
+          },
+          {
+            "operation": "turn.total",
+            "ms": 8.69,
+            "outcome": "ok"
+          }
+        ]
+      },
+      {
+        "id": "7872edf8-594e-43ed-b158-3c8fed637eb4",
+        "spans": [
+          {
+            "operation": "db.checkout",
+            "ms": 0.06,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 0.76,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.01,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 0.44,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.01,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 0.52,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.02,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 0.36,
+            "outcome": "ok"
+          },
+          {
+            "operation": "cases.http",
+            "ms": 0.8,
+            "outcome": "ok"
+          },
+          {
+            "operation": "enterprise.cases",
+            "ms": 0.86,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.02,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 0.42,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.01,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 0.48,
+            "outcome": "ok"
+          },
+          {
+            "operation": "turn.total",
+            "ms": 5.07,
+            "outcome": "ok"
+          }
+        ]
+      },
+      {
+        "id": "92355b04-f40c-461d-8b90-1ddb716263c8",
+        "spans": [
+          {
+            "operation": "db.checkout",
+            "ms": 0.01,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 0.42,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.01,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 0.45,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.01,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.commit",
+            "ms": 0.34,
+            "outcome": "ok"
+          },
+          {
+            "operation": "cases/escalate.http",
+            "ms": 1100.52,
+            "outcome": "error"
+          },
+          {
+            "operation": "enterprise.cases/escalate",
+            "ms": 1100.54,
+            "outcome": "error"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.04,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 3.35,
+            "outcome": "ok"
+          },
+          {
+            "operation": "cases.http",
+            "ms": 4.58,
+            "outcome": "ok"
+          },
+          {
+            "operation": "enterprise.cases",
+            "ms": 4.71,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.03,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 5.58,
+            "outcome": "ok"
+          },
+          {
+            "operation": "turn.total",
+            "ms": 1112.15,
+            "outcome": "ok"
+          }
+        ]
+      },
+      {
+        "id": "b21b3882-8d0e-4218-8795-b69b8e0197cd",
+        "spans": [
+          {
+            "operation": "db.checkout",
+            "ms": 0.02,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 1.29,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.01,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 0.58,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.03,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 0.35,
+            "outcome": "ok"
+          },
+          {
+            "operation": "cases.http",
+            "ms": 0.7,
+            "outcome": "ok"
+          },
+          {
+            "operation": "enterprise.cases",
+            "ms": 0.77,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.checkout",
+            "ms": 0.02,
+            "outcome": "ok"
+          },
+          {
+            "operation": "db.query",
+            "ms": 1.83,
+            "outcome": "ok"
+          },
+          {
+            "operation": "turn.total",
+            "ms": 4.75,
+            "outcome": "ok"
+          }
+        ]
+      }
+    ]
+  }
+]

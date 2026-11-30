@@ -1,0 +1,7 @@
+{
+  "scenario": "amplified-loan",
+  "passed": false,
+  "started": "2026-11-28T07:44:18.695Z",
+  "durationSeconds": 85,
+  "error": "Scenario exited unsuccessfully\n\n1 !== 0\n"
+}

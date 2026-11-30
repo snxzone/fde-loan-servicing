@@ -1,0 +1,84 @@
+{
+  "mode": "voice-loan-overview",
+  "requested": 1,
+  "results": [
+    {
+      "prompt": "Can you tell me my loan",
+      "visibleMs": 2096,
+      "firstAudioMs": 3347,
+      "spoken": " I help? Your outstanding principal is three lakh rupees. Your monthly instalment is fourteen thousand one hundred twenty-two rupees and four paise, and your annual interest rate is 12%. Which would you like to look at more closely?",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": ", can you tell me my loan",
+      "borrower": "asha",
+      "reply": "On loan 4812, your outstanding principal is ₹3,00,000.00. Your monthly instalment is ₹14,122.04 and your annual interest rate is 12%. Which of those would you like to look at more closely?",
+      "schedule": "SCH-03",
+      "audibleTranscript": "Your outstanding principal is 3 lakh rupees, your monthly installment is 14,122 rupees and 4 paise, and your annual interest rate is 12%. Which would you like to look at more closely?"
+    },
+    {
+      "prompt": "What can you tell me about my loan",
+      "visibleMs": 2050,
+      "firstAudioMs": 3147,
+      "spoken": " Your outstanding principal is three lakh rupees. Your monthly instalment is fourteen thousand one hundred twenty-two rupees and four paise, and your annual interest rate is 12%. Which would you like to look at more closely?",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "What can you tell me about my loan?",
+      "borrower": "asha",
+      "reply": "On loan 4812, your outstanding principal is ₹3,00,000.00. Your monthly instalment is ₹14,122.04 and your annual interest rate is 12%. Which of those would you like to look at more closely?",
+      "schedule": "SCH-03",
+      "audibleTranscript": "Your outstanding principal is 3 lakh rupees. Your monthly installment is 14,122 rupees and 4 paise. And your annual interest rate is 12%. Which would you like to look at more closely?"
+    },
+    {
+      "prompt": "How much do I still owe",
+      "visibleMs": 2405,
+      "firstAudioMs": 3937,
+      "spoken": " Your outstanding principal is three lakh rupees.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "How much do I still owe?",
+      "borrower": "asha",
+      "reply": "Your posted principal on loan 4812 is ₹3,00,000.00 as of 2026-11-26.",
+      "schedule": "SCH-03",
+      "audibleTranscript": "Your outstanding principal is 3 lakh rupees."
+    },
+    {
+      "prompt": "Can you tell me my loan",
+      "visibleMs": 2071,
+      "firstAudioMs": 3107,
+      "spoken": " Sure — your outstanding principal is one lakh eighty-five thousand rupees. Your monthly instalment is eight thousand nine hundred ninety rupees, and your annual interest rate is 10 percent. Which one would you like to look at more closely?",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": ", can you tell me my loan",
+      "borrower": "dev",
+      "reply": "On loan 9127, your outstanding principal is ₹1,85,000.00. Your monthly instalment is ₹8,990.00 and your annual interest rate is 10%. Which of those would you like to look at more closely?",
+      "schedule": "SCH-12",
+      "audibleTranscript": "Sure, your outstanding principal is Rs 1,85,000, your monthly installment is Rs 8,990 and your annual interest rate is 10%. Which one would you like to look at more closely?"
+    },
+    {
+      "prompt": "What can you tell me about my loan",
+      "visibleMs": 2082,
+      "firstAudioMs": 3607,
+      "spoken": " Your outstanding principal is one lakh eighty-five thousand rupees, your monthly instalment is eight thousand nine hundred ninety rupees, and your annual interest rate is 10 percent. Which one would you like to look at more closely?",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "What can you tell me about my loan?",
+      "borrower": "dev",
+      "reply": "On loan 9127, your outstanding principal is ₹1,85,000.00. Your monthly instalment is ₹8,990.00 and your annual interest rate is 10%. Which of those would you like to look at more closely?",
+      "schedule": "SCH-12",
+      "audibleTranscript": "Your outstanding principal is 1,85,000 rupees. Your monthly installment is 8,990 rupees, and your annual interest rate is 10%. Which one would you like to look at more closely?"
+    },
+    {
+      "prompt": "How much do I still owe",
+      "visibleMs": 2362,
+      "firstAudioMs": 3515,
+      "spoken": " You still owe one lakh eighty-five thousand rupees.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "How much do I still owe?",
+      "borrower": "dev",
+      "reply": "Your posted principal on loan 9127 is ₹1,85,000.00 as of 2026-11-26.",
+      "schedule": "SCH-12",
+      "audibleTranscript": "You still owe 1,85,000 rupees."
+    }
+  ]
+}

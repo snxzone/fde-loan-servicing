@@ -1,0 +1,51 @@
+{
+  "mode": "voice-escalation",
+  "requested": 1,
+  "results": [
+    {
+      "prompt": "What's my email address",
+      "visibleMs": 1887,
+      "firstAudioMs": 2978,
+      "spoken": " Your email on file is asha at example dot test.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "caseNumber": 1108
+    },
+    {
+      "prompt": "Please escalate my card dispute",
+      "visibleMs": 1900,
+      "firstAudioMs": 3312,
+      "spoken": " Your case 1108 for payment reference C A R D two four five is open. To send it to a servicing supervisor, just say 'I confirm.'",
+      "correctCard": true,
+      "spokenVerified": true,
+      "caseNumber": 1108
+    },
+    {
+      "prompt": "I confirm the escalation",
+      "visibleMs": 1827,
+      "firstAudioMs": 3306,
+      "spoken": " I’ve sent case 1108 for payment reference C A R D two four five to a servicing supervisor; its status is escalated.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "caseNumber": 1108
+    },
+    {
+      "prompt": "I confirm",
+      "visibleMs": 2061,
+      "firstAudioMs": 3529,
+      "spoken": " A servicing supervisor already has case 1108 for payment reference C A R D two four five; its status is escalated.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "caseNumber": 1108
+    },
+    {
+      "prompt": "Show me my interaction history",
+      "visibleMs": 2594,
+      "firstAudioMs": 3955,
+      "spoken": " On 26 November, your latest recorded interaction was by voice: escalated case 1108 for payment reference C A R D two four five to a servicing supervisor. The previous entry says, \"Checked contact details on file.\"",
+      "correctCard": true,
+      "spokenVerified": true,
+      "caseNumber": 1108
+    }
+  ]
+}

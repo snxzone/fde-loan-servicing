@@ -1,0 +1,67 @@
+{
+  "mode": "voice-case",
+  "requested": 1,
+  "results": [
+    {
+      "correctCard": true,
+      "payment": "CARD-245",
+      "slowBackend": true,
+      "playbackEchoGain": 1.5,
+      "callerPauseGain": 1,
+      "playbackEchoDelayMs": 115,
+      "paymentLookupsMs": [
+        775.56,
+        767.04
+      ],
+      "verificationMs": [
+        13700.82
+      ],
+      "readbackPhases": [
+        {
+          "operation": "voice.readback.record",
+          "ms": 12945.11,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_transcript",
+          "ms": 3.22,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_audio",
+          "ms": 752.25,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.verify",
+          "ms": 13700.82,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.cache.hit",
+          "ms": 0.02,
+          "outcome": "ok"
+        }
+      ],
+      "questionEndToPreviewMs": 2668,
+      "questionEndToFirstReadbackAudioMs": 16328,
+      "replayRequestEndToFirstAudioMs": 2039,
+      "readbackAudioDurationMs": 9450,
+      "interruptedLocalPlayoutMs": 74,
+      "nonConsentPausedWithoutSubmitting": true,
+      "confirmedDuringReadback": true,
+      "filedReviewReplayed": true,
+      "confirmToReceiptMs": 3079,
+      "firstConfirmation": " Thanks, your dispute is open and the case reference is in the chat.",
+      "repeatedConfirmation": " You’ve already confirmed that card dispute and it's open. Anything else I can help with?",
+      "caseOpenedOnlyAfterExplicitConfirmation": true,
+      "caseAuditRows": 1,
+      "spokenReadback": true,
+      "spokenConfirmation": true,
+      "receiptRecovered": true,
+      "spokenStatus": true,
+      "statusTranscript": " Your dispute for payment reference CARD two four five is open. The case reference is in your chat.",
+      "statusPlayoutSpanMs": 7438
+    }
+  ]
+}

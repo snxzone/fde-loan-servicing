@@ -1,0 +1,138 @@
+{
+  "mode": "voice-options",
+  "requested": 1,
+  "results": [
+    {
+      "prompt": "What are my options",
+      "visibleMs": 1711,
+      "firstAudioMs": 3131,
+      "spoken": " You can keep your monthly instalment of fourteen thousand one hundred twenty-two rupees and four paise. You can prepay part of your loan for a fee of one percent of the amount you prepay. I couldn't verify terms for a full payoff or a penalty waiver, but I can review the failed payment on your account if you'd like.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "asha",
+      "case": "loan options",
+      "sources": [
+        "SCH-03",
+        "PP-03",
+        "PAY-804"
+      ]
+    },
+    {
+      "prompt": "Am I eligible for foreclosure without a penalty",
+      "visibleMs": 1656,
+      "firstAudioMs": 3889,
+      "spoken": " I couldn't find a published full-payoff or penalty-waiver rule for this loan, but I can check the terms for a partial prepayment.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "asha"
+    },
+    {
+      "prompt": "Based on my current loan and applicable terms, what are my options",
+      "visibleMs": 2034,
+      "firstAudioMs": 3549,
+      "spoken": " You can keep your monthly instalment of fourteen thousand one hundred twenty-two rupees and four paise. You can prepay part of your loan for a fee of one percent of the amount you prepay. I couldn't verify terms for a full payoff or a penalty waiver, but I can review the failed payment on your account if you'd like.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "asha",
+      "case": "loan options",
+      "sources": [
+        "SCH-03",
+        "PP-03",
+        "PAY-804"
+      ]
+    },
+    {
+      "prompt": "Can you give me my EMI status",
+      "visibleMs": 2461,
+      "firstAudioMs": 3692,
+      "spoken": " Your current EMI is fourteen thousand one hundred twenty-two rupees and four paise. Your latest recorded loan payment is marked failed, and I can't verify whether this month's EMI was paid.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "asha"
+    },
+    {
+      "prompt": "Status",
+      "visibleMs": 2209,
+      "firstAudioMs": 3421,
+      "spoken": " Your current EMI is fourteen thousand one hundred twenty-two rupees and four paise. Your latest recorded loan payment is marked failed, and I can't verify whether this month's EMI was paid.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "asha"
+    },
+    {
+      "prompt": "Details",
+      "visibleMs": 2649,
+      "firstAudioMs": 3584,
+      "spoken": " Your monthly instalment is fourteen thousand one hundred twenty-two rupees and four paise. Your posted principal is three hundred thousand rupees, and your annual interest rate is twelve percent.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "asha"
+    },
+    {
+      "prompt": "What are my options",
+      "visibleMs": 1712,
+      "firstAudioMs": 2486,
+      "spoken": " You can keep your monthly instalment of eight thousand nine hundred ninety rupees. You can prepay part of your loan for a one percent fee on the amount you prepay, and I couldn’t verify the terms for a full payoff or a penalty waiver. If you’d like, I can also review the failed payment on your account.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "dev",
+      "case": "loan options",
+      "sources": [
+        "SCH-12",
+        "PP-03",
+        "PAY-901"
+      ]
+    },
+    {
+      "prompt": "Am I eligible for foreclosure without a penalty",
+      "visibleMs": 1660,
+      "firstAudioMs": 2837,
+      "spoken": " I couldn’t find a published full payoff or penalty waiver rule for this loan. I can check the terms for partial prepayment if you’d like.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "dev"
+    },
+    {
+      "prompt": "Based on my current loan and applicable terms, what are my options",
+      "visibleMs": 1528,
+      "firstAudioMs": 2649,
+      "spoken": " You can keep your monthly instalment of eight thousand nine hundred ninety rupees. You can prepay part of your loan for a one percent fee on the amount you prepay. I couldn’t verify the terms for a full payoff or a penalty waiver. If you’d like, I can also review the failed payment on your account.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "dev",
+      "case": "loan options",
+      "sources": [
+        "SCH-12",
+        "PP-03",
+        "PAY-901"
+      ]
+    },
+    {
+      "prompt": "Can you give me my EMI status",
+      "visibleMs": 1950,
+      "firstAudioMs": 3420,
+      "spoken": " Your current EMI is eight thousand nine hundred ninety rupees. The latest recorded loan payment is marked failed, and I can’t verify whether this month’s EMI was paid.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "dev"
+    },
+    {
+      "prompt": "Status",
+      "visibleMs": 2212,
+      "firstAudioMs": 3052,
+      "spoken": " Your current EMI is eight thousand nine hundred ninety rupees. Your most recent recorded payment is marked failed, and I still can’t verify whether this month’s EMI was paid or not.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "dev"
+    },
+    {
+      "prompt": "Details",
+      "visibleMs": 2150,
+      "firstAudioMs": 3314,
+      "spoken": " Your monthly instalment on loan nine one two seven is eight thousand nine hundred ninety rupees. Your posted principal is one lakh eighty-five thousand rupees and the annual interest rate is ten percent.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "dev"
+    }
+  ]
+}

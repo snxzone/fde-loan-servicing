@@ -1,0 +1,223 @@
+{
+  "mode": "audit",
+  "borrower": "asha",
+  "requested": 17,
+  "completed": 17,
+  "complete": true,
+  "results": [
+    {
+      "prompt": "Why did my EMI change?",
+      "visibleMs": 1169,
+      "correctCard": true,
+      "input": "Why did my EMI change?",
+      "borrower": "asha",
+      "reply": [
+        "Your EMI on loan 4812 went up by ₹278.56. The rate reset from 10% to 12% on 1 November."
+      ],
+      "tables": [
+        "Previous EMI\tCurrent EMI\n₹13,843.48\t₹14,122.04"
+      ],
+      "operations": [
+        "db.checkout",
+        "db.query",
+        "db.checkout",
+        "db.query",
+        "loans.http",
+        "enterprise.loans",
+        "query.emi",
+        "db.checkout",
+        "db.query",
+        "turn.total"
+      ]
+    },
+    {
+      "prompt": "Why did my EMI go up and how much interest could I save if I prepay ₹50,000 today?",
+      "visibleMs": 1302,
+      "correctCard": true,
+      "input": "Why did my EMI go up and how much interest could I save if I prepay ₹50,000 today?",
+      "borrower": "asha",
+      "reply": [
+        "Your EMI on loan 4812 went up by ₹278.56. The rate reset from 10% to 12% on 1 November.",
+        "Prepaying ₹50,000.00 today would save about ₹12,393.94 in interest. After the ₹500.00 prepayment fee, you’d save ₹11,893.94 overall, assuming you keep your current EMI."
+      ],
+      "tables": [
+        "Previous EMI\tCurrent EMI\n₹13,843.48\t₹14,122.04"
+      ]
+    },
+    {
+      "prompt": "Show my failed payments in October.",
+      "visibleMs": 267,
+      "correctCard": true,
+      "input": "Show my failed payments in October.",
+      "borrower": "asha",
+      "reply": [
+        "I found no matching failed loan payments in October 2026."
+      ]
+    },
+    {
+      "prompt": "Show my successful payments.",
+      "visibleMs": 62,
+      "correctCard": true,
+      "input": "Show my successful payments.",
+      "borrower": "asha",
+      "reply": [
+        "I found no matching posted loan payments in the last six months."
+      ]
+    },
+    {
+      "prompt": "If I prepay 20000 every month, how much interest would I save?",
+      "visibleMs": 62,
+      "correctCard": true,
+      "input": "If I prepay 20000 every month, how much interest would I save?",
+      "borrower": "asha",
+      "reply": [
+        "My estimate covers a single prepayment today. To compare that with your current schedule, how much would you pay just once?"
+      ]
+    },
+    {
+      "prompt": "Can I prepay 5000 yen?",
+      "visibleMs": 76,
+      "correctCard": true,
+      "input": "Can I prepay 5000 yen?",
+      "borrower": "asha",
+      "reply": [
+        "I can estimate a prepayment in Indian rupees. What amount in INR would you like to compare as a single payment today?"
+      ]
+    },
+    {
+      "prompt": "I want to dispute my failed loan payment.",
+      "correctCard": true,
+      "borrower": "asha",
+      "reply": [
+        "PAY-804 · Loan instalment · ₹8,400.00 · ledger status failed. Borrower disputes a failed payment. Any bank debit still needs verification. Confirm to open a servicing case."
+      ]
+    },
+    {
+      "prompt": "What if I prepay 20000 today?",
+      "visibleMs": 59,
+      "correctCard": true,
+      "input": "What if I prepay 20000 today?",
+      "borrower": "asha",
+      "reply": [
+        "As of 2026-11-26, prepaying ₹20,000.00 on loan 4812 leaves 23 payments at your current EMI. Gross interest saved ₹5,283.08, fee ₹200.00, estimated net saving ₹5,083.08."
+      ]
+    },
+    {
+      "prompt": "I confirm.",
+      "visibleMs": 62,
+      "correctCard": true,
+      "input": "I confirm.",
+      "borrower": "asha",
+      "reply": [
+        "What would you like to confirm? If you mean the earlier dispute for PAY-804, ask me to review that payment again."
+      ]
+    },
+    {
+      "prompt": "I want to dispute my failed loan payment.",
+      "correctCard": true,
+      "borrower": "asha",
+      "reply": [
+        "PAY-804 · Loan instalment · ₹8,400.00 · ledger status failed. Borrower disputes a failed payment. Any bank debit still needs verification. Confirm to open a servicing case."
+      ]
+    },
+    {
+      "prompt": "I confirm.",
+      "visibleMs": 108,
+      "correctCard": true,
+      "input": "I confirm.",
+      "borrower": "asha",
+      "reply": [
+        "Case bf47e3d7-5258-4eb3-a8b5-d562b1b6a19b is open for PAY-804. Servicing will review it. Your case number is 1001."
+      ]
+    },
+    {
+      "prompt": "I want to dispute my posted card charge.",
+      "correctCard": true,
+      "borrower": "asha",
+      "reply": [
+        "CARD-245 · Market Lane Books · ₹2,450.00 · ledger status posted. Cardholder disputes a posted charge. Confirm to open a servicing case."
+      ]
+    },
+    {
+      "prompt": "I confirm.",
+      "visibleMs": 69,
+      "correctCard": true,
+      "input": "I confirm.",
+      "borrower": "asha",
+      "reply": [
+        "Case b45780c2-1b5c-4256-8391-e362eabdeb1f is open for CARD-245. Servicing will review it. Your case number is 1002."
+      ]
+    },
+    {
+      "prompt": "What is the status of my dispute for PAY-804?",
+      "visibleMs": 1845,
+      "correctCard": true,
+      "input": "What is the status of my dispute for PAY-804?",
+      "borrower": "asha",
+      "reply": [
+        "Case 1001 for PAY-804 is Open."
+      ],
+      "cases": [
+        {
+          "payment": "PAY-804",
+          "status": "Open",
+          "case_number": 1001,
+          "audits": 1
+        },
+        {
+          "payment": "CARD-245",
+          "status": "Open",
+          "case_number": 1002,
+          "audits": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Please escalate my loan dispute.",
+      "visibleMs": 123,
+      "correctCard": true,
+      "input": "Please escalate my loan dispute.",
+      "borrower": "asha",
+      "reply": [
+        "Case 1001 for PAY-804 is open. I can send this existing dispute to a servicing supervisor. Say “I confirm” or choose Confirm escalation."
+      ]
+    },
+    {
+      "prompt": "I confirm the escalation.",
+      "visibleMs": 80,
+      "correctCard": true,
+      "input": "I confirm the escalation.",
+      "borrower": "asha",
+      "reply": [
+        "I’ve sent case 1001 for PAY-804 to a servicing supervisor. Its status is Escalated."
+      ]
+    },
+    {
+      "prompt": "Show me my interaction history.",
+      "visibleMs": 72,
+      "correctCard": true,
+      "input": "Show me my interaction history.",
+      "borrower": "asha",
+      "reply": [
+        "Here are your latest 10 recorded interactions."
+      ],
+      "tables": [
+        "Servicing interaction history\nDate and time (IST)\tChannel\tInteraction\n28 Nov 2026, 1:06 pm\tText\tEscalated case 1001 for PAY-804 to a servicing supervisor.\n28 Nov 2026, 1:06 pm\tText\tChecked dispute status.\n28 Nov 2026, 1:06 pm\tText\tOpened dispute case 1002 for CARD-245.\n28 Nov 2026, 1:06 pm\tText\tReviewed a payment dispute before filing.\n28 Nov 2026, 1:06 pm\tText\tOpened dispute case 1001 for PAY-804.\n28 Nov 2026, 1:06 pm\tText\tReviewed a payment dispute before filing.\n28 Nov 2026, 1:06 pm\tText\tRequested a prepayment estimate.\n28 Nov 2026, 1:06 pm\tText\tReviewed a payment dispute before filing.\n28 Nov 2026, 1:06 pm\tText\tReviewed the loan instalment. Requested a prepayment estimate.\n28 Nov 2026, 1:06 pm\tText\tReviewed the loan instalment."
+      ],
+      "cases": [
+        {
+          "payment": "PAY-804",
+          "status": "Escalated",
+          "case_number": 1001,
+          "audits": 1
+        },
+        {
+          "payment": "CARD-245",
+          "status": "Open",
+          "case_number": 1002,
+          "audits": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "concurrentDistinctConfirmations": 24,
+  "loanCases": 12,
+  "cardCases": 12,
+  "caseAudits": 24,
+  "errors": 0,
+  "p50Ms": 264.6445000000001,
+  "p95Ms": 302.67712499999993,
+  "cache": [
+    {
+      "cache": "cold",
+      "policyCalls": 2,
+      "totalMs": 106.12
+    },
+    {
+      "cache": "warm",
+      "policyCalls": 1,
+      "totalMs": 40.29
+    }
+  ]
+}

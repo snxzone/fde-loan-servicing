@@ -1,0 +1,150 @@
+[
+  {
+    "scenario": "options",
+    "passed": null
+  },
+  {
+    "scenario": "voice-options",
+    "passed": null
+  },
+  {
+    "scenario": "account",
+    "passed": null
+  },
+  {
+    "scenario": "voice-account",
+    "passed": null
+  },
+  {
+    "scenario": "loan-overview",
+    "passed": true,
+    "started": "2026-11-27T10:32:53.393Z",
+    "durationSeconds": 4
+  },
+  {
+    "scenario": "voice-loan-overview",
+    "passed": true,
+    "started": "2026-11-27T10:32:46.385Z",
+    "durationSeconds": 127
+  },
+  {
+    "scenario": "options-faults",
+    "passed": null
+  },
+  {
+    "scenario": "voice-options-faults",
+    "passed": null
+  },
+  {
+    "scenario": "unit",
+    "passed": null
+  },
+  {
+    "scenario": "browser-ui",
+    "passed": null
+  },
+  {
+    "scenario": "problem-a",
+    "passed": null
+  },
+  {
+    "scenario": "voice-problem-a",
+    "passed": null
+  },
+  {
+    "scenario": "voice-context",
+    "passed": null
+  },
+  {
+    "scenario": "voice-clarify",
+    "passed": null
+  },
+  {
+    "scenario": "voice-recall",
+    "passed": null
+  },
+  {
+    "scenario": "voice-policy",
+    "passed": null
+  },
+  {
+    "scenario": "voice-escalation",
+    "passed": null
+  },
+  {
+    "scenario": "voice-policy-faults",
+    "passed": null
+  },
+  {
+    "scenario": "interaction",
+    "passed": null
+  },
+  {
+    "scenario": "interaction-echo",
+    "passed": null
+  },
+  {
+    "scenario": "voice-visible",
+    "passed": null
+  },
+  {
+    "scenario": "voice-slow",
+    "passed": null
+  },
+  {
+    "scenario": "dispute-loan",
+    "passed": null
+  },
+  {
+    "scenario": "amplified-loan",
+    "passed": null
+  },
+  {
+    "scenario": "delayed-echo-loan",
+    "passed": null
+  },
+  {
+    "scenario": "quiet-caller-loan",
+    "passed": null
+  },
+  {
+    "scenario": "dispute-card",
+    "passed": null
+  },
+  {
+    "scenario": "amplified-card",
+    "passed": null
+  },
+  {
+    "scenario": "delayed-echo-card",
+    "passed": null
+  },
+  {
+    "scenario": "quiet-caller-card",
+    "passed": null
+  },
+  {
+    "scenario": "text-30",
+    "passed": null
+  },
+  {
+    "scenario": "voice-30",
+    "passed": null
+  },
+  {
+    "scenario": "faults",
+    "passed": null
+  },
+  {
+    "scenario": "actions",
+    "passed": null
+  },
+  {
+    "scenario": "load",
+    "passed": null
+  },
+  {
+    "scenario": "intermittent",
+    "passed": null
+  }
+]

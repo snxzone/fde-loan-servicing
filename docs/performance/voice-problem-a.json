@@ -1,0 +1,30 @@
+{
+  "mode": "voice-problem-a",
+  "requested": 2,
+  "results": [
+    {
+      "spoken": "My E M I increased this month, why? And if I make a fifty thousand rupee prepayment today, how much interest would I save?",
+      "correctCard": true,
+      "spokenVerified": true,
+      "visibleMs": 1897,
+      "firstAudibleMs": 3292,
+      "paragraphs": [
+        "Your EMI on loan 4812 went up by ₹278.56, from ₹13,843.48 to ₹14,122.04. The rate reset from 10% to 12% on 1 November.",
+        "Prepaying ₹50,000.00 today would save about ₹12,393.94 in interest. After the ₹500.00 prepayment fee, you’d save ₹11,893.94 overall, assuming you keep your current EMI."
+      ],
+      "transcript": " The rate reset from 10 percent to 12 percent on 1 November, so the EMI went up two hundred seventy eight rupees and fifty six paise. On fifty thousand rupees, you'd save twelve thousand three hundred ninety three rupees and ninety four paise in interest, or eleven thousand eight hundred ninety three rupees and ninety four paise after the five hundred rupee fee."
+    },
+    {
+      "spoken": "My E M I increased this month, why? And if I make a fifty thousand rupee prepayment today, how much interest would I save?",
+      "correctCard": true,
+      "spokenVerified": true,
+      "visibleMs": 1923,
+      "firstAudibleMs": 2639,
+      "paragraphs": [
+        "Your EMI on loan 4812 went up by ₹278.56, from ₹13,843.48 to ₹14,122.04. The rate reset from 10% to 12% on 1 November.",
+        "Prepaying ₹50,000.00 today would save about ₹12,393.94 in interest. After the ₹500.00 prepayment fee, you’d save ₹11,893.94 overall, assuming you keep your current EMI."
+      ],
+      "transcript": " Your rate reset from ten percent to twelve percent on November first, so your EMI increased by two hundred seventy-eight rupees and fifty-six paise. And if you prepay fifty thousand today, you’d save twelve thousand three hundred ninety-three rupees and ninety-four paise in interest, or eleven thousand eight hundred ninety-three rupees and ninety-four paise after the five hundred rupee fee."
+    }
+  ]
+}

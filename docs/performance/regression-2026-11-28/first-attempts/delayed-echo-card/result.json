@@ -1,0 +1,7 @@
+{
+  "scenario": "delayed-echo-card",
+  "passed": false,
+  "started": "2026-11-28T07:49:16.424Z",
+  "durationSeconds": 88,
+  "error": "Scenario exited unsuccessfully\n\n1 !== 0\n"
+}

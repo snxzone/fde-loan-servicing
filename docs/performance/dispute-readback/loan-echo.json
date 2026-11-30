@@ -1,0 +1,61 @@
+{
+  "mode": "voice-case",
+  "requested": 1,
+  "results": [
+    {
+      "correctCard": true,
+      "payment": "PAY-804",
+      "slowBackend": true,
+      "playbackEchoGain": 1.5,
+      "playbackEchoDelayMs": 275,
+      "paymentLookupsMs": [
+        757.05,
+        761.2
+      ],
+      "verificationMs": [
+        13737.91
+      ],
+      "readbackPhases": [
+        {
+          "operation": "voice.readback.record",
+          "ms": 11630.4,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_transcript",
+          "ms": 3.7,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_audio",
+          "ms": 2103.53,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.verify",
+          "ms": 13737.91,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.cache.hit",
+          "ms": 0.02,
+          "outcome": "ok"
+        }
+      ],
+      "questionEndToPreviewMs": 2383,
+      "questionEndToFirstReadbackAudioMs": 15989,
+      "replayRequestEndToFirstAudioMs": 1628,
+      "readbackAudioDurationMs": 7550,
+      "interruptedLocalPlayoutMs": 109,
+      "blockedSpokenConfirmationDuringReadback": true,
+      "caseOpenedOnlyAfterExplicitConfirmation": true,
+      "caseAuditRows": 1,
+      "spokenReadback": true,
+      "spokenConfirmation": true,
+      "receiptRecovered": true,
+      "spokenStatus": true,
+      "statusTranscript": " Your dispute for payment PAY dash eight zero four is open. The case reference is in the chat.",
+      "statusPlayoutSpanMs": 5840
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+[
+  {
+    "scenario": "options",
+    "passed": true,
+    "started": "2026-11-27T09:48:03.588Z",
+    "durationSeconds": 7
+  },
+  {
+    "scenario": "voice-options",
+    "passed": true,
+    "started": "2026-11-27T09:48:03.584Z",
+    "durationSeconds": 250
+  },
+  {
+    "scenario": "account",
+    "passed": true,
+    "started": "2026-11-27T09:54:51.005Z",
+    "durationSeconds": 3
+  },
+  {
+    "scenario": "voice-account",
+    "passed": true,
+    "started": "2026-11-27T09:55:53.973Z",
+    "durationSeconds": 188
+  },
+  {
+    "scenario": "options-faults",
+    "passed": true,
+    "started": "2026-11-27T10:09:01.779Z",
+    "durationSeconds": 6
+  },
+  {
+    "scenario": "voice-options-faults",
+    "passed": true,
+    "started": "2026-11-27T10:09:01.776Z",
+    "durationSeconds": 134
+  },
+  {
+    "scenario": "unit",
+    "passed": true,
+    "started": "2026-11-27T10:09:56.607Z",
+    "durationSeconds": 11
+  },
+  {
+    "scenario": "browser-ui",
+    "passed": true,
+    "started": "2026-11-27T09:48:22.095Z",
+    "durationSeconds": 4
+  },
+  {
+    "scenario": "problem-a",
+    "passed": true,
+    "started": "2026-11-27T10:09:53.792Z",
+    "durationSeconds": 3
+  },
+  {
+    "scenario": "voice-problem-a",
+    "passed": true,
+    "started": "2026-11-27T10:09:53.795Z",
+    "durationSeconds": 39
+  },
+  {
+    "scenario": "voice-context",
+    "passed": true,
+    "started": "2026-11-27T10:08:07.253Z",
+    "durationSeconds": 41
+  },
+  {
+    "scenario": "voice-clarify",
+    "passed": true,
+    "started": "2026-11-27T10:07:24.536Z",
+    "durationSeconds": 53
+  },
+  {
+    "scenario": "voice-recall",
+    "passed": true,
+    "started": "2026-11-27T09:50:52.582Z",
+    "durationSeconds": 96
+  },
+  {
+    "scenario": "voice-policy",
+    "passed": true,
+    "started": "2026-11-27T09:55:05.439Z",
+    "durationSeconds": 68
+  },
+  {
+    "scenario": "voice-escalation",
+    "passed": true,
+    "started": "2026-11-27T09:55:28.319Z",
+    "durationSeconds": 94
+  },
+  {
+    "scenario": "voice-policy-faults",
+    "passed": true,
+    "started": "2026-11-27T09:56:13.300Z",
+    "durationSeconds": 44
+  },
+  {
+    "scenario": "interaction",
+    "passed": true,
+    "started": "2026-11-27T09:53:21.137Z",
+    "durationSeconds": 25
+  },
+  {
+    "scenario": "interaction-echo",
+    "passed": true,
+    "started": "2026-11-27T09:53:31.994Z",
+    "durationSeconds": 26
+  },
+  {
+    "scenario": "voice-visible",
+    "passed": true,
+    "started": "2026-11-27T09:53:46.549Z",
+    "durationSeconds": 57
+  },
+  {
+    "scenario": "voice-slow",
+    "passed": true,
+    "started": "2026-11-27T09:53:57.765Z",
+    "durationSeconds": 19
+  },
+  {
+    "scenario": "dispute-loan",
+    "passed": true,
+    "started": "2026-11-27T10:07:57.755Z",
+    "durationSeconds": 101
+  },
+  {
+    "scenario": "amplified-loan",
+    "passed": true,
+    "started": "2026-11-27T10:04:30.233Z",
+    "durationSeconds": 100
+  },
+  {
+    "scenario": "delayed-echo-loan",
+    "passed": true,
+    "started": "2026-11-27T10:06:10.397Z",
+    "durationSeconds": 107
+  },
+  {
+    "scenario": "quiet-caller-loan",
+    "passed": true,
+    "started": "2026-11-27T10:02:39.414Z",
+    "durationSeconds": 104
+  },
+  {
+    "scenario": "dispute-card",
+    "passed": true,
+    "started": "2026-11-27T10:07:57.122Z",
+    "durationSeconds": 101
+  },
+  {
+    "scenario": "amplified-card",
+    "passed": true,
+    "started": "2026-11-27T10:02:39.417Z",
+    "durationSeconds": 111
+  },
+  {
+    "scenario": "delayed-echo-card",
+    "passed": true,
+    "started": "2026-11-27T10:06:08.863Z",
+    "durationSeconds": 108
+  },
+  {
+    "scenario": "quiet-caller-card",
+    "passed": true,
+    "started": "2026-11-27T10:04:23.847Z",
+    "durationSeconds": 105
+  },
+  {
+    "scenario": "text-30",
+    "passed": true,
+    "started": "2026-11-27T09:59:11.277Z",
+    "durationSeconds": 29
+  },
+  {
+    "scenario": "voice-30",
+    "passed": true,
+    "started": "2026-11-27T10:08:48.473Z",
+    "durationSeconds": 312
+  },
+  {
+    "scenario": "faults",
+    "passed": true,
+    "started": "2026-11-27T09:59:39.977Z",
+    "durationSeconds": 6
+  },
+  {
+    "scenario": "actions",
+    "passed": true,
+    "started": "2026-11-27T09:59:45.676Z",
+    "durationSeconds": 1
+  },
+  {
+    "scenario": "load",
+    "passed": true,
+    "started": "2026-11-27T10:04:55.134Z",
+    "durationSeconds": 180
+  },
+  {
+    "scenario": "intermittent",
+    "passed": true,
+    "started": "2026-11-27T10:07:55.552Z",
+    "durationSeconds": 5
+  }
+]

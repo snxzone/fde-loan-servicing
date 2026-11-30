@@ -1,0 +1,67 @@
+{
+  "mode": "voice-case",
+  "requested": 1,
+  "results": [
+    {
+      "correctCard": true,
+      "payment": "PAY-804",
+      "slowBackend": true,
+      "playbackEchoGain": 1.5,
+      "callerPauseGain": 1,
+      "playbackEchoDelayMs": 275,
+      "paymentLookupsMs": [
+        761.22,
+        758.22
+      ],
+      "verificationMs": [
+        12905.46
+      ],
+      "readbackPhases": [
+        {
+          "operation": "voice.readback.record",
+          "ms": 12231.28,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_transcript",
+          "ms": 2.78,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_audio",
+          "ms": 671.02,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.verify",
+          "ms": 12905.46,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.cache.hit",
+          "ms": 0.06,
+          "outcome": "ok"
+        }
+      ],
+      "questionEndToPreviewMs": 2364,
+      "questionEndToFirstReadbackAudioMs": 15426,
+      "replayRequestEndToFirstAudioMs": 1997,
+      "readbackAudioDurationMs": 8250,
+      "interruptedLocalPlayoutMs": 197,
+      "nonConsentPausedWithoutSubmitting": true,
+      "confirmedDuringReadback": true,
+      "filedReviewReplayed": true,
+      "confirmToReceiptMs": 3600,
+      "firstConfirmation": " Your dispute for payment reference P A Y 8 0 4 is open. The case reference is in the chat.",
+      "repeatedConfirmation": " You’ve already confirmed the loan payment dispute. Your case is open. Is there anything else I can help with?",
+      "caseOpenedOnlyAfterExplicitConfirmation": true,
+      "caseAuditRows": 1,
+      "spokenReadback": true,
+      "spokenConfirmation": true,
+      "receiptRecovered": true,
+      "spokenStatus": true,
+      "statusTranscript": " Your dispute for payment reference P A Y eight zero four is open. The case reference is in the chat.",
+      "statusPlayoutSpanMs": 6741
+    }
+  ]
+}

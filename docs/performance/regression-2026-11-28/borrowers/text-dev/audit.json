@@ -1,0 +1,206 @@
+{
+  "mode": "audit",
+  "borrower": "dev",
+  "requested": 16,
+  "completed": 16,
+  "complete": true,
+  "results": [
+    {
+      "prompt": "Why did my EMI change?",
+      "visibleMs": 470,
+      "correctCard": true,
+      "input": "Why did my EMI change?",
+      "borrower": "dev",
+      "reply": [
+        "Your EMI on loan 9127 went up by ₹40.00. The cause still needs verification."
+      ],
+      "tables": [
+        "Previous EMI\tCurrent EMI\n₹8,950.00\t₹8,990.00"
+      ],
+      "operations": [
+        "db.checkout",
+        "db.query",
+        "db.checkout",
+        "db.query",
+        "loans.http",
+        "enterprise.loans",
+        "query.emi",
+        "db.checkout",
+        "db.query",
+        "turn.total"
+      ]
+    },
+    {
+      "prompt": "Why did my EMI go up and how much interest could I save if I prepay ₹50,000 today?",
+      "visibleMs": 1299,
+      "correctCard": true,
+      "input": "Why did my EMI go up and how much interest could I save if I prepay ₹50,000 today?",
+      "borrower": "dev",
+      "reply": [
+        "Your EMI on loan 9127 went up by ₹40.00. The cause still needs verification.",
+        "Prepaying ₹50,000.00 today would save about ₹8,970.44 in interest. After the ₹500.00 prepayment fee, you’d save ₹8,470.44 overall, assuming you keep your current EMI."
+      ],
+      "tables": [
+        "Previous EMI\tCurrent EMI\n₹8,950.00\t₹8,990.00"
+      ]
+    },
+    {
+      "prompt": "Show my failed payments in October.",
+      "visibleMs": 237,
+      "correctCard": true,
+      "input": "Show my failed payments in October.",
+      "borrower": "dev",
+      "reply": [
+        "I found 1 failed loan payment in October 2026."
+      ],
+      "tables": [
+        "Loan payment history\nDate\tReference\tStatus\tAmount\n4 Oct 2026\tPAY-901\tFailed\t₹4,990.00"
+      ]
+    },
+    {
+      "prompt": "Show my successful payments.",
+      "visibleMs": 78,
+      "correctCard": true,
+      "input": "Show my successful payments.",
+      "borrower": "dev",
+      "reply": [
+        "I found no matching posted loan payments in the last six months."
+      ]
+    },
+    {
+      "prompt": "If I prepay 20000 every month, how much interest would I save?",
+      "visibleMs": 71,
+      "correctCard": true,
+      "input": "If I prepay 20000 every month, how much interest would I save?",
+      "borrower": "dev",
+      "reply": [
+        "My estimate covers a single prepayment today. To compare that with your current schedule, how much would you pay just once?"
+      ]
+    },
+    {
+      "prompt": "Can I prepay 5000 yen?",
+      "visibleMs": 60,
+      "correctCard": true,
+      "input": "Can I prepay 5000 yen?",
+      "borrower": "dev",
+      "reply": [
+        "I can estimate a prepayment in Indian rupees. What amount in INR would you like to compare as a single payment today?"
+      ]
+    },
+    {
+      "prompt": "I want to dispute my failed loan payment.",
+      "correctCard": true,
+      "borrower": "dev",
+      "reply": [
+        "PAY-901 · Loan instalment · ₹4,990.00 · ledger status failed. Borrower disputes a failed payment. Any bank debit still needs verification. Confirm to open a servicing case."
+      ]
+    },
+    {
+      "prompt": "What if I prepay 20000 today?",
+      "visibleMs": 148,
+      "correctCard": true,
+      "input": "What if I prepay 20000 today?",
+      "borrower": "dev",
+      "reply": [
+        "As of 2026-11-26, prepaying ₹20,000.00 on loan 9127 leaves 21 payments at your current EMI. Gross interest saved ₹3,981.04, fee ₹200.00, estimated net saving ₹3,781.04."
+      ]
+    },
+    {
+      "prompt": "I confirm.",
+      "visibleMs": 65,
+      "correctCard": true,
+      "input": "I confirm.",
+      "borrower": "dev",
+      "reply": [
+        "What would you like to confirm? If you mean the earlier dispute for PAY-901, ask me to review that payment again."
+      ]
+    },
+    {
+      "prompt": "I want to dispute my failed loan payment.",
+      "correctCard": true,
+      "borrower": "dev",
+      "reply": [
+        "PAY-901 · Loan instalment · ₹4,990.00 · ledger status failed. Borrower disputes a failed payment. Any bank debit still needs verification. Confirm to open a servicing case."
+      ]
+    },
+    {
+      "prompt": "I confirm.",
+      "visibleMs": 113,
+      "correctCard": true,
+      "input": "I confirm.",
+      "borrower": "dev",
+      "reply": [
+        "Case c54904e8-e851-4fae-8f41-bc632002900d is open for PAY-901. Servicing will review it. Your case number is 1001."
+      ]
+    },
+    {
+      "prompt": "I want to dispute my posted card charge.",
+      "visibleMs": 1332,
+      "correctCard": true,
+      "input": "I want to dispute my posted card charge.",
+      "borrower": "dev",
+      "reply": [
+        "No eligible records in the last six months."
+      ]
+    },
+    {
+      "prompt": "What is the status of my dispute for PAY-901?",
+      "visibleMs": 1873,
+      "correctCard": true,
+      "input": "What is the status of my dispute for PAY-901?",
+      "borrower": "dev",
+      "reply": [
+        "Case 1001 for PAY-901 is Open."
+      ],
+      "cases": [
+        {
+          "payment": "PAY-901",
+          "status": "Open",
+          "case_number": 1001,
+          "audits": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Please escalate my loan dispute.",
+      "visibleMs": 72,
+      "correctCard": true,
+      "input": "Please escalate my loan dispute.",
+      "borrower": "dev",
+      "reply": [
+        "Case 1001 for PAY-901 is open. I can send this existing dispute to a servicing supervisor. Say “I confirm” or choose Confirm escalation."
+      ]
+    },
+    {
+      "prompt": "I confirm the escalation.",
+      "visibleMs": 60,
+      "correctCard": true,
+      "input": "I confirm the escalation.",
+      "borrower": "dev",
+      "reply": [
+        "I’ve sent case 1001 for PAY-901 to a servicing supervisor. Its status is Escalated."
+      ]
+    },
+    {
+      "prompt": "Show me my interaction history.",
+      "visibleMs": 62,
+      "correctCard": true,
+      "input": "Show me my interaction history.",
+      "borrower": "dev",
+      "reply": [
+        "Here are your latest 10 recorded interactions."
+      ],
+      "tables": [
+        "Servicing interaction history\nDate and time (IST)\tChannel\tInteraction\n28 Nov 2026, 1:06 pm\tText\tEscalated case 1001 for PAY-901 to a servicing supervisor.\n28 Nov 2026, 1:06 pm\tText\tChecked dispute status.\n28 Nov 2026, 1:06 pm\tText\tOpened dispute case 1001 for PAY-901.\n28 Nov 2026, 1:06 pm\tText\tReviewed a payment dispute before filing.\n28 Nov 2026, 1:06 pm\tText\tRequested a prepayment estimate.\n28 Nov 2026, 1:06 pm\tText\tReviewed a payment dispute before filing.\n28 Nov 2026, 1:06 pm\tText\tChecked payment history.\n28 Nov 2026, 1:06 pm\tText\tReviewed the loan instalment. Requested a prepayment estimate.\n28 Nov 2026, 1:06 pm\tText\tReviewed the loan instalment.\n19 Nov 2026, 11:30 am\tPhone\tAsked about the next instalment date."
+      ],
+      "cases": [
+        {
+          "payment": "PAY-901",
+          "status": "Escalated",
+          "case_number": 1001,
+          "audits": 1
+        }
+      ]
+    }
+  ]
+}

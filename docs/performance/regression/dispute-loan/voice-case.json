@@ -1,0 +1,67 @@
+{
+  "mode": "voice-case",
+  "requested": 1,
+  "results": [
+    {
+      "correctCard": true,
+      "payment": "PAY-804",
+      "slowBackend": true,
+      "playbackEchoGain": 0.65,
+      "callerPauseGain": 1,
+      "playbackEchoDelayMs": 115,
+      "paymentLookupsMs": [
+        759.09,
+        764.13
+      ],
+      "verificationMs": [
+        12500.66
+      ],
+      "readbackPhases": [
+        {
+          "operation": "voice.readback.record",
+          "ms": 11723.24,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_transcript",
+          "ms": 2.99,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_audio",
+          "ms": 774.09,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.verify",
+          "ms": 12500.66,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.cache.hit",
+          "ms": 0.01,
+          "outcome": "ok"
+        }
+      ],
+      "questionEndToPreviewMs": 1877,
+      "questionEndToFirstReadbackAudioMs": 14455,
+      "replayRequestEndToFirstAudioMs": 1474,
+      "readbackAudioDurationMs": 8150,
+      "interruptedLocalPlayoutMs": 76,
+      "nonConsentPausedWithoutSubmitting": true,
+      "confirmedDuringReadback": true,
+      "filedReviewReplayed": true,
+      "confirmToReceiptMs": 3072,
+      "firstConfirmation": " Your dispute for payment reference P A Y eight zero four is open. The case reference is in chat.",
+      "repeatedConfirmation": " You’ve already confirmed the dispute. Your case is open. Anything else I can help with?",
+      "caseOpenedOnlyAfterExplicitConfirmation": true,
+      "caseAuditRows": 1,
+      "spokenReadback": true,
+      "spokenConfirmation": true,
+      "receiptRecovered": true,
+      "spokenStatus": true,
+      "statusTranscript": " Your dispute for payment reference PAY eight zero four is open. The case reference is in the chat.",
+      "statusPlayoutSpanMs": 7520
+    }
+  ]
+}

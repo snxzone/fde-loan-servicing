@@ -1,0 +1,87 @@
+{
+  "note": "Synthetic speech renderer stalled before the second prompt in one caller. Partial run, excluded from the final comparison.",
+  "sessions": [
+    {
+      "mode": "voice",
+      "requested": 6,
+      "results": [
+        {
+          "journey": 0,
+          "cardMs": 1424,
+          "correctCard": true,
+          "audioDetected": true,
+          "firstAudioMs": 2549,
+          "firstVerifiedTranscriptMs": 3508,
+          "firstUsefulPlayoutEstimateMs": 3949,
+          "syntheticOutput": " Up \u20b9278.56. Your EMI is \u20b914,122.04. The rate reset from 10 percent to 12 percent on 1 November."
+        }
+      ]
+    },
+    {
+      "mode": "voice",
+      "requested": 6,
+      "results": [
+        {
+          "journey": 0,
+          "cardMs": 1424,
+          "correctCard": true,
+          "audioDetected": true,
+          "firstAudioMs": 3148,
+          "firstVerifiedTranscriptMs": 4482,
+          "firstUsefulPlayoutEstimateMs": 4948,
+          "syntheticOutput": " Up rupee two hundred seventy eight and fifty six paise. Your EMI is rupee fourteen thousand one hundred twenty two and four paise. The rate reset from ten percent to twelve percent on 1 November."
+        },
+        {
+          "journey": 1,
+          "cardMs": 1877,
+          "correctCard": true,
+          "audioDetected": true,
+          "firstAudioMs": 3457,
+          "firstVerifiedTranscriptMs": 3166,
+          "firstUsefulPlayoutEstimateMs": 3857,
+          "syntheticOutput": " \u20b95,083.08 estimated net saving. 23 payments left after a fee of \u20b9200.00."
+        },
+        {
+          "journey": 2,
+          "cardMs": 1959,
+          "correctCard": true,
+          "audioDetected": true,
+          "firstAudioMs": 3500,
+          "firstVerifiedTranscriptMs": 3256,
+          "firstUsefulPlayoutEstimateMs": 3900,
+          "syntheticOutput": " \u20b98,400.00 failed. Reference PAY dash 804."
+        },
+        {
+          "journey": 0,
+          "cardMs": 1970,
+          "correctCard": true,
+          "audioDetected": true,
+          "firstAudioMs": 3690,
+          "firstVerifiedTranscriptMs": 4928,
+          "firstUsefulPlayoutEstimateMs": 5490,
+          "syntheticOutput": " Up rupee two hundred seventy eight and fifty six paise. Your EMI is rupee fourteen thousand one hundred twenty two and four paise. The rate reset from ten percent to twelve percent on 1 November."
+        },
+        {
+          "journey": 1,
+          "cardMs": 2387,
+          "correctCard": true,
+          "audioDetected": true,
+          "firstAudioMs": 3770,
+          "firstVerifiedTranscriptMs": 3509,
+          "firstUsefulPlayoutEstimateMs": 4170,
+          "syntheticOutput": " \u20b95,083.08 estimated net saving. 23 payments left after a fee of \u20b9200.00."
+        },
+        {
+          "journey": 2,
+          "cardMs": 2586,
+          "correctCard": true,
+          "audioDetected": true,
+          "firstAudioMs": 3635,
+          "firstVerifiedTranscriptMs": 3241,
+          "firstUsefulPlayoutEstimateMs": 4035,
+          "syntheticOutput": " \u20b98,400.00 failed. Reference PAY dash 804."
+        }
+      ]
+    }
+  ]
+}

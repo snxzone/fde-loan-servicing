@@ -1,0 +1,67 @@
+{
+  "mode": "voice-case",
+  "requested": 1,
+  "results": [
+    {
+      "correctCard": true,
+      "payment": "CARD-245",
+      "slowBackend": true,
+      "playbackEchoGain": 1.5,
+      "callerPauseGain": 1,
+      "playbackEchoDelayMs": 275,
+      "paymentLookupsMs": [
+        758.27,
+        763.39
+      ],
+      "verificationMs": [
+        16861.29
+      ],
+      "readbackPhases": [
+        {
+          "operation": "voice.readback.record",
+          "ms": 15066.04,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_transcript",
+          "ms": 3.8,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_audio",
+          "ms": 1791.23,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.verify",
+          "ms": 16861.29,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.cache.hit",
+          "ms": 0.03,
+          "outcome": "ok"
+        }
+      ],
+      "questionEndToPreviewMs": 2155,
+      "questionEndToFirstReadbackAudioMs": 19001,
+      "replayRequestEndToFirstAudioMs": 1611,
+      "readbackAudioDurationMs": 10450,
+      "interruptedLocalPlayoutMs": 126,
+      "nonConsentPausedWithoutSubmitting": true,
+      "confirmedDuringReadback": true,
+      "filedReviewReplayed": true,
+      "confirmToReceiptMs": 3072,
+      "firstConfirmation": " Your dispute for payment reference C A R D two four five is open. The case reference is in the chat.",
+      "repeatedConfirmation": " You’ve already confirmed the card dispute. Your case is open. Anything else I can help with?",
+      "caseOpenedOnlyAfterExplicitConfirmation": true,
+      "caseAuditRows": 1,
+      "spokenReadback": true,
+      "spokenConfirmation": true,
+      "receiptRecovered": true,
+      "spokenStatus": true,
+      "statusTranscript": " Your dispute for payment reference C A R D two four five is open. The case reference is in the chat.",
+      "statusPlayoutSpanMs": 6880
+    }
+  ]
+}

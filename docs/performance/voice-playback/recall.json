@@ -1,0 +1,55 @@
+{
+  "mode": "voice-recall",
+  "requested": 1,
+  "results": [
+    {
+      "spoken": "Why did my E M I change?",
+      "correctCard": true,
+      "spokenVerified": true,
+      "playoutSpanMs": 9341,
+      "transcript": " Let me see. Your rate reset from 10% to 12% on 1 November, so your EMI went up by two hundred seventy-eight rupees and fifty-six paise.",
+      "reconnected": false
+    },
+    {
+      "spoken": "Can you repeat my last query?",
+      "correctCard": true,
+      "spokenVerified": true,
+      "playoutSpanMs": 1959,
+      "transcript": " You said, “Why did my EMI change?”",
+      "reconnected": false,
+      "verificationNote": "The original matcher rejected the natural prefix “You said”. The complete question was audible."
+    },
+    {
+      "spoken": "What was the last I asked?",
+      "correctCard": true,
+      "spokenVerified": true,
+      "playoutSpanMs": 2100,
+      "transcript": " You asked, “Why did my EMI change?”",
+      "reconnected": false
+    },
+    {
+      "spoken": "I couldn't hear you. Say that again.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "playoutSpanMs": 9220,
+      "transcript": " You said, “Why did my EMI change?” Your rate reset from 10% to 12% on 1 November, so your EMI went up by two hundred seventy-eight rupees and fifty-six paise.",
+      "reconnected": false
+    },
+    {
+      "spoken": "Repeat my last estimate.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "playoutSpanMs": 8341,
+      "transcript": " Eleven thousand eight hundred ninety-three rupees and ninety-four paise in estimated net saving, with twenty payments left. The fee is five hundred rupees.",
+      "reconnected": false
+    },
+    {
+      "spoken": "What did I just ask?",
+      "correctCard": true,
+      "spokenVerified": true,
+      "playoutSpanMs": 2241,
+      "transcript": " You asked, “Why did my EMI change?”",
+      "reconnected": true
+    }
+  ]
+}

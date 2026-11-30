@@ -1,0 +1,48 @@
+{
+  "method": "65% gain, 115 ms delayed output fed into a virtual microphone",
+  "chrome": {
+    "before": {
+      "journey": 0,
+      "cardMs": 1416,
+      "correctCard": true,
+      "displayedPrompt": "Why did my EMI change",
+      "audioDetected": true,
+      "playoutSpanMs": 179,
+      "mutedGateAfterOutputMs": [
+        3044,
+        3044,
+        3491
+      ],
+      "firstAudioMs": 2849,
+      "firstVerifiedTranscriptMs": 3476,
+      "firstUsefulPlayoutEstimateMs": 3849,
+      "syntheticOutput": " Two hundred seventy-eight rupees"
+    },
+    "after": {
+      "journey": 0,
+      "cardMs": 1407,
+      "correctCard": true,
+      "displayedPrompt": "Why did my EMI change",
+      "audioDetected": true,
+      "playoutSpanMs": 13959,
+      "mutedGateAfterOutputMs": [],
+      "firstAudioMs": 2360,
+      "firstVerifiedTranscriptMs": 5441,
+      "firstUsefulPlayoutEstimateMs": 5960,
+      "syntheticOutput": " Let me check. Your EMI is fourteen thousand one hundred twenty-two rupees and four paise, which is two hundred seventy-eight rupees and fifty-six paise higher. The rate reset from ten percent to twelve percent on November first."
+    }
+  },
+  "inAppBrowser": [
+    {
+      "question": "Why did my EMI change?",
+      "playoutSpanMs": 9479,
+      "unexpectedMute": false
+    },
+    {
+      "question": "What was the last I asked?",
+      "playoutSpanMs": 2140,
+      "unexpectedMute": false,
+      "recalled": "Why did my EMI change"
+    }
+  ]
+}

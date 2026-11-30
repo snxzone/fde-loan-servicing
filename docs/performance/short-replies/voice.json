@@ -1,0 +1,229 @@
+{
+  "mode": "voice",
+  "requested": 6,
+  "results": [
+    {
+      "journey": 0,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 2360,
+      "firstVerifiedTranscriptMs": 5160,
+      "firstUsefulPlayoutEstimateMs": 5560,
+      "syntheticOutput": " Your current EMI is fourteen thousand one hundred twenty two rupees and four paise. It went up by two hundred seventy eight rupees and fifty six paise because your rate reset from ten percent to twelve percent on 1 November."
+    },
+    {
+      "journey": 1,
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(1) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 11000,
+          "end": 11200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " It",
+          "start": 11400,
+          "end": 11600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " went",
+          "start": 11600,
+          "end": 11800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " up",
+          "start": 11800,
+          "end": 12000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " by",
+          "start": 12000,
+          "end": 12200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " two",
+          "start": 12200,
+          "end": 12400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " hundred",
+          "start": 12400,
+          "end": 12600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " seventy",
+          "start": 12600,
+          "end": 12800
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " eight",
+          "start": 13200,
+          "end": 13400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 13400,
+          "end": 13600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " and",
+          "start": 13800,
+          "end": 14000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " fifty",
+          "start": 14000,
+          "end": 14200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " six",
+          "start": 14400,
+          "end": 14600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " paise",
+          "start": 14600,
+          "end": 14800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " because",
+          "start": 15200,
+          "end": 15400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " your",
+          "start": 15600,
+          "end": 15800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rate",
+          "start": 15800,
+          "end": 16000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " reset",
+          "start": 16000,
+          "end": 16200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " from",
+          "start": 16400,
+          "end": 16600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ten",
+          "start": 16600,
+          "end": 16800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " percent",
+          "start": 16800,
+          "end": 17000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " to",
+          "start": 17200,
+          "end": 17400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " twelve",
+          "start": 17400,
+          "end": 17600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " percent",
+          "start": 17800,
+          "end": 18000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " on",
+          "start": 18400,
+          "end": 18600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 1",
+          "start": 18800,
+          "end": 19000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " November.",
+          "start": 19000,
+          "end": 19200
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.usage.updated"
+        }
+      ],
+      "notice": []
+    },
+    {
+      "journey": 2,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 2527,
+      "firstVerifiedTranscriptMs": 7655,
+      "firstUsefulPlayoutEstimateMs": 8327,
+      "syntheticOutput": " I’m seeing one failed payment in the last six months: PAY dash eight zero four for eight thousand four hundred rupees, marked failed. If you’d like to dispute it, just tell me to raise a case on that record."
+    },
+    {
+      "journey": 0,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 2412,
+      "firstVerifiedTranscriptMs": 4813,
+      "firstUsefulPlayoutEstimateMs": 5412,
+      "syntheticOutput": " It changed because your rate reset from ten percent to twelve percent on 1 November. Your current EMI is fourteen thousand one hundred twenty two rupees and four paise, which is up by two hundred seventy eight rupees and fifty six paise."
+    },
+    {
+      "journey": 1,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 2477,
+      "firstVerifiedTranscriptMs": 5823,
+      "firstUsefulPlayoutEstimateMs": 6477,
+      "syntheticOutput": " As of today, prepaying twenty thousand rupees would leave twenty three payments at your current EMI. You’d save about five thousand two hundred eighty three rupees and eight paise in gross interest, less a two hundred rupee fee, for an estimated net saving of five thousand eighty three rupees and eight paise. Want to go ahead and apply that or should I check something else?"
+    },
+    {
+      "journey": 2,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 2788,
+      "firstVerifiedTranscriptMs": 8530,
+      "firstUsefulPlayoutEstimateMs": 9388,
+      "syntheticOutput": " For the last six months, I only see one failed payment: PAY dash eight zero four for eight thousand four hundred rupees. Tell me if you’d like to dispute that specific record."
+    }
+  ]
+}

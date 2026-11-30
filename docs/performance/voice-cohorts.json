@@ -1,0 +1,644 @@
+{
+  "groups": 5,
+  "requested": 30,
+  "results": [
+    {
+      "cohort": 1,
+      "journey": 0,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 1898,
+      "firstVerifiedTranscriptMs": 5149,
+      "firstUsefulPlayoutEstimateMs": 5698,
+      "syntheticOutput": " Let me check what changed. It went from 13,843 rupees and 48 paise to 14,122 rupees and 4 paise. That's an increase of 278 rupees and 56 paise. It changed because the rate reset from 10 percent to 12 percent on 1 November."
+    },
+    {
+      "cohort": 1,
+      "journey": 1,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 2537,
+      "firstVerifiedTranscriptMs": 10470,
+      "firstUsefulPlayoutEstimateMs": 11137,
+      "syntheticOutput": " Sure, let me see what a prepayment of that size would do. As of today, prepaying 20,000 rupees would leave 23 payments at your current EMI. It would save 5,283 rupees and 8 paise in interest, less a 200 rupee fee. So your estimated net saving would be 5,083 rupees and 8 paise."
+    },
+    {
+      "cohort": 1,
+      "journey": 2,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 2428,
+      "firstVerifiedTranscriptMs": 9952,
+      "firstUsefulPlayoutEstimateMs": 10828,
+      "syntheticOutput": " Okay, I'll pull up the failed ones. I see one failed payment in that window: reference PAY dash eight zero four for 8,400 rupees. If you wanna dispute any, just tell me which record to use."
+    },
+    {
+      "cohort": 1,
+      "journey": 0,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 2786,
+      "firstVerifiedTranscriptMs": 5900,
+      "firstUsefulPlayoutEstimateMs": 6586,
+      "syntheticOutput": " One sec, I'll check. It went from 13,843 rupees and 48 paise to 14,122 rupees and 4 paise. That's an increase of 278 rupees and 56 paise. It changed because your rate reset from 10 percent to 12 percent on 1 November."
+    },
+    {
+      "cohort": 1,
+      "journey": 1,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 2683,
+      "firstVerifiedTranscriptMs": 8155,
+      "firstUsefulPlayoutEstimateMs": 8883,
+      "syntheticOutput": " I'll check the impact quickly. If you prepay 20,000 rupees today, you'd have 23 payments left at your current EMI. The interest saving is 5,283 rupees and 8 paise, with a 200 rupee fee, so your estimated net saving is 5,083 rupees and 8 paise."
+    },
+    {
+      "cohort": 1,
+      "journey": 2,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 2971,
+      "firstVerifiedTranscriptMs": 10902,
+      "firstUsefulPlayoutEstimateMs": 11771,
+      "syntheticOutput": " Let me pull that up. I see one failed payment in the last six months: reference PAY dash eight zero four, for 8,400 rupees. If you'd like to dispute it, just tell me to use that record."
+    },
+    {
+      "cohort": 2,
+      "journey": 0,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 1790,
+      "firstVerifiedTranscriptMs": 11894,
+      "firstUsefulPlayoutEstimateMs": 12390,
+      "syntheticOutput": " I’ll check what triggered the change. It went up because your rate reset from 10 percent to 12 percent on 1 November. Your EMI moved from 13,843 rupees and 48 paise to 14,122 rupees and 04 paise, an increase of 278 rupees and 56 paise for loan 4812."
+    },
+    {
+      "cohort": 2,
+      "journey": 1,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 2611,
+      "firstVerifiedTranscriptMs": 8291,
+      "firstUsefulPlayoutEstimateMs": 9011,
+      "syntheticOutput": " Okay, running that. As of today, if you prepay 20,000 rupees, you’d have 23 payments left at the current EMI. You’d save 5,283 rupees and 08 paise in interest. After a 200 rupee fee, your estimated net saving is 5,083 rupees and 08 paise."
+    },
+    {
+      "cohort": 2,
+      "journey": 2,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 2460,
+      "firstVerifiedTranscriptMs": 10555,
+      "firstUsefulPlayoutEstimateMs": 11460,
+      "syntheticOutput": " Sure, I’ll pull that up. I’m seeing one failed payment in the last six months. Payment PAY dash 804 for 8,400 rupees. Which record do you want to dispute?"
+    },
+    {
+      "cohort": 2,
+      "journey": 0,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 2696,
+      "firstVerifiedTranscriptMs": 10871,
+      "firstUsefulPlayoutEstimateMs": 11696,
+      "syntheticOutput": " One sec, checking that. It’s due to your rate reset from 10 percent to 12 percent on 1 November. Your EMI went from 13,843 rupees and 48 paise to 14,122 rupees and 04 paise. That’s an increase of 278 rupees and 56 paise for loan 4812."
+    },
+    {
+      "cohort": 2,
+      "journey": 1,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 2590,
+      "firstVerifiedTranscriptMs": 7787,
+      "firstUsefulPlayoutEstimateMs": 8590,
+      "syntheticOutput": " Let me recalculate that. As of today, prepaying 20,000 rupees would leave 23 payments at the current EMI. You’d save 5,283 rupees and 08 paise in interest. After a 200 rupee fee, your estimated net saving is 5,083 rupees and 08 paise."
+    },
+    {
+      "cohort": 2,
+      "journey": 2,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 2843,
+      "firstVerifiedTranscriptMs": 8523,
+      "firstUsefulPlayoutEstimateMs": 9243,
+      "syntheticOutput": " Sure thing, pulling those up. I’m seeing one failed payment: PAY dash 804 for 8,400 rupees. Which record do you want to dispute?"
+    },
+    {
+      "cohort": 3,
+      "journey": 0,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 1470,
+      "firstVerifiedTranscriptMs": 7131,
+      "firstUsefulPlayoutEstimateMs": 7870,
+      "syntheticOutput": " Let me pull up the loan. Your EMI changed because the rate reset from ten percent to twelve percent on November first. It went from thirteen thousand eight hundred forty three rupee and forty eight paise to fourteen thousand one hundred twenty two rupee and four paise. That's an increase of two hundred seventy eight rupee and fifty six paise."
+    },
+    {
+      "cohort": 3,
+      "journey": 1,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 1873,
+      "firstVerifiedTranscriptMs": 7578,
+      "firstUsefulPlayoutEstimateMs": 8273,
+      "syntheticOutput": " Okay, let me check with twenty thousand rupee. Prepaying twenty thousand rupee today would still leave twenty three payments at the current EMI. You'd save about five thousand two hundred eighty three rupee and eight paise in interest, pay a two hundred rupee fee, for a net saving of five thousand eighty three rupee and eight paise."
+    },
+    {
+      "cohort": 3,
+      "journey": 2,
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(2) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupee",
+          "start": 47000,
+          "end": 47200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " and",
+          "start": 47200,
+          "end": 47400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " eight",
+          "start": 47600,
+          "end": 47800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " paise",
+          "start": 47800,
+          "end": 48000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " in",
+          "start": 48200,
+          "end": 48400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " interest",
+          "start": 48400,
+          "end": 48600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ",",
+          "start": 48800,
+          "end": 49000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " pay",
+          "start": 49200,
+          "end": 49400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " a",
+          "start": 49400,
+          "end": 49600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " two",
+          "start": 49600,
+          "end": 49800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " hundred",
+          "start": 49800,
+          "end": 50000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupee",
+          "start": 50000,
+          "end": 50200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " fee",
+          "start": 50400,
+          "end": 50600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ",",
+          "start": 50600,
+          "end": 50800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " for",
+          "start": 50800,
+          "end": 51000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " a net",
+          "start": 51000,
+          "end": 51200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " saving",
+          "start": 51200,
+          "end": 51400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " of",
+          "start": 51600,
+          "end": 51800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " five",
+          "start": 52000,
+          "end": 52200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " thousand",
+          "start": 52400,
+          "end": 52600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " eighty",
+          "start": 52800,
+          "end": 53000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " three",
+          "start": 53200,
+          "end": 53400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupee",
+          "start": 53400,
+          "end": 53600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " and",
+          "start": 53800,
+          "end": 54000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " eight",
+          "start": 54200,
+          "end": 54400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " paise",
+          "start": 54400,
+          "end": 54600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 54600,
+          "end": 54800
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.usage.updated"
+        }
+      ],
+      "notice": []
+    },
+    {
+      "cohort": 3,
+      "journey": 0,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 1795,
+      "firstVerifiedTranscriptMs": 7412,
+      "firstUsefulPlayoutEstimateMs": 7995,
+      "syntheticOutput": " I'll confirm again. It changed because the interest rate reset from ten percent to twelve percent on November first. So your EMI went from thirteen thousand eight hundred forty three rupee and forty eight paise to fourteen thousand one hundred twenty two rupee and four paise. That's two hundred seventy eight rupee and fifty six paise more each month."
+    },
+    {
+      "cohort": 3,
+      "journey": 1,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 1712,
+      "firstVerifiedTranscriptMs": 6551,
+      "firstUsefulPlayoutEstimateMs": 7312,
+      "syntheticOutput": " Let me recheck that with twenty thousand rupee. Prepaying twenty thousand rupee today still leaves twenty three payments at your current EMI. You'd save about five thousand two hundred eighty three rupee and eight paise in interest, pay a fee of two hundred rupee, so your estimated net saving is five thousand eighty three rupee and eight paise, as of today."
+    },
+    {
+      "cohort": 3,
+      "journey": 2,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 1677,
+      "firstVerifiedTranscriptMs": 8490,
+      "firstUsefulPlayoutEstimateMs": 9077,
+      "syntheticOutput": " Sure, I'll bring that up. I see one failed payment in the last six months, for eight thousand four hundred rupee, labeled PAY dash eight zero four. Tell me which record you'd like to dispute if that's what you had in mind."
+    },
+    {
+      "cohort": 4,
+      "journey": 0,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 2037,
+      "firstVerifiedTranscriptMs": 4657,
+      "firstUsefulPlayoutEstimateMs": 5037,
+      "syntheticOutput": " Checking that. It rose from 13,843 rupees 48 paise to 14,122 rupees 04 paise, an increase of 278 rupees 56 paise. That’s because the rate reset from 10 percent to 12 percent on 1 November."
+    },
+    {
+      "cohort": 4,
+      "journey": 1,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 2929,
+      "firstVerifiedTranscriptMs": 7796,
+      "firstUsefulPlayoutEstimateMs": 8729,
+      "syntheticOutput": " One moment. If you prepay 20,000 rupees now, you'd have 23 payments left at the current EMI. Gross interest saved would be 5,283 rupees 08 paise. There's a 200 rupee fee, so estimated net saving is 5,083 rupees 08 paise. Do you want me to start that prepayment or hold?"
+    },
+    {
+      "cohort": 4,
+      "journey": 2,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 2356,
+      "firstVerifiedTranscriptMs": 10514,
+      "firstUsefulPlayoutEstimateMs": 11356,
+      "syntheticOutput": " Sure, I’ll pull those up. Over the last six months, there's one: reference PAY dash 804, for 8,400 rupees, marked failed. If you want to dispute it, tell me that reference and I can help start it."
+    },
+    {
+      "cohort": 4,
+      "journey": 0,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 2983,
+      "firstVerifiedTranscriptMs": 5810,
+      "firstUsefulPlayoutEstimateMs": 6583,
+      "syntheticOutput": " Right, checking that again. It rose from 13,843 rupees 48 paise to 14,122 rupees 04 paise, an increase of 278 rupees 56 paise. That’s because the rate reset from 10 percent to 12 percent on 1 November."
+    },
+    {
+      "cohort": 4,
+      "journey": 1,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 2829,
+      "firstVerifiedTranscriptMs": 7814,
+      "firstUsefulPlayoutEstimateMs": 8829,
+      "syntheticOutput": " Running that now. If you prepay 20,000 rupees now, you'd have 23 payments left at the current EMI. Gross interest saved would be 5,283 rupees 08 paise. There's a 200 rupee fee, so estimated net saving is 5,083 rupees 08 paise. Want me to start that prepayment or hold?"
+    },
+    {
+      "cohort": 4,
+      "journey": 2,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 2534,
+      "firstVerifiedTranscriptMs": 10209,
+      "firstUsefulPlayoutEstimateMs": 10934,
+      "syntheticOutput": " Sure, pulling that up. I see one failed payment in the last six months: reference PAY dash 804 for 8,400 rupees, marked failed. If you want to dispute it, just tell me that reference and I can help start it."
+    },
+    {
+      "cohort": 5,
+      "journey": 0,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 1891,
+      "firstVerifiedTranscriptMs": 11606,
+      "firstUsefulPlayoutEstimateMs": 12291,
+      "syntheticOutput": " Let me check your loan servicing details. It increased because your rate reset from 10 percent to 12 percent on 1 November. Your EMI went from 13,843 rupees and 48 paise to 14,122 rupees and 4 paise. That's an increase of 278 rupees and 56 paise on loan 4 8 1 2."
+    },
+    {
+      "cohort": 5,
+      "journey": 1,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 2158,
+      "firstVerifiedTranscriptMs": 7981,
+      "firstUsefulPlayoutEstimateMs": 8758,
+      "syntheticOutput": " Okay, checking how that prepayment would apply. A 20,000 rupee prepayment would save about 5,283 rupees and 8 paise in interest, but there's a 200 rupee fee, so net saving is about 5,083 rupees and 8 paise. You'd still have 23 payments left at the current EMI."
+    },
+    {
+      "cohort": 5,
+      "journey": 2,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 2311,
+      "firstVerifiedTranscriptMs": 8190,
+      "firstUsefulPlayoutEstimateMs": 9111,
+      "syntheticOutput": " Sure, I’ll pull those up. I’m seeing one failed payment in the past six months: reference PAY-804 for 8,400 rupees. If you want to dispute it, just tell me that’s the one to file."
+    },
+    {
+      "cohort": 5,
+      "journey": 0,
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(3) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " past",
+          "start": 73400,
+          "end": 73600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " six",
+          "start": 73800,
+          "end": 74000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " months:",
+          "start": 74000,
+          "end": 74200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " reference",
+          "start": 74800,
+          "end": 75000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " PAY-",
+          "start": 75600,
+          "end": 75800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "804",
+          "start": 75800,
+          "end": 76000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " for",
+          "start": 76800,
+          "end": 77000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 77000,
+          "end": 77200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "8,",
+          "start": 77200,
+          "end": 77400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "400",
+          "start": 77400,
+          "end": 77600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 78200,
+          "end": 78400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 78400,
+          "end": 78600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " If",
+          "start": 79000,
+          "end": 79200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " you",
+          "start": 79200,
+          "end": 79400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " want to",
+          "start": 79400,
+          "end": 79600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " dispute",
+          "start": 79600,
+          "end": 79800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " it,",
+          "start": 80000,
+          "end": 80200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " just",
+          "start": 80200,
+          "end": 80400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " tell",
+          "start": 80400,
+          "end": 80600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " me",
+          "start": 80600,
+          "end": 80800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " that",
+          "start": 80800,
+          "end": 81000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "’s the",
+          "start": 81000,
+          "end": 81200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " one",
+          "start": 81200,
+          "end": 81400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " to",
+          "start": 81400,
+          "end": 81600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " file.",
+          "start": 81600,
+          "end": 81800
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " Mm",
+          "start": 92000,
+          "end": 92200
+        },
+        {
+          "type": "session.input_transcript.delta",
+          "delta": ". ",
+          "start": 92200,
+          "end": 92400
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.usage.updated"
+        }
+      ],
+      "notice": []
+    },
+    {
+      "cohort": 5,
+      "journey": 1,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 2076,
+      "firstVerifiedTranscriptMs": 6579,
+      "firstUsefulPlayoutEstimateMs": 7076,
+      "syntheticOutput": " Sure. Rechecking that amount quickly. 20,000 rupees would save about 5,283 rupees and 8 paise in interest, less a 200 rupee fee, so the net saving is about 5,083 rupees and 8 paise, and you'd still have 23 payments left at the current EMI."
+    },
+    {
+      "cohort": 5,
+      "journey": 2,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 2218,
+      "firstVerifiedTranscriptMs": 8056,
+      "firstUsefulPlayoutEstimateMs": 8818,
+      "syntheticOutput": " Alright, checking the last six months again. I see one failed payment in that window: reference PAY-804 for 8,400 rupees. If that's the one you want to dispute, tell me and I'll file it."
+    }
+  ]
+}

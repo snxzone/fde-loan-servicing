@@ -1,0 +1,67 @@
+{
+  "mode": "voice-case",
+  "requested": 1,
+  "results": [
+    {
+      "correctCard": true,
+      "payment": "CARD-245",
+      "slowBackend": true,
+      "playbackEchoGain": 1.5,
+      "callerPauseGain": 0.65,
+      "playbackEchoDelayMs": 275,
+      "paymentLookupsMs": [
+        757.76,
+        767.93
+      ],
+      "verificationMs": [
+        15228.84
+      ],
+      "readbackPhases": [
+        {
+          "operation": "voice.readback.record",
+          "ms": 13890.58,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_transcript",
+          "ms": 3.84,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_audio",
+          "ms": 1334.1,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.verify",
+          "ms": 15228.84,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.cache.hit",
+          "ms": 0.02,
+          "outcome": "ok"
+        }
+      ],
+      "questionEndToPreviewMs": 2162,
+      "questionEndToFirstReadbackAudioMs": 17293,
+      "replayRequestEndToFirstAudioMs": 1403,
+      "readbackAudioDurationMs": 9450,
+      "interruptedLocalPlayoutMs": 138,
+      "nonConsentPausedWithoutSubmitting": true,
+      "confirmedDuringReadback": true,
+      "filedReviewReplayed": true,
+      "confirmToReceiptMs": 3076,
+      "firstConfirmation": " Your dispute for payment reference CARD two four five is open. The case reference is in the chat. Mm-hmm.",
+      "repeatedConfirmation": " You’ve already confirmed the card dispute, your case is open. Is there anything else I can help with?",
+      "caseOpenedOnlyAfterExplicitConfirmation": true,
+      "caseAuditRows": 1,
+      "spokenReadback": true,
+      "spokenConfirmation": true,
+      "receiptRecovered": true,
+      "spokenStatus": true,
+      "statusTranscript": " Your dispute for payment reference C A R D two four five is open, and the case reference is in the chat.",
+      "statusPlayoutSpanMs": 8938
+    }
+  ]
+}

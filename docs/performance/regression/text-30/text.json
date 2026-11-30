@@ -1,0 +1,156 @@
+{
+  "mode": "text",
+  "requested": 30,
+  "results": [
+    {
+      "journey": 0,
+      "correctCard": true,
+      "renderMs": 2846
+    },
+    {
+      "journey": 1,
+      "correctCard": true,
+      "renderMs": 53
+    },
+    {
+      "journey": 2,
+      "correctCard": true,
+      "renderMs": 47
+    },
+    {
+      "journey": 0,
+      "correctCard": true,
+      "renderMs": 1929
+    },
+    {
+      "journey": 1,
+      "correctCard": true,
+      "renderMs": 46
+    },
+    {
+      "journey": 2,
+      "correctCard": true,
+      "renderMs": 46
+    },
+    {
+      "journey": 0,
+      "correctCard": true,
+      "renderMs": 1947
+    },
+    {
+      "journey": 1,
+      "correctCard": true,
+      "renderMs": 46
+    },
+    {
+      "journey": 2,
+      "correctCard": true,
+      "renderMs": 45
+    },
+    {
+      "journey": 0,
+      "correctCard": true,
+      "renderMs": 2039
+    },
+    {
+      "journey": 1,
+      "correctCard": true,
+      "renderMs": 48
+    },
+    {
+      "journey": 2,
+      "correctCard": true,
+      "renderMs": 45
+    },
+    {
+      "journey": 0,
+      "correctCard": true,
+      "renderMs": 1964
+    },
+    {
+      "journey": 1,
+      "correctCard": true,
+      "renderMs": 49
+    },
+    {
+      "journey": 2,
+      "correctCard": true,
+      "renderMs": 46
+    },
+    {
+      "journey": 0,
+      "correctCard": true,
+      "renderMs": 2150
+    },
+    {
+      "journey": 1,
+      "correctCard": true,
+      "renderMs": 47
+    },
+    {
+      "journey": 2,
+      "correctCard": true,
+      "renderMs": 48
+    },
+    {
+      "journey": 0,
+      "correctCard": true,
+      "renderMs": 2251
+    },
+    {
+      "journey": 1,
+      "correctCard": true,
+      "renderMs": 47
+    },
+    {
+      "journey": 2,
+      "correctCard": true,
+      "renderMs": 49
+    },
+    {
+      "journey": 0,
+      "correctCard": true,
+      "renderMs": 2165
+    },
+    {
+      "journey": 1,
+      "correctCard": true,
+      "renderMs": 45
+    },
+    {
+      "journey": 2,
+      "correctCard": true,
+      "renderMs": 48
+    },
+    {
+      "journey": 0,
+      "correctCard": true,
+      "renderMs": 1815
+    },
+    {
+      "journey": 1,
+      "correctCard": true,
+      "renderMs": 48
+    },
+    {
+      "journey": 2,
+      "correctCard": true,
+      "renderMs": 46
+    },
+    {
+      "journey": 0,
+      "correctCard": true,
+      "renderMs": 1982
+    },
+    {
+      "journey": 1,
+      "correctCard": true,
+      "renderMs": 47
+    },
+    {
+      "journey": 2,
+      "correctCard": true,
+      "renderMs": 47
+    }
+  ]
+}

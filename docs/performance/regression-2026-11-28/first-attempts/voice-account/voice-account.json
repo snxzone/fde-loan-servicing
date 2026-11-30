@@ -1,0 +1,350 @@
+{
+  "mode": "voice-account",
+  "requested": 1,
+  "results": [
+    {
+      "prompt": "What are my options",
+      "visibleMs": 2201,
+      "firstAudioMs": 3065,
+      "spoken": " You can keep your monthly instalment of fourteen thousand one hundred twenty-two rupees and four paise. You can also prepay part of your loan for a 1 percent fee on the amount prepaid. I wasn't able to verify the terms for a full payoff or a penalty waiver. I can, if you'd like, review the failed payment on your account.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "asha",
+      "case": "loan options",
+      "sources": [
+        "SCH-03",
+        "PP-03",
+        "PAY-804"
+      ],
+      "audibleTranscript": "You can keep your monthly installment of 14,122 rupees and 4 pays. You can also prepay part of your loan for a 1% fee on the amount prepaid. I wasn't able to verify the terms for a full payoff or a penalty waiver. I can, if you'd like, review the field payment on your account."
+    },
+    {
+      "error": "AssertionError [ERR_ASSERTION]: The input did not match the regular expression /14,?122(?:\\.04| rupees (?:and )?(?:4|four) (?:paise|paisa))|fourteen thousand one hundred (?:and )?twenty[- ]two rupees (?:and )?four (?:paise|paisa)/i. Input:\n",
+      "events": [
+        {
+          "time": 10021.40000000596,
+          "type": "session.output_transcript.delta",
+          "delta": " one",
+          "start": 8000,
+          "end": 8200
+        },
+        {
+          "time": 10268.300000011921,
+          "type": "session.output_transcript.delta",
+          "delta": " hundred",
+          "start": 8200,
+          "end": 8400
+        },
+        {
+          "time": 10473.09999999404,
+          "type": "session.output_transcript.delta",
+          "delta": " twenty-two",
+          "start": 8400,
+          "end": 8600
+        },
+        {
+          "time": 10994.699999988079,
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 9000,
+          "end": 9200
+        },
+        {
+          "time": 11602.90000000596,
+          "type": "session.output_transcript.delta",
+          "delta": " and",
+          "start": 9600,
+          "end": 9800
+        },
+        {
+          "time": 12029.699999988079,
+          "type": "session.output_transcript.delta",
+          "delta": " four",
+          "start": 10000,
+          "end": 10200
+        },
+        {
+          "time": 12239.59999999404,
+          "type": "session.output_transcript.delta",
+          "delta": " paise",
+          "start": 10200,
+          "end": 10400
+        },
+        {
+          "time": 12399.699999988079,
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 10400,
+          "end": 10600
+        },
+        {
+          "time": 13432.300000011921,
+          "type": "session.output_transcript.delta",
+          "delta": " You",
+          "start": 11400,
+          "end": 11600
+        },
+        {
+          "time": 13814,
+          "type": "session.output_transcript.delta",
+          "delta": " can also",
+          "start": 11800,
+          "end": 12000
+        },
+        {
+          "time": 14199.90000000596,
+          "type": "session.output_transcript.delta",
+          "delta": " prepay",
+          "start": 12200,
+          "end": 12400
+        },
+        {
+          "time": 14606.40000000596,
+          "type": "session.output_transcript.delta",
+          "delta": " part",
+          "start": 12600,
+          "end": 12800
+        },
+        {
+          "time": 15188,
+          "type": "session.output_transcript.delta",
+          "delta": " of your",
+          "start": 13000,
+          "end": 13200
+        },
+        {
+          "time": 15329.90000000596,
+          "type": "session.output_transcript.delta",
+          "delta": " loan",
+          "start": 13200,
+          "end": 13400
+        },
+        {
+          "time": 15604.199999988079,
+          "type": "session.output_transcript.delta",
+          "delta": " for",
+          "start": 13600,
+          "end": 13800
+        },
+        {
+          "time": 15837.300000011921,
+          "type": "session.output_transcript.delta",
+          "delta": " a ",
+          "start": 13800,
+          "end": 14000
+        },
+        {
+          "time": 15942.699999988079,
+          "type": "session.usage.updated"
+        },
+        {
+          "time": 16001.59999999404,
+          "type": "session.output_transcript.delta",
+          "delta": "1 percent",
+          "start": 14000,
+          "end": 14200
+        },
+        {
+          "time": 16401.90000000596,
+          "type": "session.output_transcript.delta",
+          "delta": " fee",
+          "start": 14400,
+          "end": 14600
+        },
+        {
+          "time": 16806.40000000596,
+          "type": "session.output_transcript.delta",
+          "delta": " on",
+          "start": 14800,
+          "end": 15000
+        },
+        {
+          "time": 17197.80000001192,
+          "type": "session.output_transcript.delta",
+          "delta": " the amount",
+          "start": 15200,
+          "end": 15400
+        },
+        {
+          "time": 17811.80000001192,
+          "type": "session.output_transcript.delta",
+          "delta": " prepaid.",
+          "start": 15800,
+          "end": 16000
+        },
+        {
+          "time": 19432.69999998808,
+          "type": "session.output_transcript.delta",
+          "delta": " I",
+          "start": 17400,
+          "end": 17600
+        },
+        {
+          "time": 19620.59999999404,
+          "type": "session.output_transcript.delta",
+          "delta": " wasn't",
+          "start": 17600,
+          "end": 17800
+        },
+        {
+          "time": 19849.90000000596,
+          "type": "session.output_transcript.delta",
+          "delta": " able",
+          "start": 17800,
+          "end": 18000
+        },
+        {
+          "time": 20000.09999999404,
+          "type": "session.output_transcript.delta",
+          "delta": " to verify",
+          "start": 18000,
+          "end": 18200
+        },
+        {
+          "time": 20624.90000000596,
+          "type": "session.output_transcript.delta",
+          "delta": " the terms",
+          "start": 18600,
+          "end": 18800
+        },
+        {
+          "time": 21055.30000001192,
+          "type": "session.output_transcript.delta",
+          "delta": " for",
+          "start": 19000,
+          "end": 19200
+        },
+        {
+          "time": 21231.19999998808,
+          "type": "session.output_transcript.delta",
+          "delta": " a full",
+          "start": 19200,
+          "end": 19400
+        },
+        {
+          "time": 21426.80000001192,
+          "type": "session.output_transcript.delta",
+          "delta": " payoff",
+          "start": 19400,
+          "end": 19600
+        },
+        {
+          "time": 22023.09999999404,
+          "type": "session.output_transcript.delta",
+          "delta": " or",
+          "start": 20000,
+          "end": 20200
+        },
+        {
+          "time": 22408.40000000596,
+          "type": "session.output_transcript.delta",
+          "delta": " a penalty",
+          "start": 20400,
+          "end": 20600
+        },
+        {
+          "time": 22811.69999998808,
+          "type": "session.output_transcript.delta",
+          "delta": " waiver.",
+          "start": 20800,
+          "end": 21000
+        },
+        {
+          "time": 23847.30000001192,
+          "type": "session.output_transcript.delta",
+          "delta": " I",
+          "start": 21800,
+          "end": 22000
+        },
+        {
+          "time": 24032,
+          "type": "session.output_transcript.delta",
+          "delta": " can,",
+          "start": 22000,
+          "end": 22200
+        },
+        {
+          "time": 24478.59999999404,
+          "type": "session.output_transcript.delta",
+          "delta": " if",
+          "start": 22400,
+          "end": 22600
+        },
+        {
+          "time": 24678.90000000596,
+          "type": "session.output_transcript.delta",
+          "delta": " you'd like",
+          "start": 22600,
+          "end": 22800
+        },
+        {
+          "time": 24862,
+          "type": "session.output_transcript.delta",
+          "delta": ",",
+          "start": 22800,
+          "end": 23000
+        },
+        {
+          "time": 25010.09999999404,
+          "type": "session.output_transcript.delta",
+          "delta": " review",
+          "start": 23000,
+          "end": 23200
+        },
+        {
+          "time": 25422.5,
+          "type": "session.output_transcript.delta",
+          "delta": " the",
+          "start": 23400,
+          "end": 23600
+        },
+        {
+          "time": 25610.30000001192,
+          "type": "session.output_transcript.delta",
+          "delta": " failed",
+          "start": 23600,
+          "end": 23800
+        },
+        {
+          "time": 26003.90000000596,
+          "type": "session.output_transcript.delta",
+          "delta": " payment",
+          "start": 24000,
+          "end": 24200
+        },
+        {
+          "time": 26450.19999998808,
+          "type": "session.output_transcript.delta",
+          "delta": " on your",
+          "start": 24400,
+          "end": 24600
+        },
+        {
+          "time": 26654.80000001192,
+          "type": "session.output_transcript.delta",
+          "delta": " account.",
+          "start": 24600,
+          "end": 24800
+        },
+        {
+          "time": 30941.90000000596,
+          "type": "session.usage.updated"
+        }
+      ],
+      "cards": [
+        "Loan assistant\nYour loan options\n\nOn loan 4812, your posted principal is ₹3,00,000.00 at 12% a year. You can keep your current monthly instalment of ₹14,122.04. You can prepay part of your loan for a fee of 1% of the amount you prepay. A partial prepayment must be less than your outstanding principal. I couldn’t verify terms for a full payoff or a penalty waiver. Your ledger marks PAY-804 for ₹8,400.00 as failed. You can dispute a loan payment marked failed in the last six months. Servicing checks any reported bank debit after you confirm the case. For a prepayment estimate, tell me the amount you have in mind.\n\n3 sources\nSCH-03\nPP-03\nPAY-804"
+      ],
+      "audioAfterLastInput": {
+        "inputEnded": 4356.7750000059605,
+        "first": 7421.699999988079,
+        "last": 27583,
+        "samples": 797,
+        "mutes": [],
+        "muted": false,
+        "prompts": [
+          "What are my options"
+        ]
+      }
+    }
+  ]
+}

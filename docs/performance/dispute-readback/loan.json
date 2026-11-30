@@ -1,0 +1,55 @@
+{
+  "mode": "voice-case",
+  "requested": 1,
+  "results": [
+    {
+      "correctCard": true,
+      "payment": "PAY-804",
+      "slowBackend": true,
+      "playbackEchoGain": 0.65,
+      "paymentLookupsMs": [
+        765.31,
+        761.1
+      ],
+      "verificationMs": [
+        15237.13
+      ],
+      "readbackPhases": [
+        {
+          "operation": "voice.readback.record",
+          "ms": 13791.38,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_transcript",
+          "ms": 3.21,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_audio",
+          "ms": 1442.16,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.verify",
+          "ms": 15237.13,
+          "outcome": "ok"
+        }
+      ],
+      "questionEndToPreviewMs": 2389,
+      "questionEndToFirstReadbackAudioMs": 17646,
+      "replayRequestEndToFirstAudioMs": 2284,
+      "readbackAudioDurationMs": 10050,
+      "interruptedLocalPlayoutMs": 77,
+      "blockedSpokenConfirmationDuringReadback": true,
+      "caseOpenedOnlyAfterExplicitConfirmation": true,
+      "caseAuditRows": 1,
+      "spokenReadback": true,
+      "spokenConfirmation": true,
+      "receiptRecovered": true,
+      "spokenStatus": true,
+      "statusTranscript": " It’s already been reviewed and the dispute for payment PAY dash eight zero four is open; the case reference is in the chat.",
+      "statusPlayoutSpanMs": 7400
+    }
+  ]
+}

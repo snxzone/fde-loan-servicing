@@ -1,0 +1,32 @@
+{
+  "mode": "voice-policy",
+  "requested": 1,
+  "results": [
+    {
+      "spoken": "Tell me company policies.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "playoutSpanMs": 15960,
+      "transcript": " Sure — just a second. You can prepay part of your loan for a fee of 1 percent of the amount you prepay. You can dispute a loan payment marked failed in the last six months. You can dispute a posted card charge from the last six months. Which of those would you like to go into?",
+      "reconnected": false,
+      "customerPrompt": "Tell me company policies",
+      "voiceRoute": "voice.turn.settled",
+      "fault": "missing voice handoff",
+      "droppedHandoffs": 1,
+      "firstAudibleMs": 3911
+    },
+    {
+      "spoken": "What is your card dispute policy?",
+      "correctCard": true,
+      "spokenVerified": true,
+      "playoutSpanMs": 4100,
+      "transcript": " I can't reach the policy system right now. Please ask me to check again in a moment.",
+      "reconnected": false,
+      "customerPrompt": "What is your card dispute policy",
+      "voiceRoute": "voice.turn.delegated",
+      "fault": "policy system offline",
+      "droppedHandoffs": 1,
+      "firstAudibleMs": 4171
+    }
+  ]
+}

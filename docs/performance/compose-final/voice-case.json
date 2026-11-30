@@ -1,0 +1,12 @@
+{
+  "mode": "voice-case",
+  "requested": 1,
+  "results": [
+    {
+      "correctCard": true,
+      "spokenReadback": true,
+      "spokenConfirmation": true,
+      "receiptRecovered": true
+    }
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "model": "whisper-1",
+  "results": [
+    {
+      "journey": 0,
+      "cardMs": 1411,
+      "firstAudioMs": 3056,
+      "originalPlayoutEstimateMs": 4456,
+      "transcript": "278.56 rupees higher. Your EMI is 14,122.04 rupees. The rate reset from 10% to 12% on November 2, 2021.",
+      "words": [
+        {
+          "word": "278",
+          "startMs": 3942,
+          "endMs": 4942
+        },
+        {
+          "word": "56",
+          "startMs": 4942,
+          "endMs": 5942
+        },
+        {
+          "word": "rupees",
+          "startMs": 5942,
+          "endMs": 5942
+        },
+        {
+          "word": "higher",
+          "startMs": 5942,
+          "endMs": 6782
+        },
+        {
+          "word": "Your",
+          "startMs": 7522,
+          "endMs": 7522
+        },
+        {
+          "word": "EMI",
+          "startMs": 7522,
+          "endMs": 7982
+        },
+        {
+          "word": "is",
+          "startMs": 7982,
+          "endMs": 8362
+        },
+        {
+          "word": "14",
+          "startMs": 8362,
+          "endMs": 8922
+        },
+        {
+          "word": "122",
+          "startMs": 8922,
+          "endMs": 10862
+        },
+        {
+          "word": "04",
+          "startMs": 10862,
+          "endMs": 12042
+        },
+        {
+          "word": "rupees",
+          "startMs": 12042,
+          "endMs": 12122
+        },
+        {
+          "word": "The",
+          "startMs": 12622,
+          "endMs": 13222
+        },
+        {
+          "word": "rate",
+          "startMs": 13222,
+          "endMs": 13402
+        },
+        {
+          "word": "reset",
+          "startMs": 13402,
+          "endMs": 13922
+        },
+        {
+          "word": "from",
+          "startMs": 13922,
+          "endMs": 14282
+        },
+        {
+          "word": "10",
+          "startMs": 14282,
+          "endMs": 14622
+        },
+        {
+          "word": "",
+          "startMs": 14622,
+          "endMs": 14942
+        },
+        {
+          "word": "to",
+          "startMs": 14942,
+          "endMs": 15202
+        },
+        {
+          "word": "12",
+          "startMs": 15202,
+          "endMs": 15562
+        },
+        {
+          "word": "",
+          "startMs": 15562,
+          "endMs": 15922
+        },
+        {
+          "word": "on",
+          "startMs": 15922,
+          "endMs": 16422
+        },
+        {
+          "word": "November",
+          "startMs": 16422,
+          "endMs": 17042
+        },
+        {
+          "word": "2",
+          "startMs": 17042,
+          "endMs": 17362
+        },
+        {
+          "word": "2021",
+          "startMs": 17442,
+          "endMs": 17442
+        }
+      ]
+    },
+    {
+      "journey": 1,
+      "cardMs": 1366,
+      "firstAudioMs": 2747,
+      "originalPlayoutEstimateMs": 3947,
+      "transcript": "5,083 rupees and 8 pays estimated net saving, 23 payments left. The fee is 200 rupees.",
+      "words": [
+        {
+          "word": "5",
+          "startMs": 2946,
+          "endMs": 3726
+        },
+        {
+          "word": "083",
+          "startMs": 3726,
+          "endMs": 4506
+        },
+        {
+          "word": "rupees",
+          "startMs": 4506,
+          "endMs": 5006
+        },
+        {
+          "word": "and",
+          "startMs": 5006,
+          "endMs": 5326
+        },
+        {
+          "word": "8",
+          "startMs": 5326,
+          "endMs": 5666
+        },
+        {
+          "word": "pays",
+          "startMs": 5666,
+          "endMs": 6046
+        },
+        {
+          "word": "estimated",
+          "startMs": 6046,
+          "endMs": 6806
+        },
+        {
+          "word": "net",
+          "startMs": 6806,
+          "endMs": 7146
+        },
+        {
+          "word": "saving",
+          "startMs": 7146,
+          "endMs": 7486
+        },
+        {
+          "word": "23",
+          "startMs": 8166,
+          "endMs": 8626
+        },
+        {
+          "word": "payments",
+          "startMs": 8626,
+          "endMs": 9026
+        },
+        {
+          "word": "left",
+          "startMs": 9026,
+          "endMs": 9486
+        },
+        {
+          "word": "The",
+          "startMs": 10006,
+          "endMs": 10166
+        },
+        {
+          "word": "fee",
+          "startMs": 10166,
+          "endMs": 10386
+        },
+        {
+          "word": "is",
+          "startMs": 10386,
+          "endMs": 10726
+        },
+        {
+          "word": "200",
+          "startMs": 10726,
+          "endMs": 11326
+        },
+        {
+          "word": "rupees",
+          "startMs": 11326,
+          "endMs": 11586
+        }
+      ]
+    },
+    {
+      "journey": 2,
+      "cardMs": 1466,
+      "firstAudioMs": 2987,
+      "originalPlayoutEstimateMs": 4387,
+      "transcript": "8,400 rupees failed. Reference pay-804.",
+      "words": [
+        {
+          "word": "8",
+          "startMs": 1928,
+          "endMs": 3328
+        },
+        {
+          "word": "400",
+          "startMs": 3328,
+          "endMs": 4528
+        },
+        {
+          "word": "rupees",
+          "startMs": 4528,
+          "endMs": 5068
+        },
+        {
+          "word": "failed",
+          "startMs": 5068,
+          "endMs": 5488
+        },
+        {
+          "word": "Reference",
+          "startMs": 6348,
+          "endMs": 6348
+        },
+        {
+          "word": "pay",
+          "startMs": 6348,
+          "endMs": 7028
+        },
+        {
+          "word": "804",
+          "startMs": 7028,
+          "endMs": 8608
+        }
+      ]
+    }
+  ]
+}

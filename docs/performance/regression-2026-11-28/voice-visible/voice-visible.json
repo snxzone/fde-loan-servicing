@@ -1,0 +1,23 @@
+{
+  "mode": "voice-visible",
+  "requested": 1,
+  "results": [
+    {
+      "scenario": "Correct the loan to a card and confirm while read-back is preparing",
+      "correctCard": true,
+      "paymentDelayMs": 750,
+      "confirmToReceiptMs": 2571,
+      "audioClipsPlayed": 0,
+      "firstConfirmation": " Your dispute for payment reference CARD two four five is open. The case reference is in the chat.",
+      "firstRepeat": " You’ve already confirmed the card dispute and your case is open. Anything else I can help with?",
+      "secondRepeat": " It’s already confirmed, and you can ask for the case reference anytime. Anything else to check?",
+      "records": [
+        {
+          "payment": "CARD-245",
+          "cases": 1,
+          "audit_rows": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "mode": "voice-clarify",
+  "requested": 1,
+  "results": [
+    {
+      "spoken": "Prepayment.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "playoutSpanMs": 2220,
+      "transcript": " Could you tell me how much you'd like to prepay?",
+      "reconnected": false
+    },
+    {
+      "spoken": "Twenty thousand rupees.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "playoutSpanMs": 10258,
+      "transcript": " With twenty thousand rupees, you'd save about five thousand eighty-three rupees and eight paise after fees, with 23 payments left and a two hundred rupee fee.",
+      "reconnected": true
+    },
+    {
+      "spoken": "Prepayment.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "playoutSpanMs": 1480,
+      "transcript": " How much would you like to prepay?",
+      "reconnected": false
+    },
+    {
+      "spoken": "What's the prepayment fee?",
+      "correctCard": true,
+      "spokenVerified": true,
+      "playoutSpanMs": 6379,
+      "transcript": " Your current policy charges one percent of the amount you prepay. If you'd like an estimate, how much are you considering?",
+      "reconnected": false
+    }
+  ]
+}

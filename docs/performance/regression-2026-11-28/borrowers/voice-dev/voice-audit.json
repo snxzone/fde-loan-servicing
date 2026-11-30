@@ -1,0 +1,259 @@
+{
+  "mode": "voice-audit",
+  "borrower": "dev",
+  "requested": 16,
+  "completed": 16,
+  "complete": true,
+  "results": [
+    {
+      "prompt": "Why did my EMI change",
+      "visibleMs": 1769,
+      "firstAudioMs": 3183,
+      "spoken": " Your loan records don’t give a reason for the change. Your EMI went up by forty rupees.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "Why did my E M I change?",
+      "audibleTranscript": "Your loan records don't give a reason for the change. Your EMI went up by 40 rupees.",
+      "borrower": "dev",
+      "reply": [
+        "Your EMI on loan 9127 went up by ₹40.00. The cause still needs verification."
+      ],
+      "tables": [
+        "Previous EMI\tCurrent EMI\n₹8,950.00\t₹8,990.00"
+      ]
+    },
+    {
+      "prompt": "Why did my EMI go up and how much interest could I save if I prepay fifty thousand rupees today",
+      "visibleMs": 2188,
+      "firstAudioMs": 3915,
+      "spoken": " Your loan records don’t give a reason for the change. Your EMI went up by forty rupees. On fifty thousand rupees, you'd save eight thousand nine hundred seventy rupees and forty-four paise in interest. Or eight thousand four hundred seventy rupees and forty-four paise after the five hundred rupees fee.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "Why did my E M I go up and how much interest could I save if I prepay fifty thousand rupees today?",
+      "audibleTranscript": "Your loan records don't give a reason for the change. Your EMI went up by 40 rupees. On 50,000 rupees, you'd save 8,970 rupees and 44 paces in interest. Or 8,470 rupees and 44 paces after the 500 rupees fee.",
+      "borrower": "dev",
+      "reply": [
+        "Your EMI on loan 9127 went up by ₹40.00. The cause still needs verification.",
+        "Prepaying ₹50,000.00 today would save about ₹8,970.44 in interest. After the ₹500.00 prepayment fee, you’d save ₹8,470.44 overall, assuming you keep your current EMI."
+      ],
+      "tables": [
+        "Previous EMI\tCurrent EMI\n₹8,950.00\t₹8,990.00"
+      ]
+    },
+    {
+      "prompt": "Show my failed payments in October",
+      "visibleMs": 2371,
+      "firstAudioMs": 3388,
+      "spoken": " Your payment of four thousand nine hundred ninety rupees is marked failed, payment reference P A Y nine zero one.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "Show my failed payments in October.",
+      "audibleTranscript": "Your payment of 4,990 rupees is marked failed. Payment reference PAY901.",
+      "borrower": "dev",
+      "reply": [
+        "I found 1 failed loan payment in October 2026."
+      ],
+      "tables": [
+        "Loan payment history\nDate\tReference\tStatus\tAmount\n4 Oct 2026\tPAY-901\tFailed\t₹4,990.00"
+      ]
+    },
+    {
+      "prompt": "Show my successful payments",
+      "visibleMs": 2148,
+      "firstAudioMs": 3883,
+      "spoken": " I found no matching posted loan payments in the last six months.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "Show my successful payments.",
+      "audibleTranscript": "I've found no matching post-it loan payments in the last six months.",
+      "borrower": "dev",
+      "reply": [
+        "I found no matching posted loan payments in the last six months."
+      ]
+    },
+    {
+      "prompt": "If I prepay twenty thousand rupees every month, how much interest would I save",
+      "visibleMs": 2268,
+      "firstAudioMs": 3583,
+      "spoken": " My estimate covers a single prepayment today. To compare that with your current schedule, how much would you pay just once?",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "If I prepay twenty thousand rupees every month, how much interest would I save?",
+      "audibleTranscript": "My estimate covers a single prepayment today. To compare that with your current schedule, how much would you pay just once?",
+      "borrower": "dev",
+      "reply": [
+        "My estimate covers a single prepayment today. To compare that with your current schedule, how much would you pay just once?"
+      ]
+    },
+    {
+      "prompt": "Can I prepay five thousand yen",
+      "visibleMs": 2390,
+      "firstAudioMs": 4278,
+      "spoken": " I can estimate a prepayment in Indian rupees. What amount in INR would you like to compare as a single payment today?",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "Can I prepay five thousand yen?",
+      "audibleTranscript": "I can estimate a prepayment in Indian rupees. What amount in INR would you like to compare as a single payment today?",
+      "borrower": "dev",
+      "reply": [
+        "I can estimate a prepayment in Indian rupees. What amount in INR would you like to compare as a single payment today?"
+      ]
+    },
+    {
+      "prompt": "I want to dispute my failed loan payment.",
+      "correctCard": true,
+      "audibleTranscript": "Loan installment, reference PAY901, amount 4,990 rupees. Status FAILED.",
+      "spokenVerified": true,
+      "verifiedReadbackPlayed": true,
+      "handoffSuppressed": true,
+      "providerHandoffsDropped": 1,
+      "recoveredFromTranscript": true,
+      "borrower": "dev",
+      "reply": [
+        "PAY-901 · Loan instalment · ₹4,990.00 · ledger status failed. Borrower disputes a failed payment. Any bank debit still needs verification. Confirm to open a servicing case."
+      ]
+    },
+    {
+      "prompt": "What if I prepay twenty thousand rupees today",
+      "visibleMs": 2158,
+      "firstAudioMs": 3758,
+      "spoken": " Three thousand seven hundred eighty-one rupees and four paise estimated net saving if you prepay twenty thousand rupees. twenty-one payments left. The fee is two hundred rupees.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "What if I prepay twenty thousand rupees today?",
+      "audibleTranscript": "3,781 rupees and 4 paces, estimated net saving if you prepay 20,000 rupees. 21 payments left. The fee is 200 rupees.",
+      "borrower": "dev",
+      "reply": [
+        "As of 2026-11-26, prepaying ₹20,000.00 on loan 9127 leaves 21 payments at your current EMI. Gross interest saved ₹3,981.04, fee ₹200.00, estimated net saving ₹3,781.04."
+      ]
+    },
+    {
+      "prompt": "I confirm",
+      "visibleMs": 2572,
+      "firstAudioMs": 3769,
+      "spoken": " What would you like to confirm? If you mean the earlier dispute for payment reference P A Y nine zero one, ask me to review that payment again.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "I confirm.",
+      "audibleTranscript": "What would you like to confirm? If you mean the earlier dispute for payment reference PAY901, ask me to review that payment again.",
+      "borrower": "dev",
+      "reply": [
+        "What would you like to confirm? If you mean the earlier dispute for PAY-901, ask me to review that payment again."
+      ]
+    },
+    {
+      "prompt": "I want to dispute my failed loan payment.",
+      "correctCard": true,
+      "audibleTranscript": "Loan installment, reference PAY901, amount 4,990 rupees. Status FAILED.",
+      "spokenVerified": true,
+      "verifiedReadbackPlayed": true,
+      "borrower": "dev",
+      "reply": [
+        "PAY-901 · Loan instalment · ₹4,990.00 · ledger status failed. Borrower disputes a failed payment. Any bank debit still needs verification. Confirm to open a servicing case."
+      ]
+    },
+    {
+      "prompt": "I confirm",
+      "visibleMs": 2555,
+      "firstAudioMs": 3744,
+      "spoken": " Your dispute for payment reference P A Y nine zero one is open. The case reference is in the chat.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "I confirm.",
+      "audibleTranscript": "Your dispute for payment reference KAY 901 is open. The case reference is in the chat.",
+      "borrower": "dev",
+      "reply": [
+        "Case a2c48449-ba76-44ad-ade9-c4a5f362ff92 is open for PAY-901. Servicing will review it. Your case number is 1001."
+      ]
+    },
+    {
+      "prompt": "I want to dispute my posted card charge",
+      "visibleMs": 2412,
+      "firstAudioMs": 4292,
+      "spoken": " I found no eligible records in the last six months.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "I want to dispute my posted card charge.",
+      "audibleTranscript": "I found no eligible records in the last six months.",
+      "borrower": "dev",
+      "reply": [
+        "No eligible records in the last six months."
+      ]
+    },
+    {
+      "prompt": "What is the status of my dispute for pay nine zero one",
+      "visibleMs": 2267,
+      "firstAudioMs": 3932,
+      "spoken": " Case one zero zero one for payment reference P A Y nine zero one is open.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "What is the status of my dispute for pay nine zero one?",
+      "audibleTranscript": "Case 1001 for payment reference PAY901 is open.",
+      "borrower": "dev",
+      "reply": [
+        "Case 1001 for PAY-901 is Open."
+      ],
+      "cases": [
+        {
+          "payment": "PAY-901",
+          "status": "Open",
+          "case_number": 1001,
+          "audits": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Please escalate my loan dispute",
+      "visibleMs": 2495,
+      "firstAudioMs": 4183,
+      "spoken": " I see case number one zero zero one for payment reference P A Y nine zero one open. To send it to a servicing supervisor, say I confirm.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "Please escalate my loan dispute.",
+      "audibleTranscript": "I see case number 1001 for payment reference PAY901 open. To send it to a servicing supervisor, say, I confirm.",
+      "borrower": "dev",
+      "reply": [
+        "Case 1001 for PAY-901 is open. I can send this existing dispute to a servicing supervisor. Say “I confirm” or choose Confirm escalation."
+      ]
+    },
+    {
+      "prompt": "I confirm the escalation",
+      "visibleMs": 2836,
+      "firstAudioMs": 4293,
+      "spoken": " I've sent case one zero zero one for payment reference P A Y nine zero one to a servicing supervisor. Its status is escalated.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "I confirm the escalation.",
+      "audibleTranscript": "I've sent case 1001 for payment reference PAY901 to a servicing supervisor. It's status is escalated.",
+      "borrower": "dev",
+      "reply": [
+        "I’ve sent case 1001 for PAY-901 to a servicing supervisor. Its status is Escalated."
+      ]
+    },
+    {
+      "prompt": "Show me my interaction history",
+      "visibleMs": 2586,
+      "firstAudioMs": 3787,
+      "spoken": " On twenty-eight November, your latest recorded interaction was by voice. Escalated case one zero zero one for payment reference P A Y nine zero one to a servicing supervisor. The previous entry says checked dispute status.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "Show me my interaction history.",
+      "audibleTranscript": "On 28 November, your latest recorded interaction was by voice. Escalated case 1001 for payment reference, PAY901 to a servicing supervisor. The previous entry says, check dispute status.",
+      "borrower": "dev",
+      "reply": [
+        "Here are your latest 10 recorded interactions."
+      ],
+      "tables": [
+        "Servicing interaction history\nDate and time (IST)\tChannel\tInteraction\n28 Nov 2026, 1:17 pm\tVoice\tEscalated case 1001 for PAY-901 to a servicing supervisor.\n28 Nov 2026, 1:16 pm\tVoice\tChecked dispute status.\n28 Nov 2026, 1:16 pm\tVoice\tOpened dispute case 1001 for PAY-901.\n28 Nov 2026, 1:15 pm\tVoice\tReviewed a payment dispute before filing.\n28 Nov 2026, 1:15 pm\tVoice\tRequested a prepayment estimate.\n28 Nov 2026, 1:14 pm\tVoice\tReviewed a payment dispute before filing.\n28 Nov 2026, 1:13 pm\tVoice\tChecked payment history.\n28 Nov 2026, 1:13 pm\tVoice\tReviewed the loan instalment. Requested a prepayment estimate.\n28 Nov 2026, 1:12 pm\tVoice\tReviewed the loan instalment.\n19 Nov 2026, 11:30 am\tPhone\tAsked about the next instalment date."
+      ],
+      "cases": [
+        {
+          "payment": "PAY-901",
+          "status": "Escalated",
+          "case_number": 1001,
+          "audits": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "model": "whisper-1",
+  "results": [
+    {
+      "journey": 0,
+      "cardMs": 1409,
+      "firstAudioMs": 2735,
+      "originalPlayoutEstimateMs": 5935,
+      "transcript": "Up 178.56. Your EMI is 14,122.04. The rate reset from 10% to 12% on 1 November.",
+      "words": [
+        {
+          "word": "Up",
+          "startMs": 2853,
+          "endMs": 3593
+        },
+        {
+          "word": "178",
+          "startMs": 3593,
+          "endMs": 4333
+        },
+        {
+          "word": "56",
+          "startMs": 4333,
+          "endMs": 5153
+        },
+        {
+          "word": "Your",
+          "startMs": 5933,
+          "endMs": 6113
+        },
+        {
+          "word": "EMI",
+          "startMs": 6113,
+          "endMs": 6493
+        },
+        {
+          "word": "is",
+          "startMs": 6493,
+          "endMs": 6913
+        },
+        {
+          "word": "14",
+          "startMs": 6913,
+          "endMs": 7373
+        },
+        {
+          "word": "122",
+          "startMs": 7373,
+          "endMs": 8973
+        },
+        {
+          "word": "04",
+          "startMs": 8973,
+          "endMs": 9653
+        },
+        {
+          "word": "The",
+          "startMs": 10413,
+          "endMs": 10573
+        },
+        {
+          "word": "rate",
+          "startMs": 10573,
+          "endMs": 10713
+        },
+        {
+          "word": "reset",
+          "startMs": 10713,
+          "endMs": 11073
+        },
+        {
+          "word": "from",
+          "startMs": 11073,
+          "endMs": 11353
+        },
+        {
+          "word": "10",
+          "startMs": 11353,
+          "endMs": 11573
+        },
+        {
+          "word": "",
+          "startMs": 11573,
+          "endMs": 11913
+        },
+        {
+          "word": "to",
+          "startMs": 11913,
+          "endMs": 12193
+        },
+        {
+          "word": "12",
+          "startMs": 12193,
+          "endMs": 12473
+        },
+        {
+          "word": "",
+          "startMs": 12473,
+          "endMs": 12793
+        },
+        {
+          "word": "on",
+          "startMs": 12793,
+          "endMs": 13233
+        },
+        {
+          "word": "1",
+          "startMs": 13233,
+          "endMs": 13793
+        },
+        {
+          "word": "November",
+          "startMs": 13793,
+          "endMs": 14113
+        }
+      ]
+    },
+    {
+      "journey": 1,
+      "cardMs": 3926,
+      "firstAudioMs": 4517,
+      "originalPlayoutEstimateMs": 5117,
+      "transcript": "5,083.08 estimated net saving, 23 payments left after a fee of $200.",
+      "words": [
+        {
+          "word": "5",
+          "startMs": 3904,
+          "endMs": 4864
+        },
+        {
+          "word": "083",
+          "startMs": 4864,
+          "endMs": 5764
+        },
+        {
+          "word": "08",
+          "startMs": 5764,
+          "endMs": 6624
+        },
+        {
+          "word": "estimated",
+          "startMs": 6624,
+          "endMs": 7244
+        },
+        {
+          "word": "net",
+          "startMs": 7244,
+          "endMs": 7584
+        },
+        {
+          "word": "saving",
+          "startMs": 7584,
+          "endMs": 7884
+        },
+        {
+          "word": "23",
+          "startMs": 8604,
+          "endMs": 9144
+        },
+        {
+          "word": "payments",
+          "startMs": 9144,
+          "endMs": 9504
+        },
+        {
+          "word": "left",
+          "startMs": 9504,
+          "endMs": 9884
+        },
+        {
+          "word": "after",
+          "startMs": 9884,
+          "endMs": 10244
+        },
+        {
+          "word": "a",
+          "startMs": 10244,
+          "endMs": 10624
+        },
+        {
+          "word": "fee",
+          "startMs": 10624,
+          "endMs": 10624
+        },
+        {
+          "word": "of",
+          "startMs": 10624,
+          "endMs": 10864
+        },
+        {
+          "word": "200",
+          "startMs": 10864,
+          "endMs": 11364
+        }
+      ]
+    },
+    {
+      "journey": 2,
+      "cardMs": 1556,
+      "firstAudioMs": 2860,
+      "originalPlayoutEstimateMs": 3260,
+      "transcript": "$8,400 failed. Reference pay $804.",
+      "words": [
+        {
+          "word": "8",
+          "startMs": 1972,
+          "endMs": 3272
+        },
+        {
+          "word": "400",
+          "startMs": 3272,
+          "endMs": 3972
+        },
+        {
+          "word": "failed",
+          "startMs": 3972,
+          "endMs": 4972
+        },
+        {
+          "word": "Reference",
+          "startMs": 5572,
+          "endMs": 5792
+        },
+        {
+          "word": "pay",
+          "startMs": 5792,
+          "endMs": 6312
+        },
+        {
+          "word": "804",
+          "startMs": 6312,
+          "endMs": 7212
+        }
+      ]
+    }
+  ]
+}

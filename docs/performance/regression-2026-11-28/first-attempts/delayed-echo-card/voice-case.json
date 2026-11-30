@@ -1,0 +1,374 @@
+{
+  "mode": "voice-case",
+  "requested": 1,
+  "results": [
+    {
+      "error": "TimeoutError: locator.waitFor: Timeout 25000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(4).getByRole('heading', { name: 'Already confirmed' }) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "time": 50545.19999998808,
+          "type": "session.input_transcript.delta",
+          "delta": " I",
+          "start": 48000,
+          "end": 48200
+        },
+        {
+          "time": 51155.80000001192,
+          "type": "session.input_transcript.delta",
+          "delta": " confirm",
+          "start": 48600,
+          "end": 48800
+        },
+        {
+          "time": 52756.90000000596,
+          "type": "session.delegation.created",
+          "offset": 50200
+        },
+        {
+          "time": 53549.30000001192,
+          "type": "session.thinking.appended",
+          "start": 51000,
+          "end": 51200
+        },
+        {
+          "time": 54277.5,
+          "type": "session.output_transcript.delta",
+          "delta": " Your dispute",
+          "start": 51600,
+          "end": 51800
+        },
+        {
+          "time": 54278.30000001192,
+          "type": "session.commentary.appended",
+          "start": 51600,
+          "end": 51800
+        },
+        {
+          "time": 54663.59999999404,
+          "type": "session.output_transcript.delta",
+          "delta": " is",
+          "start": 52000,
+          "end": 52200
+        },
+        {
+          "time": 54893.40000000596,
+          "type": "session.output_transcript.delta",
+          "delta": " open",
+          "start": 52200,
+          "end": 52400
+        },
+        {
+          "time": 55277.5,
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 52600,
+          "end": 52800
+        },
+        {
+          "time": 55707.40000000596,
+          "type": "session.output_transcript.delta",
+          "delta": " The",
+          "start": 53000,
+          "end": 53200
+        },
+        {
+          "time": 55947,
+          "type": "session.output_transcript.delta",
+          "delta": " case",
+          "start": 53200,
+          "end": 53400
+        },
+        {
+          "time": 56126.40000000596,
+          "type": "session.output_transcript.delta",
+          "delta": " reference",
+          "start": 53400,
+          "end": 53600
+        },
+        {
+          "time": 56497.90000000596,
+          "type": "session.output_transcript.delta",
+          "delta": " is",
+          "start": 53800,
+          "end": 54000
+        },
+        {
+          "time": 56693.59999999404,
+          "type": "session.output_transcript.delta",
+          "delta": " in",
+          "start": 54000,
+          "end": 54200
+        },
+        {
+          "time": 56903.80000001192,
+          "type": "session.output_transcript.delta",
+          "delta": " the chat",
+          "start": 54200,
+          "end": 54400
+        },
+        {
+          "time": 57053.09999999404,
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 54400,
+          "end": 54600
+        },
+        {
+          "time": 59270.19999998808,
+          "type": "session.input_transcript.delta",
+          "delta": " Okay",
+          "start": 56800,
+          "end": 57000
+        },
+        {
+          "time": 61092.19999998808,
+          "type": "session.usage.updated"
+        },
+        {
+          "time": 61092.19999998808,
+          "type": "session.input_transcript.delta",
+          "delta": " I",
+          "start": 58600,
+          "end": 58800
+        },
+        {
+          "time": 61618.80000001192,
+          "type": "session.input_transcript.delta",
+          "delta": " confirm",
+          "start": 59000,
+          "end": 59200
+        },
+        {
+          "time": 61619,
+          "type": "session.output_transcript.delta",
+          "delta": " Okay,",
+          "start": 59000,
+          "end": 59200
+        },
+        {
+          "time": 61619,
+          "type": "session.commentary.appended",
+          "start": 59000,
+          "end": 59200
+        },
+        {
+          "time": 62232.09999999404,
+          "type": "session.output_transcript.delta",
+          "delta": " what",
+          "start": 59600,
+          "end": 59800
+        },
+        {
+          "time": 62383,
+          "type": "session.output_transcript.delta",
+          "delta": " else",
+          "start": 59800,
+          "end": 60000
+        },
+        {
+          "time": 62643.5,
+          "type": "session.output_transcript.delta",
+          "delta": " would",
+          "start": 60000,
+          "end": 60200
+        },
+        {
+          "time": 62831.30000001192,
+          "type": "session.output_transcript.delta",
+          "delta": " you like",
+          "start": 60200,
+          "end": 60400
+        },
+        {
+          "time": 63063.90000000596,
+          "type": "session.output_transcript.delta",
+          "delta": " to know",
+          "start": 60400,
+          "end": 60600
+        },
+        {
+          "time": 63211.69999998808,
+          "type": "session.output_transcript.delta",
+          "delta": "?",
+          "start": 60600,
+          "end": 60800
+        },
+        {
+          "time": 63214.19999998808,
+          "type": "session.commentary.appended",
+          "start": 60600,
+          "end": 60800
+        },
+        {
+          "time": 64001.19999998808,
+          "type": "session.output_transcript.delta",
+          "delta": " You've",
+          "start": 61400,
+          "end": 61600
+        },
+        {
+          "time": 64197.19999998808,
+          "type": "session.output_transcript.delta",
+          "delta": " already",
+          "start": 61600,
+          "end": 61800
+        },
+        {
+          "time": 64919.90000000596,
+          "type": "session.output_transcript.delta",
+          "delta": " confirmed",
+          "start": 62000,
+          "end": 62200
+        },
+        {
+          "time": 64990.19999998808,
+          "type": "session.output_transcript.delta",
+          "delta": " the",
+          "start": 62400,
+          "end": 62600
+        },
+        {
+          "time": 65213.19999998808,
+          "type": "session.output_transcript.delta",
+          "delta": " dispute,",
+          "start": 62600,
+          "end": 62800
+        },
+        {
+          "time": 66027.19999998808,
+          "type": "session.output_transcript.delta",
+          "delta": " and",
+          "start": 63400,
+          "end": 63600
+        },
+        {
+          "time": 66256.19999998808,
+          "type": "session.output_transcript.delta",
+          "delta": " your",
+          "start": 63600,
+          "end": 63800
+        },
+        {
+          "time": 66387.59999999404,
+          "type": "session.output_transcript.delta",
+          "delta": " case",
+          "start": 63800,
+          "end": 64000
+        },
+        {
+          "time": 66811.09999999404,
+          "type": "session.output_transcript.delta",
+          "delta": " is",
+          "start": 64200,
+          "end": 64400
+        },
+        {
+          "time": 67024.80000001192,
+          "type": "session.output_transcript.delta",
+          "delta": " open.",
+          "start": 64400,
+          "end": 64600
+        },
+        {
+          "time": 68160.19999998808,
+          "type": "session.output_transcript.delta",
+          "delta": " Anything",
+          "start": 65600,
+          "end": 65800
+        },
+        {
+          "time": 68667.80000001192,
+          "type": "session.output_transcript.delta",
+          "delta": " else",
+          "start": 66000,
+          "end": 66200
+        },
+        {
+          "time": 68841.69999998808,
+          "type": "session.output_transcript.delta",
+          "delta": " I can",
+          "start": 66200,
+          "end": 66400
+        },
+        {
+          "time": 69044.59999999404,
+          "type": "session.output_transcript.delta",
+          "delta": " help with",
+          "start": 66400,
+          "end": 66600
+        },
+        {
+          "time": 69226.09999999404,
+          "type": "session.output_transcript.delta",
+          "delta": "?",
+          "start": 66600,
+          "end": 66800
+        },
+        {
+          "time": 76088.5,
+          "type": "session.usage.updated"
+        }
+      ],
+      "cards": [
+        "Loan assistant\nReview your dispute\n\nCARD-245 · Market Lane Books · ₹2,450.00 · ledger status posted. Cardholder disputes a posted charge. Confirm to open a servicing case.\n\n2 sources",
+        "Loan assistant\nTake your time\n\nYour dispute for CARD-245 is still a draft. You can ask me to read the details again.",
+        "Loan assistant\nReview your dispute\n\nCARD-245 · Market Lane Books · ₹2,450.00 · ledger status posted. Cardholder disputes a posted charge. Confirm to open a servicing case.\n\n2 sources",
+        "Loan assistant\nDispute received\n\nCase 24edbb09-a9b2-426c-9f6f-9ce67365bf07 is open for CARD-245. Servicing will review it. Your case number is 1001.\n\n1 source",
+        "Loan assistant\nOkay\n\nOkay. What else would you like to know?",
+        "Loan assistant\nAlready confirmed\n\nYou’ve already confirmed the dispute for CARD-245. Your case is open. Is there anything else I can help with?\n\n1 source"
+      ],
+      "audioAfterLastInput": {
+        "inputEnded": 60346.77500000596,
+        "first": 62083.19999998808,
+        "last": 70024.90000000596,
+        "samples": 242,
+        "mutes": [],
+        "muted": false,
+        "prompts": [
+          "I confirm",
+          "Okay",
+          "I confirm"
+        ]
+      },
+      "clipPlayout": [
+        {
+          "durationMs": 10150,
+          "audibleMs": 2904,
+          "stoppedMs": 2902
+        },
+        {
+          "durationMs": 10150,
+          "audibleMs": 180,
+          "stoppedMs": 213
+        }
+      ],
+      "readbackPhases": [
+        {
+          "operation": "voice.readback.record",
+          "ms": 12974.82,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_transcript",
+          "ms": 6.14,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_audio",
+          "ms": 837.58,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.verify",
+          "ms": 13819.06,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.cache.hit",
+          "ms": 0.02,
+          "outcome": "ok"
+        }
+      ]
+    }
+  ]
+}

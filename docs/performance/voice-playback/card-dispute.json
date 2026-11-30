@@ -1,0 +1,20 @@
+{
+  "firstAttempt": {
+    "correctCard": true,
+    "payment": "CARD-245",
+    "spokenReadback": true,
+    "spokenConfirmation": true,
+    "receiptRecovered": true,
+    "spokenStatus": false
+  },
+  "retest": {
+    "correctCard": true,
+    "payment": "CARD-245",
+    "spokenReadback": true,
+    "spokenConfirmation": true,
+    "receiptRecovered": true,
+    "spokenStatus": true,
+    "statusTranscript": " It's still open, and the case reference is in the chat.",
+    "statusPlayoutSpanMs": 3120
+  }
+}

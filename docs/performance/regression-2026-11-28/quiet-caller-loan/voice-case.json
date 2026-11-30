@@ -1,0 +1,68 @@
+{
+  "mode": "voice-case",
+  "requested": 1,
+  "results": [
+    {
+      "correctCard": true,
+      "payment": "PAY-804",
+      "slowBackend": true,
+      "playbackEchoGain": 1.5,
+      "callerPauseGain": 0.65,
+      "playbackEchoDelayMs": 275,
+      "paymentLookupsMs": [
+        763.62,
+        771.02,
+        757.39
+      ],
+      "verificationMs": [
+        11977.78
+      ],
+      "readbackPhases": [
+        {
+          "operation": "voice.readback.record",
+          "ms": 11284.14,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_transcript",
+          "ms": 3.35,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_audio",
+          "ms": 689.86,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.verify",
+          "ms": 11977.78,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.cache.hit",
+          "ms": 0.03,
+          "outcome": "ok"
+        }
+      ],
+      "questionEndToPreviewMs": 2389,
+      "questionEndToFirstReadbackAudioMs": 14614,
+      "replayRequestEndToFirstAudioMs": 2144,
+      "readbackAudioDurationMs": 7750,
+      "interruptedLocalPlayoutMs": 62,
+      "nonConsentPausedWithoutSubmitting": true,
+      "confirmedDuringReadback": true,
+      "filedReviewReplayed": true,
+      "confirmToReceiptMs": 3064,
+      "firstConfirmation": " Thanks — your dispute for payment reference PAY eight zero four is open, and the case reference is in the chat.",
+      "repeatedConfirmation": " You’ve already confirmed that dispute — your case is open. Is there anything else I can help with?",
+      "caseOpenedOnlyAfterExplicitConfirmation": true,
+      "caseAuditRows": 1,
+      "spokenReadback": true,
+      "spokenConfirmation": true,
+      "receiptRecovered": true,
+      "spokenStatus": true,
+      "statusTranscript": " Your dispute for payment reference PAY eight zero four is open. The case reference is in your chat.",
+      "statusPlayoutSpanMs": 6300
+    }
+  ]
+}

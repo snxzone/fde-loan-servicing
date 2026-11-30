@@ -1,0 +1,39 @@
+{
+  "name": "fde-loan-servicing",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/main.ts",
+    "build": "vite build",
+    "test": "node --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "bench": "node --env-file-if-exists=.env bench/load.ts",
+    "bench:faults": "node bench/faults.ts",
+    "test:browser": "node bench/ui.mjs"
+  },
+  "dependencies": {
+    "@fastify/cookie": "^11",
+    "@fastify/static": "^10.1.12",
+    "@fastify/swagger": "^9",
+    "@fastify/swagger-ui": "^6.1.5",
+    "fastify": "^5",
+    "pg": "^8",
+    "react": "^19",
+    "react-dom": "^19",
+    "ws": "^8"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56",
+    "@types/node": "^24",
+    "@types/pg": "^8",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@types/ws": "^8",
+    "typescript": "^5.9",
+    "vite": "^7"
+  }
+}

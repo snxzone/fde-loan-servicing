@@ -1,0 +1,14 @@
+{
+  "mode": "voice-slow",
+  "requested": 1,
+  "results": [
+    {
+      "scenario": "EMI question superseded an in-flight payments lookup",
+      "correctCard": true,
+      "stalePaymentAnswerSuppressed": true,
+      "slowPaymentLookupMs": 770,
+      "secondUtteranceStartedAfterLookupMs": 16,
+      "spokenEmiVerified": true
+    }
+  ]
+}

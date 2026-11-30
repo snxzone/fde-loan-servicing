@@ -1,0 +1,206 @@
+{
+  "mode": "problem-a",
+  "requested": 1,
+  "results": [
+    {
+      "correctCard": true,
+      "visibleMs": 121,
+      "paragraphs": [
+        "Your EMI on loan 4812 went up by ₹278.56, from ₹13,843.48 to ₹14,122.04. The rate reset from 10% to 12% on 1 November.",
+        "Prepaying ₹50,000.00 today would save about ₹12,393.94 in interest. After the ₹500.00 prepayment fee, you’d save ₹11,893.94 overall, assuming you keep your current EMI."
+      ],
+      "spans": [
+        {
+          "operation": "db.checkout",
+          "ms": 0.16,
+          "outcome": "ok"
+        },
+        {
+          "operation": "db.query",
+          "ms": 1.98,
+          "outcome": "ok"
+        },
+        {
+          "operation": "db.checkout",
+          "ms": 0.05,
+          "outcome": "ok"
+        },
+        {
+          "operation": "db.query",
+          "ms": 0.76,
+          "outcome": "ok"
+        },
+        {
+          "operation": "loans.http",
+          "ms": 3.55,
+          "outcome": "ok"
+        },
+        {
+          "operation": "enterprise.loans",
+          "ms": 3.68,
+          "outcome": "ok"
+        },
+        {
+          "operation": "query.emi",
+          "ms": 22.87,
+          "outcome": "ok"
+        },
+        {
+          "operation": "db.checkout",
+          "ms": 26.33,
+          "outcome": "ok"
+        },
+        {
+          "operation": "db.query",
+          "ms": 1.68,
+          "outcome": "ok"
+        },
+        {
+          "operation": "policy.http",
+          "ms": 30.5,
+          "outcome": "ok"
+        },
+        {
+          "operation": "enterprise.policy",
+          "ms": 30.64,
+          "outcome": "ok"
+        },
+        {
+          "operation": "db.checkout",
+          "ms": 0.06,
+          "outcome": "ok"
+        },
+        {
+          "operation": "db.query",
+          "ms": 0.36,
+          "outcome": "ok"
+        },
+        {
+          "operation": "policy.http",
+          "ms": 2.51,
+          "outcome": "ok"
+        },
+        {
+          "operation": "enterprise.policy",
+          "ms": 2.63,
+          "outcome": "ok"
+        },
+        {
+          "operation": "policy.cache.miss",
+          "ms": 2.88,
+          "outcome": "ok"
+        },
+        {
+          "operation": "query.quote",
+          "ms": 34.82,
+          "outcome": "ok"
+        },
+        {
+          "operation": "db.checkout",
+          "ms": 0.05,
+          "outcome": "ok"
+        },
+        {
+          "operation": "db.query",
+          "ms": 1.37,
+          "outcome": "ok"
+        },
+        {
+          "operation": "turn.total",
+          "ms": 49.65,
+          "outcome": "ok"
+        }
+      ]
+    },
+    {
+      "correctCard": true,
+      "visibleMs": 387,
+      "paragraphs": [
+        "Your EMI on loan 4812 went up by ₹278.56, from ₹13,843.48 to ₹14,122.04. The rate reset from 10% to 12% on 1 November.",
+        "Prepaying ₹50,000.00 today would save about ₹12,393.94 in interest. After the ₹500.00 prepayment fee, you’d save ₹11,893.94 overall, assuming you keep your current EMI."
+      ],
+      "spans": [
+        {
+          "operation": "db.checkout",
+          "ms": 0.12,
+          "outcome": "ok"
+        },
+        {
+          "operation": "db.query",
+          "ms": 2.49,
+          "outcome": "ok"
+        },
+        {
+          "operation": "db.checkout",
+          "ms": 0.1,
+          "outcome": "ok"
+        },
+        {
+          "operation": "db.checkout",
+          "ms": 0.08,
+          "outcome": "ok"
+        },
+        {
+          "operation": "db.query",
+          "ms": 1.04,
+          "outcome": "ok"
+        },
+        {
+          "operation": "loans.http",
+          "ms": 3.86,
+          "outcome": "ok"
+        },
+        {
+          "operation": "enterprise.loans",
+          "ms": 4.2,
+          "outcome": "ok"
+        },
+        {
+          "operation": "query.emi",
+          "ms": 4.85,
+          "outcome": "ok"
+        },
+        {
+          "operation": "db.query",
+          "ms": 2.18,
+          "outcome": "ok"
+        },
+        {
+          "operation": "policy.http",
+          "ms": 4.44,
+          "outcome": "ok"
+        },
+        {
+          "operation": "enterprise.policy",
+          "ms": 4.78,
+          "outcome": "ok"
+        },
+        {
+          "operation": "policy.cache.hit",
+          "ms": 0,
+          "outcome": "ok"
+        },
+        {
+          "operation": "query.quote",
+          "ms": 5.81,
+          "outcome": "ok"
+        },
+        {
+          "operation": "db.checkout",
+          "ms": 0.09,
+          "outcome": "ok"
+        },
+        {
+          "operation": "db.query",
+          "ms": 1.81,
+          "outcome": "ok"
+        },
+        {
+          "operation": "turn.total",
+          "ms": 16.88,
+          "outcome": "ok"
+        }
+      ]
+    }
+  ]
+}

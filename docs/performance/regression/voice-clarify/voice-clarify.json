@@ -1,0 +1,38 @@
+{
+  "mode": "voice-clarify",
+  "requested": 1,
+  "results": [
+    {
+      "spoken": "Prepayment.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "playoutSpanMs": 1580,
+      "transcript": " can I help? How much would you like to prepay?",
+      "reconnected": false
+    },
+    {
+      "spoken": "Twenty thousand rupees.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "playoutSpanMs": 10040,
+      "transcript": " You’d save 5,083 rupees and 8 paise after a 200 rupee fee. There are 23 payments left. Anything else you'd like to check?",
+      "reconnected": true
+    },
+    {
+      "spoken": "Prepayment.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "playoutSpanMs": 1640,
+      "transcript": " How much would you like to prepay?",
+      "reconnected": false
+    },
+    {
+      "spoken": "What's the prepayment fee?",
+      "correctCard": true,
+      "spokenVerified": true,
+      "playoutSpanMs": 5159,
+      "transcript": " The fee is 1 percent of the amount you prepay. If you'd like an estimate, how much are you considering?",
+      "reconnected": false
+    }
+  ]
+}

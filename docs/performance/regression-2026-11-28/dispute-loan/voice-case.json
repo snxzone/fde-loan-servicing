@@ -1,0 +1,67 @@
+{
+  "mode": "voice-case",
+  "requested": 1,
+  "results": [
+    {
+      "correctCard": true,
+      "payment": "PAY-804",
+      "slowBackend": true,
+      "playbackEchoGain": 0.65,
+      "callerPauseGain": 1,
+      "playbackEchoDelayMs": 115,
+      "paymentLookupsMs": [
+        756.91,
+        756.72
+      ],
+      "verificationMs": [
+        11605.97
+      ],
+      "readbackPhases": [
+        {
+          "operation": "voice.readback.record",
+          "ms": 10787.58,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_transcript",
+          "ms": 5.6,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_audio",
+          "ms": 812.6,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.verify",
+          "ms": 11605.97,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.cache.hit",
+          "ms": 0.04,
+          "outcome": "ok"
+        }
+      ],
+      "questionEndToPreviewMs": 2388,
+      "questionEndToFirstReadbackAudioMs": 14328,
+      "replayRequestEndToFirstAudioMs": 2069,
+      "readbackAudioDurationMs": 8250,
+      "interruptedLocalPlayoutMs": 65,
+      "nonConsentPausedWithoutSubmitting": true,
+      "confirmedDuringReadback": true,
+      "filedReviewReplayed": true,
+      "confirmToReceiptMs": 3592,
+      "firstConfirmation": " Your dispute for payment reference P A Y eight zero four is open. The case reference is in the chat.",
+      "repeatedConfirmation": " You've already confirmed the loan payment dispute. Your case is open. Is there anything else I can help with?",
+      "caseOpenedOnlyAfterExplicitConfirmation": true,
+      "caseAuditRows": 1,
+      "spokenReadback": true,
+      "spokenConfirmation": true,
+      "receiptRecovered": true,
+      "spokenStatus": true,
+      "statusTranscript": " Your dispute for payment reference P A Y eight zero four is open. The case reference is in the chat.",
+      "statusPlayoutSpanMs": 6801
+    }
+  ]
+}

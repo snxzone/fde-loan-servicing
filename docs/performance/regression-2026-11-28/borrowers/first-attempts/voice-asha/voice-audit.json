@@ -1,0 +1,279 @@
+{
+  "mode": "voice-audit",
+  "borrower": "asha",
+  "requested": 17,
+  "completed": 17,
+  "complete": true,
+  "results": [
+    {
+      "prompt": "Why did my EMI change",
+      "visibleMs": 1755,
+      "firstAudioMs": 2702,
+      "spoken": " The rate reset from 10 percent to 12 percent on 1 November, which raised your EMI by 278 rupees and 56 paise.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "Why did my E M I change?",
+      "audibleTranscript": "The rate reset from 10% to 12% on 1 November, which raised your EMI by 278.56 rupees.",
+      "borrower": "asha",
+      "reply": [
+        "Your EMI on loan 4812 went up by ₹278.56. The rate reset from 10% to 12% on 1 November."
+      ],
+      "tables": [
+        "Previous EMI\tCurrent EMI\n₹13,843.48\t₹14,122.04"
+      ]
+    },
+    {
+      "prompt": "Why did my EMI go up and how much interest could I save if I prepay fifty thousand rupees today",
+      "visibleMs": 1291,
+      "firstAudioMs": 2631,
+      "spoken": " The rate changed from 10 percent to 12 percent on 1 November, which raised your EMI by 278 rupees and 56 paise. On 50,000 rupees, you’d save 12,393 rupees and 94 paise in interest, or 11,893 rupees and 94 paise after the 500 rupee fee.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "Why did my E M I go up and how much interest could I save if I prepay fifty thousand rupees today?",
+      "audibleTranscript": "The rate changed from 10% to 12% on 1 November, which raised your EMI by ₱278.56. On ₱50,000, you'd save ₱12,393.94 in interest, or ₱11,893.94 after the ₱500 per PC.",
+      "borrower": "asha",
+      "reply": [
+        "Your EMI on loan 4812 went up by ₹278.56. The rate reset from 10% to 12% on 1 November.",
+        "Prepaying ₹50,000.00 today would save about ₹12,393.94 in interest. After the ₹500.00 prepayment fee, you’d save ₹11,893.94 overall, assuming you keep your current EMI."
+      ],
+      "tables": [
+        "Previous EMI\tCurrent EMI\n₹13,843.48\t₹14,122.04"
+      ]
+    },
+    {
+      "prompt": "Show my failed payments in October",
+      "visibleMs": 1894,
+      "firstAudioMs": 2662,
+      "spoken": " I found no matching failed loan payments in October 2026.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "Show my failed payments in October.",
+      "audibleTranscript": "I found no matching failed loan payments in October 2026.",
+      "borrower": "asha",
+      "reply": [
+        "I found no matching failed loan payments in October 2026."
+      ]
+    },
+    {
+      "prompt": "Show my successful payments",
+      "visibleMs": 1647,
+      "firstAudioMs": 3106,
+      "spoken": " I found no matching posted loan payments in the last six months.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "Show my successful payments.",
+      "audibleTranscript": "I found no matching posted loan payments in the last six months.",
+      "borrower": "asha",
+      "reply": [
+        "I found no matching posted loan payments in the last six months."
+      ]
+    },
+    {
+      "prompt": "If I prepay twenty thousand rupees every month, how much interest would I save",
+      "visibleMs": 1779,
+      "firstAudioMs": 2953,
+      "spoken": " My estimate covers a single prepayment today. To compare that with your current schedule, how much would you pay just once?",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "If I prepay twenty thousand rupees every month, how much interest would I save?",
+      "audibleTranscript": "My estimate covers a single prepayment today. To compare that with your current schedule, how much would you pay just once?",
+      "borrower": "asha",
+      "reply": [
+        "My estimate covers a single prepayment today. To compare that with your current schedule, how much would you pay just once?"
+      ]
+    },
+    {
+      "prompt": "Can I prepay five thousand yen",
+      "visibleMs": 1886,
+      "firstAudioMs": 3163,
+      "spoken": " I can estimate a prepayment in Indian rupees. What amount in INR would you like to compare as a single payment today?",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "Can I prepay five thousand yen?",
+      "audibleTranscript": "I can estimate a prepayment in Indian Rupees. What amount in INR would you like to compare as a single payment today?",
+      "borrower": "asha",
+      "reply": [
+        "I can estimate a prepayment in Indian rupees. What amount in INR would you like to compare as a single payment today?"
+      ]
+    },
+    {
+      "prompt": "I want to dispute my failed loan payment.",
+      "correctCard": true,
+      "audibleTranscript": "Loan installment. Reference PAY804. Amount 8,400 rupees. Status FAILED.",
+      "spokenVerified": true,
+      "verifiedReadbackPlayed": true,
+      "handoffSuppressed": true,
+      "providerHandoffsDropped": 1,
+      "recoveredFromTranscript": true,
+      "borrower": "asha",
+      "reply": [
+        "PAY-804 · Loan instalment · ₹8,400.00 · ledger status failed. Borrower disputes a failed payment. Any bank debit still needs verification. Confirm to open a servicing case."
+      ]
+    },
+    {
+      "prompt": "What if I prepay twenty thousand rupees today",
+      "visibleMs": 1665,
+      "firstAudioMs": 2497,
+      "spoken": " If you prepay twenty thousand rupees, the estimated net saving is five thousand eighty-three rupees and eight paise. You’d have 23 payments left, and the fee is two hundred rupees.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "What if I prepay twenty thousand rupees today?",
+      "audibleTranscript": "If you prepay 20,000 rupees, the estimated net saving is 5,083 rupees and 8 paise. You'd have 23 payments left and the fee is 200 rupees.",
+      "borrower": "asha",
+      "reply": [
+        "As of 2026-11-26, prepaying ₹20,000.00 on loan 4812 leaves 23 payments at your current EMI. Gross interest saved ₹5,283.08, fee ₹200.00, estimated net saving ₹5,083.08."
+      ]
+    },
+    {
+      "prompt": "I confirm",
+      "visibleMs": 2058,
+      "firstAudioMs": 2899,
+      "spoken": " What would you like to confirm? If you mean the earlier dispute for payment reference P A Y eight zero four, ask me to review that payment again.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "I confirm.",
+      "audibleTranscript": "What would you like to confirm? If you mean the earlier dispute for payment reference PAY804, ask me to review that payment again.",
+      "borrower": "asha",
+      "reply": [
+        "What would you like to confirm? If you mean the earlier dispute for PAY-804, ask me to review that payment again."
+      ]
+    },
+    {
+      "prompt": "I want to dispute my failed loan payment.",
+      "correctCard": true,
+      "audibleTranscript": "Loan installment. Reference PAY804. Amount 8,400 rupees. Status FAILED.",
+      "spokenVerified": true,
+      "verifiedReadbackPlayed": true,
+      "borrower": "asha",
+      "reply": [
+        "PAY-804 · Loan instalment · ₹8,400.00 · ledger status failed. Borrower disputes a failed payment. Any bank debit still needs verification. Confirm to open a servicing case."
+      ]
+    },
+    {
+      "prompt": "I confirm",
+      "visibleMs": 2559,
+      "firstAudioMs": 3204,
+      "spoken": " Your dispute for payment reference P A Y eight zero four is already open. The case reference is in the chat.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "I confirm.",
+      "audibleTranscript": "Your dispute for payment reference PAY804 is already open. The case reference is in the chat.",
+      "borrower": "asha",
+      "reply": [
+        "Case e9f5d761-bf68-4968-a008-4b616df3064d is open for PAY-804. Servicing will review it. Your case number is 1001."
+      ]
+    },
+    {
+      "prompt": "I want to dispute my posted card charge.",
+      "correctCard": true,
+      "audibleTranscript": "Market Lane Books. Reference C.A.R.D. 245. Amount 2,450 rupees. Status posted.",
+      "spokenVerified": true,
+      "verifiedReadbackPlayed": true,
+      "borrower": "asha",
+      "reply": [
+        "CARD-245 · Market Lane Books · ₹2,450.00 · ledger status posted. Cardholder disputes a posted charge. Confirm to open a servicing case."
+      ]
+    },
+    {
+      "prompt": "I confirm",
+      "visibleMs": 2061,
+      "firstAudioMs": 2728,
+      "spoken": " Your dispute for payment reference C A R D two four five is open. The case reference is in the chat.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "I confirm.",
+      "audibleTranscript": "Your dispute for payment reference, CARD245, is open. The case reference is in the chat.",
+      "borrower": "asha",
+      "reply": [
+        "Case b515f4b1-fd1e-443f-9b94-047c00480f0d is open for CARD-245. Servicing will review it. Your case number is 1002."
+      ]
+    },
+    {
+      "prompt": "What is the status of my dispute for PAY eight zero four",
+      "visibleMs": 1898,
+      "firstAudioMs": 3295,
+      "spoken": " Case 1001 for payment reference P A Y eight zero four is open.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "What is the status of my dispute for pay eight zero four?",
+      "audibleTranscript": "Case 1001 for Payment Reference PAY804 is open.",
+      "borrower": "asha",
+      "reply": [
+        "Case 1001 for PAY-804 is Open."
+      ],
+      "cases": [
+        {
+          "payment": "PAY-804",
+          "status": "Open",
+          "case_number": 1001,
+          "audits": 1
+        },
+        {
+          "payment": "CARD-245",
+          "status": "Open",
+          "case_number": 1002,
+          "audits": 1
+        }
+      ]
+    },
+    {
+      "prompt": "Please escalate my loan dispute",
+      "visibleMs": 1983,
+      "firstAudioMs": 3316,
+      "spoken": " Case number one zero zero one for payment reference P A Y eight zero four is open. To send it to a servicing supervisor, say, I confirm.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "Please escalate my loan dispute.",
+      "audibleTranscript": "Case number 1001 for payment reference PAY804 is open. To send it to a servicing supervisor, say, I confirm.",
+      "borrower": "asha",
+      "reply": [
+        "Case 1001 for PAY-804 is open. I can send this existing dispute to a servicing supervisor. Say “I confirm” or choose Confirm escalation."
+      ]
+    },
+    {
+      "prompt": "I confirm the escalation",
+      "visibleMs": 2313,
+      "firstAudioMs": 3310,
+      "spoken": " I’ve sent case 1001 for payment reference P A Y eight zero four to a servicing supervisor. Its status is escalated.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "I confirm the escalation.",
+      "audibleTranscript": "I've sent case 1001 for payment reference PAY804 to a servicing supervisor. Its status is escalated.",
+      "borrower": "asha",
+      "reply": [
+        "I’ve sent case 1001 for PAY-804 to a servicing supervisor. Its status is Escalated."
+      ]
+    },
+    {
+      "prompt": "Show me my interaction history",
+      "visibleMs": 2101,
+      "firstAudioMs": 2935,
+      "spoken": " On 28 November, your latest recorded interaction was by voice: you escalated case 1001 for payment reference P A Y eight zero four to a servicing supervisor. The previous entry says: checked dispute status.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "input": "Show me my interaction history.",
+      "audibleTranscript": "On 28 November, your latest recorded interaction was by voice. You escalated case 1001 for payment reference PAY804 to a servicing supervisor. The previous entry says, check dispute status.",
+      "borrower": "asha",
+      "reply": [
+        "Here are your latest 10 recorded interactions."
+      ],
+      "tables": [
+        "Servicing interaction history\nDate and time (IST)\tChannel\tInteraction\n28 Nov 2026, 1:10 pm\tVoice\tEscalated case 1001 for PAY-804 to a servicing supervisor.\n28 Nov 2026, 1:09 pm\tVoice\tChecked dispute status.\n28 Nov 2026, 1:09 pm\tVoice\tOpened dispute case 1002 for CARD-245.\n28 Nov 2026, 1:08 pm\tVoice\tReviewed a payment dispute before filing.\n28 Nov 2026, 1:08 pm\tVoice\tOpened dispute case 1001 for PAY-804.\n28 Nov 2026, 1:08 pm\tVoice\tReviewed a payment dispute before filing.\n28 Nov 2026, 1:07 pm\tVoice\tRequested a prepayment estimate.\n28 Nov 2026, 1:07 pm\tVoice\tReviewed a payment dispute before filing.\n28 Nov 2026, 1:05 pm\tVoice\tReviewed the loan instalment. Requested a prepayment estimate.\n28 Nov 2026, 1:05 pm\tVoice\tReviewed the loan instalment."
+      ],
+      "cases": [
+        {
+          "payment": "PAY-804",
+          "status": "Escalated",
+          "case_number": 1001,
+          "audits": 1
+        },
+        {
+          "payment": "CARD-245",
+          "status": "Open",
+          "case_number": 1002,
+          "audits": 1
+        }
+      ]
+    }
+  ]
+}

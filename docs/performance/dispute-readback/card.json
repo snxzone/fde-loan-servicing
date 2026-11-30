@@ -1,0 +1,55 @@
+{
+  "mode": "voice-case",
+  "requested": 1,
+  "results": [
+    {
+      "correctCard": true,
+      "payment": "CARD-245",
+      "slowBackend": true,
+      "playbackEchoGain": 0.65,
+      "paymentLookupsMs": [
+        766.5,
+        761.54
+      ],
+      "verificationMs": [
+        15219.51
+      ],
+      "readbackPhases": [
+        {
+          "operation": "voice.readback.record",
+          "ms": 13626.26,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_transcript",
+          "ms": 4.51,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_audio",
+          "ms": 1588.48,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.verify",
+          "ms": 15219.51,
+          "outcome": "ok"
+        }
+      ],
+      "questionEndToPreviewMs": 2668,
+      "questionEndToFirstReadbackAudioMs": 17747,
+      "replayRequestEndToFirstAudioMs": 1516,
+      "readbackAudioDurationMs": 10650,
+      "interruptedLocalPlayoutMs": 74,
+      "blockedSpokenConfirmationDuringReadback": true,
+      "caseOpenedOnlyAfterExplicitConfirmation": true,
+      "caseAuditRows": 1,
+      "spokenReadback": true,
+      "spokenConfirmation": true,
+      "receiptRecovered": true,
+      "spokenStatus": true,
+      "statusTranscript": " Your dispute for payment CARD dash two forty five is open. The case reference is in the chat.",
+      "statusPlayoutSpanMs": 5399
+    }
+  ]
+}

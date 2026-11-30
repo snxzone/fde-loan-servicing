@@ -1,0 +1,26 @@
+[
+  {
+    "scenario": "text-asha",
+    "passed": true,
+    "started": "2026-11-28T07:35:43.307Z",
+    "durationSeconds": 31
+  },
+  {
+    "scenario": "text-dev",
+    "passed": true,
+    "started": "2026-11-28T07:35:43.310Z",
+    "durationSeconds": 31
+  },
+  {
+    "scenario": "voice-asha",
+    "passed": true,
+    "started": "2026-11-28T07:42:36.673Z",
+    "durationSeconds": 356
+  },
+  {
+    "scenario": "voice-dev",
+    "passed": true,
+    "started": "2026-11-28T07:42:36.677Z",
+    "durationSeconds": 328
+  }
+]

@@ -1,0 +1,72 @@
+{
+  "mode": "voice-options-faults",
+  "requested": 1,
+  "results": [
+    {
+      "prompt": "What are my options",
+      "visibleMs": 2266,
+      "firstAudioMs": 3276,
+      "spoken": " You can keep your monthly instalment of fourteen thousand one hundred twenty-two rupees and four paise. You can prepay part of your loan for a fee of one percent of the amount you prepay. I couldn't verify the terms of a full payoff or a penalty waiver. I can also review the failed payment on your account.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "asha",
+      "case": "loan options",
+      "sources": [
+        "SCH-03",
+        "PP-03",
+        "PAY-804"
+      ]
+    },
+    {
+      "prompt": "What are my options",
+      "visibleMs": 1708,
+      "firstAudioMs": 3227,
+      "spoken": " Your posted principal is three lakh rupees at twelve percent a year. You can keep your current monthly instalment of fourteen thousand one hundred twenty-two rupees and four paise. I couldn't reach the policy system to verify early repayment or any other terms, unfortunately.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "asha"
+    },
+    {
+      "prompt": "What are my options",
+      "visibleMs": 3237,
+      "firstAudioMs": 4286,
+      "spoken": " I couldn't reach your current loan record. Please ask again so I can check which options apply to you.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "asha"
+    },
+    {
+      "prompt": "What are my options",
+      "visibleMs": 2195,
+      "firstAudioMs": 3460,
+      "spoken": " You can keep your monthly instalment of eight thousand nine hundred ninety rupees, or make a partial prepayment with a one percent fee on the prepaid amount. I couldn’t verify terms for a full payoff or any penalty waiver. I can also review the failed payment on your account.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "dev",
+      "case": "loan options",
+      "sources": [
+        "SCH-12",
+        "PP-03",
+        "PAY-901"
+      ]
+    },
+    {
+      "prompt": "What are my options",
+      "visibleMs": 2204,
+      "firstAudioMs": 3428,
+      "spoken": " On loan nine one two seven, your posted principal is one lakh eighty five thousand rupees at ten percent per year. You can keep your current monthly instalment of eight thousand nine hundred ninety rupees. I couldn’t reach the policy system to verify early repayment or other terms.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "dev"
+    },
+    {
+      "prompt": "What are my options",
+      "visibleMs": 3206,
+      "firstAudioMs": 4626,
+      "spoken": " I couldn’t reach your current loan record. Please ask again so I can check which options apply to you.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "dev"
+    }
+  ]
+}

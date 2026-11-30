@@ -1,0 +1,12 @@
+{
+  "mode": "interaction",
+  "requested": 1,
+  "results": [
+    {
+      "scenario": "Typed quote revised by voice, then interrupted for EMI",
+      "correctCard": true,
+      "firstSustainedQuietMs": 35,
+      "localMuteMs": 39
+    }
+  ]
+}

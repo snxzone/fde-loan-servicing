@@ -1,0 +1,67 @@
+{
+  "mode": "voice-case",
+  "requested": 1,
+  "results": [
+    {
+      "correctCard": true,
+      "payment": "PAY-804",
+      "slowBackend": true,
+      "playbackEchoGain": 1.5,
+      "callerPauseGain": 1,
+      "playbackEchoDelayMs": 115,
+      "paymentLookupsMs": [
+        763.06,
+        765.91
+      ],
+      "verificationMs": [
+        12942.39
+      ],
+      "readbackPhases": [
+        {
+          "operation": "voice.readback.record",
+          "ms": 12082.94,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_transcript",
+          "ms": 3.63,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_audio",
+          "ms": 855.49,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.verify",
+          "ms": 12942.39,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.cache.hit",
+          "ms": 0.01,
+          "outcome": "ok"
+        }
+      ],
+      "questionEndToPreviewMs": 2380,
+      "questionEndToFirstReadbackAudioMs": 15466,
+      "replayRequestEndToFirstAudioMs": 1947,
+      "readbackAudioDurationMs": 8450,
+      "interruptedLocalPlayoutMs": 64,
+      "nonConsentPausedWithoutSubmitting": true,
+      "confirmedDuringReadback": true,
+      "filedReviewReplayed": true,
+      "confirmToReceiptMs": 3083,
+      "firstConfirmation": " Your dispute for payment reference PAY eight zero four is open, and the case reference is in the chat.",
+      "repeatedConfirmation": " You've already confirmed the loan payment dispute, and your case is open. Anything else I can help with?",
+      "caseOpenedOnlyAfterExplicitConfirmation": true,
+      "caseAuditRows": 1,
+      "spokenReadback": true,
+      "spokenConfirmation": true,
+      "receiptRecovered": true,
+      "spokenStatus": true,
+      "statusTranscript": " Sure, let me check. It's open. The case reference is in the chat.",
+      "statusPlayoutSpanMs": 3939
+    }
+  ]
+}

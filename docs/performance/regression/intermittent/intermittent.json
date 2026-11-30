@@ -1,0 +1,32 @@
+{
+  "node": "v26.7.0",
+  "postgres": "18.4",
+  "poolLimit": 10,
+  "provider": "deterministic local intent replay, zero artificial model delay",
+  "mockProfile": {
+    "seed": 4318,
+    "baseMs": 35,
+    "jitterMs": 60,
+    "readErrorRate": 0.02
+  },
+  "rounds": 2,
+  "results": [
+    {
+      "sessions": 100,
+      "offered": 200,
+      "completed": 200,
+      "errors": 0,
+      "elapsedMs": 4064,
+      "cadenceMs": 2000,
+      "offeredRps": 50,
+      "completedRps": 49.21,
+      "p50Ms": 83.22312499999998,
+      "p95Ms": 108.54883399999972,
+      "p99Ms": 181.41508300000032,
+      "peakInFlight": 7,
+      "peakPoolQueueSample": 0,
+      "p95CheckoutMs": 0.1,
+      "loopDelayP95Ms": 12.337151
+    }
+  ]
+}

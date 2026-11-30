@@ -1,0 +1,18 @@
+{
+  "mode": "voice-problem-a",
+  "requested": 1,
+  "results": [
+    {
+      "spoken": "My E M I increased this month, why? And if I make a fifty thousand rupee prepayment today, how much interest would I save?",
+      "correctCard": true,
+      "spokenVerified": true,
+      "visibleMs": 1900,
+      "firstAudibleMs": 3069,
+      "paragraphs": [
+        "Your EMI on loan 4812 went up by ₹278.56. The rate reset from 10% to 12% on 1 November.",
+        "Prepaying ₹50,000.00 today would save about ₹12,393.94 in interest. After the ₹500.00 prepayment fee, you’d save ₹11,893.94 overall, assuming you keep your current EMI."
+      ],
+      "transcript": " The rate reset from 10 percent to 12 percent on 1 November. Your EMI went up by two hundred seventy eight rupees and fifty six paise. On 50,000 rupees, you'd save twelve thousand three hundred ninety three rupees and ninety four paise in interest. Or eleven thousand eight hundred ninety three rupees and ninety four paise after the five hundred rupee fee."
+    }
+  ]
+}

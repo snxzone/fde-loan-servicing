@@ -1,0 +1,90 @@
+{
+  "mode": "account",
+  "requested": 1,
+  "results": [
+    {
+      "prompt": "What are my options?",
+      "visibleMs": 154,
+      "correctCard": true,
+      "borrower": "asha",
+      "case": "loan options",
+      "sources": [
+        "SCH-03",
+        "PP-03",
+        "PAY-804"
+      ]
+    },
+    {
+      "prompt": "What is my outstanding balance?",
+      "visibleMs": 49,
+      "correctCard": true,
+      "borrower": "asha"
+    },
+    {
+      "prompt": "What is my annual interest rate?",
+      "visibleMs": 47,
+      "correctCard": true,
+      "borrower": "asha"
+    },
+    {
+      "prompt": "Show my failed payments in the last six months and explain why.",
+      "visibleMs": 51,
+      "correctCard": true,
+      "borrower": "asha"
+    },
+    {
+      "prompt": "What is my email address?",
+      "visibleMs": 49,
+      "correctCard": true,
+      "borrower": "asha"
+    },
+    {
+      "prompt": "Okay.",
+      "visibleMs": 48,
+      "correctCard": true,
+      "borrower": "asha"
+    },
+    {
+      "prompt": "What are my options?",
+      "visibleMs": 56,
+      "correctCard": true,
+      "borrower": "dev",
+      "case": "loan options",
+      "sources": [
+        "SCH-12",
+        "PP-03",
+        "PAY-901"
+      ]
+    },
+    {
+      "prompt": "What is my outstanding balance?",
+      "visibleMs": 56,
+      "correctCard": true,
+      "borrower": "dev"
+    },
+    {
+      "prompt": "What is my annual interest rate?",
+      "visibleMs": 50,
+      "correctCard": true,
+      "borrower": "dev"
+    },
+    {
+      "prompt": "Show my failed payments in the last six months and explain why.",
+      "visibleMs": 50,
+      "correctCard": true,
+      "borrower": "dev"
+    },
+    {
+      "prompt": "What is my email address?",
+      "visibleMs": 64,
+      "correctCard": true,
+      "borrower": "dev"
+    },
+    {
+      "prompt": "Okay.",
+      "visibleMs": 48,
+      "correctCard": true,
+      "borrower": "dev"
+    }
+  ]
+}

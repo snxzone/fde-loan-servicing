@@ -1,0 +1,77 @@
+{
+  "note": "Partial diagnostic captured before fixing the overwritten quote speech. The planned comparison was stopped early.",
+  "sessions": [
+    {
+      "mode": "voice",
+      "requested": 6,
+      "results": [
+        {
+          "journey": 0,
+          "cardMs": 1910,
+          "correctCard": true,
+          "audioDetected": true,
+          "firstAudioMs": 3497,
+          "firstVerifiedTranscriptMs": 4403,
+          "firstUsefulPlayoutEstimateMs": 4897,
+          "syntheticOutput": " Up two hundred seventy eight rupee and fifty six paise. Your EMI is fourteen thousand one hundred twenty two rupee and four paise. The rate reset from 10 percent to 12 percent on 1 November."
+        },
+        {
+          "journey": 1,
+          "cardMs": 1847,
+          "correctCard": true,
+          "audioDetected": true,
+          "firstAudioMs": 3777,
+          "firstVerifiedTranscriptMs": 12454,
+          "firstUsefulPlayoutEstimateMs": 13177,
+          "syntheticOutput": " As of 2026 dash 11 dash 26, prepaying twenty thousand rupee and zero paise on loan four eight one two leaves twenty three payments at the current EMI. Gross interest saved five thousand two hundred eighty three rupee and eight paise, fee two hundred rupee and zero paise, estimated net saving five thousand eighty three rupee and eight paise."
+        },
+        {
+          "journey": 2,
+          "cardMs": 1941,
+          "correctCard": true,
+          "audioDetected": true,
+          "firstAudioMs": 3993,
+          "firstVerifiedTranscriptMs": 7206,
+          "firstUsefulPlayoutEstimateMs": 7993,
+          "syntheticOutput": " PAY dash eight zero four failed, for eight thousand four hundred rupee and zero paise."
+        }
+      ]
+    },
+    {
+      "mode": "voice",
+      "requested": 6,
+      "results": [
+        {
+          "journey": 0,
+          "cardMs": 939,
+          "correctCard": true,
+          "audioDetected": true,
+          "firstAudioMs": 2049,
+          "firstVerifiedTranscriptMs": 3365,
+          "firstUsefulPlayoutEstimateMs": 3849,
+          "syntheticOutput": " Up two hundred seventy eight rupees and fifty six paise. Your EMI is fourteen thousand one hundred twenty two rupees and four paise. The rate reset from ten percent to twelve percent on 1 November."
+        },
+        {
+          "journey": 1,
+          "cardMs": 902,
+          "correctCard": true,
+          "audioDetected": true,
+          "firstAudioMs": 2384,
+          "firstVerifiedTranscriptMs": 12177,
+          "firstUsefulPlayoutEstimateMs": 12784,
+          "syntheticOutput": " As of 2026 dash 11 dash 26, prepaying twenty thousand rupees and zero paise on loan four eight one two leaves twenty three payments at the current EMI. Gross interest saved five thousand two hundred eighty three rupees and eight paise, fee two hundred rupees and zero paise, estimated net saving five thousand eighty three rupees and eight paise."
+        },
+        {
+          "journey": 2,
+          "cardMs": 1446,
+          "correctCard": true,
+          "audioDetected": true,
+          "firstAudioMs": 2735,
+          "firstVerifiedTranscriptMs": 5967,
+          "firstUsefulPlayoutEstimateMs": 6535,
+          "syntheticOutput": " PAY eight zero four failed, for eight thousand four hundred rupees and zero paise."
+        }
+      ]
+    }
+  ]
+}

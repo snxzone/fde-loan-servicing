@@ -1,0 +1,54 @@
+{
+  "mode": "voice-recall",
+  "requested": 1,
+  "results": [
+    {
+      "spoken": "Why did my E M I change?",
+      "correctCard": true,
+      "spokenVerified": true,
+      "playoutSpanMs": 9200,
+      "transcript": " The rate reset from 10% to 12% on November 1st. So your EMI went up by 278 rupees and 56 paise.",
+      "reconnected": false
+    },
+    {
+      "spoken": "Can you repeat my last query?",
+      "correctCard": true,
+      "spokenVerified": true,
+      "playoutSpanMs": 2298,
+      "transcript": " You asked, “Why did my EMI change?”",
+      "reconnected": false
+    },
+    {
+      "spoken": "What was the last I asked?",
+      "correctCard": true,
+      "spokenVerified": true,
+      "playoutSpanMs": 2181,
+      "transcript": " You asked, “Why did my EMI change?”",
+      "reconnected": false
+    },
+    {
+      "spoken": "I couldn't hear you. Say that again.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "playoutSpanMs": 8862,
+      "transcript": " The rate reset from 10% to 12% on November 1st, so your EMI went up by 278 rupees and 56 paise.",
+      "reconnected": false
+    },
+    {
+      "spoken": "Repeat my last estimate.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "playoutSpanMs": 11700,
+      "transcript": " Eleven thousand eight hundred ninety three rupees and 94 paise is the estimated net saving if you prepay fifty thousand rupees. There's twenty payments left, and the fee is five hundred rupees.",
+      "reconnected": false
+    },
+    {
+      "spoken": "What did I just ask?",
+      "correctCard": true,
+      "spokenVerified": true,
+      "playoutSpanMs": 2780,
+      "transcript": "? You asked, “Why did my EMI change?”",
+      "reconnected": true
+    }
+  ]
+}

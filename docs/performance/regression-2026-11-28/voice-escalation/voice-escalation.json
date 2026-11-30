@@ -1,0 +1,51 @@
+{
+  "mode": "voice-escalation",
+  "requested": 1,
+  "results": [
+    {
+      "prompt": "What's my email address",
+      "visibleMs": 1885,
+      "firstAudioMs": 3313,
+      "spoken": " Your email on file is asha at example dot test.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "caseNumber": 1001
+    },
+    {
+      "prompt": "Please escalate my card dispute",
+      "visibleMs": 1898,
+      "firstAudioMs": 3972,
+      "spoken": " I can read that: case number one zero zero one for payment reference C A R D two four five is open. To send it to a servicing supervisor, say “I confirm.”",
+      "correctCard": true,
+      "spokenVerified": true,
+      "caseNumber": 1001
+    },
+    {
+      "prompt": "I confirm the escalation",
+      "visibleMs": 2330,
+      "firstAudioMs": 3669,
+      "spoken": " I’ve sent case one zero zero one for payment reference C A R D two four five to a servicing supervisor. Its status is escalated.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "caseNumber": 1001
+    },
+    {
+      "prompt": "I confirm",
+      "visibleMs": 2567,
+      "firstAudioMs": 3784,
+      "spoken": " A servicing supervisor already has case one zero zero one, and its status is escalated.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "caseNumber": 1001
+    },
+    {
+      "prompt": "Show me my interaction history",
+      "visibleMs": 2087,
+      "firstAudioMs": 3855,
+      "spoken": " On twenty eight November, your latest recorded interaction was by voice. It says: escalated case one zero zero one for payment reference C A R D two four five to a servicing supervisor. The previous entry says, checked contact details on file.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "caseNumber": 1001
+    }
+  ]
+}

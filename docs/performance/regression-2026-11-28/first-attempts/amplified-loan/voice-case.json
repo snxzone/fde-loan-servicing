@@ -1,0 +1,370 @@
+{
+  "mode": "voice-case",
+  "requested": 1,
+  "results": [
+    {
+      "error": "TimeoutError: locator.waitFor: Timeout 35000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('heading', { name: 'Dispute received' }) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "time": 35938.59999999404,
+          "type": "session.output_transcript.delta",
+          "delta": " eight",
+          "start": 32600,
+          "end": 32800
+        },
+        {
+          "time": 36353.70000001788,
+          "type": "session.output_transcript.delta",
+          "delta": " zero",
+          "start": 33000,
+          "end": 33200
+        },
+        {
+          "time": 36736.09999999404,
+          "type": "session.output_transcript.delta",
+          "delta": " four",
+          "start": 33400,
+          "end": 33600
+        },
+        {
+          "time": 37382.80000001192,
+          "type": "session.output_transcript.delta",
+          "delta": " is",
+          "start": 34000,
+          "end": 34200
+        },
+        {
+          "time": 37748.40000000596,
+          "type": "session.output_transcript.delta",
+          "delta": " still",
+          "start": 34400,
+          "end": 34600
+        },
+        {
+          "time": 38221.09999999404,
+          "type": "session.output_transcript.delta",
+          "delta": " a draft",
+          "start": 34800,
+          "end": 35000
+        },
+        {
+          "time": 38370.70000001788,
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 35000,
+          "end": 35200
+        },
+        {
+          "time": 39187.80000001192,
+          "type": "session.output_transcript.delta",
+          "delta": " You",
+          "start": 35800,
+          "end": 36000
+        },
+        {
+          "time": 39399,
+          "type": "session.output_transcript.delta",
+          "delta": " can ask",
+          "start": 36000,
+          "end": 36200
+        },
+        {
+          "time": 39601.40000000596,
+          "type": "session.output_transcript.delta",
+          "delta": " me",
+          "start": 36200,
+          "end": 36400
+        },
+        {
+          "time": 39792.80000001192,
+          "type": "session.output_transcript.delta",
+          "delta": " to",
+          "start": 36400,
+          "end": 36600
+        },
+        {
+          "time": 40003.80000001192,
+          "type": "session.output_transcript.delta",
+          "delta": " read",
+          "start": 36600,
+          "end": 36800
+        },
+        {
+          "time": 40184.20000001788,
+          "type": "session.output_transcript.delta",
+          "delta": " the",
+          "start": 36800,
+          "end": 37000
+        },
+        {
+          "time": 40345.90000000596,
+          "type": "session.output_transcript.delta",
+          "delta": " details",
+          "start": 37000,
+          "end": 37200
+        },
+        {
+          "time": 40733.20000001788,
+          "type": "session.output_transcript.delta",
+          "delta": " again.",
+          "start": 37400,
+          "end": 37600
+        },
+        {
+          "time": 44888.80000001192,
+          "type": "session.input_transcript.delta",
+          "delta": " ",
+          "start": 41600,
+          "end": 41800
+        },
+        {
+          "time": 45035,
+          "type": "session.input_transcript.delta",
+          "delta": "Read the",
+          "start": 41800,
+          "end": 42000
+        },
+        {
+          "time": 45405,
+          "type": "session.input_transcript.delta",
+          "delta": " payment",
+          "start": 42200,
+          "end": 42400
+        },
+        {
+          "time": 45807,
+          "type": "session.input_transcript.delta",
+          "delta": " details",
+          "start": 42600,
+          "end": 42800
+        },
+        {
+          "time": 46114,
+          "type": "session.usage.updated"
+        },
+        {
+          "time": 46440.09999999404,
+          "type": "session.input_transcript.delta",
+          "delta": " again",
+          "start": 43200,
+          "end": 43400
+        },
+        {
+          "time": 46620.90000000596,
+          "type": "session.delegation.created",
+          "offset": 43400
+        },
+        {
+          "time": 47421.59999999404,
+          "type": "session.thinking.appended",
+          "start": 44200,
+          "end": 44400
+        },
+        {
+          "time": 48215,
+          "type": "session.thinking.appended",
+          "start": 45000,
+          "end": 45200
+        },
+        {
+          "time": 48624,
+          "type": "session.input_transcript.delta",
+          "delta": " I'll",
+          "start": 45400,
+          "end": 45600
+        },
+        {
+          "time": 49212.09999999404,
+          "type": "session.input_transcript.delta",
+          "delta": " confirm",
+          "start": 46000,
+          "end": 46200
+        },
+        {
+          "time": 51001.70000001788,
+          "type": "session.commentary.appended",
+          "start": 47600,
+          "end": 47800
+        },
+        {
+          "time": 51149.09999999404,
+          "type": "session.output_transcript.delta",
+          "delta": " Okay.",
+          "start": 47800,
+          "end": 48000
+        },
+        {
+          "time": 51728.20000001788,
+          "type": "session.output_transcript.delta",
+          "delta": " Once",
+          "start": 48400,
+          "end": 48600
+        },
+        {
+          "time": 52146.20000001788,
+          "type": "session.output_transcript.delta",
+          "delta": " you've",
+          "start": 48800,
+          "end": 49000
+        },
+        {
+          "time": 52322.59999999404,
+          "type": "session.output_transcript.delta",
+          "delta": " reviewed",
+          "start": 49000,
+          "end": 49200
+        },
+        {
+          "time": 52764.90000000596,
+          "type": "session.output_transcript.delta",
+          "delta": " the payment",
+          "start": 49400,
+          "end": 49600
+        },
+        {
+          "time": 53125.80000001192,
+          "type": "session.output_transcript.delta",
+          "delta": " details",
+          "start": 49800,
+          "end": 50000
+        },
+        {
+          "time": 53526.70000001788,
+          "type": "session.output_transcript.delta",
+          "delta": " on",
+          "start": 50200,
+          "end": 50400
+        },
+        {
+          "time": 54172.70000001788,
+          "type": "session.output_transcript.delta",
+          "delta": " screen",
+          "start": 50400,
+          "end": 50600
+        },
+        {
+          "time": 54589.40000000596,
+          "type": "session.output_transcript.delta",
+          "delta": " or",
+          "start": 50800,
+          "end": 51000
+        },
+        {
+          "time": 54805.20000001788,
+          "type": "session.output_transcript.delta",
+          "delta": " heard",
+          "start": 51000,
+          "end": 51200
+        },
+        {
+          "time": 55033.09999999404,
+          "type": "session.output_transcript.delta",
+          "delta": " them",
+          "start": 51200,
+          "end": 51400
+        },
+        {
+          "time": 55226.20000001788,
+          "type": "session.output_transcript.delta",
+          "delta": " aloud,",
+          "start": 51400,
+          "end": 51600
+        },
+        {
+          "time": 55627.90000000596,
+          "type": "session.output_transcript.delta",
+          "delta": " you",
+          "start": 51800,
+          "end": 52000
+        },
+        {
+          "time": 56014.80000001192,
+          "type": "session.output_transcript.delta",
+          "delta": " can confirm",
+          "start": 52200,
+          "end": 52400
+        },
+        {
+          "time": 56436.40000000596,
+          "type": "session.output_transcript.delta",
+          "delta": " by",
+          "start": 52800,
+          "end": 53000
+        },
+        {
+          "time": 56650.59999999404,
+          "type": "session.output_transcript.delta",
+          "delta": " voice.",
+          "start": 53200,
+          "end": 53400
+        },
+        {
+          "time": 61114.59999999404,
+          "type": "session.usage.updated"
+        },
+        {
+          "time": 76148.59999999404,
+          "type": "session.usage.updated"
+        }
+      ],
+      "cards": [
+        "Loan assistant\nReview your dispute\n\nPAY-804 · Loan instalment · ₹8,400.00 · ledger status failed. Borrower disputes a failed payment. Any bank debit still needs verification. Confirm to open a servicing case.\n\n2 sources",
+        "Loan assistant\nTake your time\n\nYour dispute for PAY-804 is still a draft. You can ask me to read the details again.",
+        "Loan assistant\nReview your dispute\n\nPAY-804 · Loan instalment · ₹8,400.00 · ledger status failed. Borrower disputes a failed payment. Any bank debit still needs verification. Confirm to open a servicing case.\n\nConfirm dispute\nRead payment details again\n2 sources",
+        "Loan assistant\nHow to confirm\n\nOnce you’ve reviewed the payment details on screen or heard them aloud, say “I confirm” to open the case."
+      ],
+      "audioAfterLastInput": {
+        "inputEnded": 47900.77500000596,
+        "first": 51570.59999999404,
+        "last": 57511.30000001192,
+        "samples": 247,
+        "mutes": [],
+        "muted": false,
+        "prompts": [
+          "Wait, not yet",
+          "Read the payment details again",
+          "I'll confirm"
+        ]
+      },
+      "clipPlayout": [
+        {
+          "durationMs": 9950,
+          "audibleMs": 2820,
+          "stoppedMs": 2822
+        },
+        {
+          "durationMs": 9950,
+          "audibleMs": 199,
+          "stoppedMs": 210
+        }
+      ],
+      "readbackPhases": [
+        {
+          "operation": "voice.readback.record",
+          "ms": 12518.56,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_transcript",
+          "ms": 5.51,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_audio",
+          "ms": 874.85,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.verify",
+          "ms": 13399.58,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.cache.hit",
+          "ms": 0.04,
+          "outcome": "ok"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4917 @@
+{
+  "mode": "voice",
+  "requested": 30,
+  "results": [
+    {
+      "journey": 0,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 1730,
+      "firstVerifiedTranscriptMs": 6306,
+      "syntheticOutput": " Let me pull up your servicing details. Your EMI went from 13,843 rupees 48 paise to 14,122 rupees 04 paise on loan 4812, an increase of 278 rupees 56 paise. The rate reset from 10 percent to 12 percent on 1 November, which drove the change."
+    },
+    {
+      "journey": 1,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 1527,
+      "firstVerifiedTranscriptMs": 9349,
+      "syntheticOutput": " I'll check that impact for you. As of today, prepaying 20,000 rupees on loan 4812 leaves 23 payments at the current EMI. The gross interest saved is 5,283 rupees 8 paise. The fee is 200 rupees, so the estimated net saving is 5,083 rupees 8 paise. Want me to walk through any part of that more slowly?"
+    },
+    {
+      "journey": 2,
+      "correctCard": true,
+      "audioDetected": true,
+      "firstAudioMs": 2070,
+      "firstVerifiedTranscriptMs": 10438,
+      "syntheticOutput": " Okay, pulling the last six months. I see one failed payment, reference PAY dash 804 for 8,400 rupees. If you'd like, you can tell me to dispute that specific record."
+    },
+    {
+      "journey": 0,
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(3) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " increased",
+          "start": 100200,
+          "end": 100400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " because",
+          "start": 100600,
+          "end": 100800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " your",
+          "start": 100800,
+          "end": 101000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " interest",
+          "start": 101000,
+          "end": 101200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rate",
+          "start": 101400,
+          "end": 101600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " reset",
+          "start": 101600,
+          "end": 101800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " from",
+          "start": 102000,
+          "end": 102200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 102200,
+          "end": 102400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "10",
+          "start": 102400,
+          "end": 102600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " percent",
+          "start": 102600,
+          "end": 102800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " to",
+          "start": 103000,
+          "end": 103200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 12",
+          "start": 103200,
+          "end": 103400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " percent",
+          "start": 103600,
+          "end": 103800
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " on",
+          "start": 104000,
+          "end": 104200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 1",
+          "start": 104200,
+          "end": 104400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " November,",
+          "start": 104400,
+          "end": 104600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " which",
+          "start": 105200,
+          "end": 105400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " raised",
+          "start": 105400,
+          "end": 105600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " your",
+          "start": 105800,
+          "end": 106000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " EMI",
+          "start": 106000,
+          "end": 106200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " to",
+          "start": 106200,
+          "end": 106400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 14",
+          "start": 106400,
+          "end": 106600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ",122",
+          "start": 106600,
+          "end": 106800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 108200,
+          "end": 108400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 108800,
+          "end": 109000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "04",
+          "start": 109000,
+          "end": 109200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " paise",
+          "start": 109600,
+          "end": 109800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 109800,
+          "end": 110000
+        },
+        {
+          "type": "session.usage.updated"
+        }
+      ],
+      "notice": []
+    },
+    {
+      "journey": 1,
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(3) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " payments",
+          "start": 138200,
+          "end": 138400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " at",
+          "start": 138600,
+          "end": 138800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " the current",
+          "start": 138800,
+          "end": 139000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " EMI,",
+          "start": 139200,
+          "end": 139400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " with",
+          "start": 139800,
+          "end": 140000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " estimated",
+          "start": 140000,
+          "end": 140200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " net",
+          "start": 140600,
+          "end": 140800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " savings",
+          "start": 141000,
+          "end": 141200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " of ",
+          "start": 141400,
+          "end": 141600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "5,",
+          "start": 141600,
+          "end": 141800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "083",
+          "start": 141800,
+          "end": 142000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 142800,
+          "end": 143000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 143200,
+          "end": 143400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "8",
+          "start": 143400,
+          "end": 143600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " paise",
+          "start": 143600,
+          "end": 143800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " after",
+          "start": 144200,
+          "end": 144400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " the ",
+          "start": 144600,
+          "end": 144800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "200",
+          "start": 144800,
+          "end": 145000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupee",
+          "start": 145200,
+          "end": 145400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " fee.",
+          "start": 145400,
+          "end": 145600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " I can",
+          "start": 146400,
+          "end": 146600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " also",
+          "start": 146600,
+          "end": 146800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " check",
+          "start": 146800,
+          "end": 147000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " a different",
+          "start": 147200,
+          "end": 147400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " amount",
+          "start": 147600,
+          "end": 147800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " or",
+          "start": 148000,
+          "end": 148200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " timing",
+          "start": 148200,
+          "end": 148400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " if you'd",
+          "start": 148600,
+          "end": 148800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " like.",
+          "start": 148800,
+          "end": 149000
+        },
+        {
+          "type": "session.usage.updated"
+        }
+      ],
+      "notice": []
+    },
+    {
+      "journey": 2,
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(3) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " months",
+          "start": 169600,
+          "end": 169800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " one",
+          "start": 169800,
+          "end": 170000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " failed",
+          "start": 170000,
+          "end": 170200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " payment,",
+          "start": 170400,
+          "end": 170600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " reference",
+          "start": 171000,
+          "end": 171200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " PAY",
+          "start": 171600,
+          "end": 171800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " dash",
+          "start": 172200,
+          "end": 172400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 172600,
+          "end": 172800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "804",
+          "start": 172800,
+          "end": 173000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " for",
+          "start": 173400,
+          "end": 173600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 8",
+          "start": 173800,
+          "end": 174000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ",400",
+          "start": 174000,
+          "end": 174200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 175000,
+          "end": 175200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 175200,
+          "end": 175400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " If",
+          "start": 175800,
+          "end": 176000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " you'd",
+          "start": 176200,
+          "end": 176400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " like",
+          "start": 176400,
+          "end": 176600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " to",
+          "start": 176600,
+          "end": 176800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " dispute",
+          "start": 176800,
+          "end": 177000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " that specific",
+          "start": 177200,
+          "end": 177400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " record,",
+          "start": 177800,
+          "end": 178000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " just",
+          "start": 178200,
+          "end": 178400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " say",
+          "start": 178600,
+          "end": 178800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " so",
+          "start": 178800,
+          "end": 179000
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " and",
+          "start": 179000,
+          "end": 179200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " I'll",
+          "start": 179400,
+          "end": 179600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " help",
+          "start": 179600,
+          "end": 179800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 179800,
+          "end": 180000
+        },
+        {
+          "type": "session.usage.updated"
+        }
+      ],
+      "notice": []
+    },
+    {
+      "journey": 0,
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(3) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " did my",
+          "start": 201800,
+          "end": 202000
+        },
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " EMI",
+          "start": 202200,
+          "end": 202400
+        },
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " change",
+          "start": 202600,
+          "end": 202800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " Because your",
+          "start": 202600,
+          "end": 202800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rate",
+          "start": 202800,
+          "end": 203000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " reset",
+          "start": 203200,
+          "end": 203400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " from",
+          "start": 203600,
+          "end": 203800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 10",
+          "start": 203800,
+          "end": 204000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " percent",
+          "start": 204200,
+          "end": 204400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " to ",
+          "start": 204600,
+          "end": 204800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "12",
+          "start": 204800,
+          "end": 205000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " percent",
+          "start": 205000,
+          "end": 205200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " on",
+          "start": 205400,
+          "end": 205600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 1",
+          "start": 205600,
+          "end": 205800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " November,",
+          "start": 205800,
+          "end": 206000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " which",
+          "start": 206600,
+          "end": 206800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " increased",
+          "start": 207000,
+          "end": 207200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " the",
+          "start": 207400,
+          "end": 207600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " EMI",
+          "start": 207600,
+          "end": 207800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " to",
+          "start": 207800,
+          "end": 208000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 208000,
+          "end": 208200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "14,",
+          "start": 208200,
+          "end": 208400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "122",
+          "start": 208400,
+          "end": 208600
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 209800,
+          "end": 210000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 210400,
+          "end": 210600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "04",
+          "start": 210600,
+          "end": 210800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " paise",
+          "start": 211200,
+          "end": 211400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 211400,
+          "end": 211600
+        },
+        {
+          "type": "session.usage.updated"
+        }
+      ],
+      "notice": []
+    },
+    {
+      "journey": 1,
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(3) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "ing",
+          "start": 238200,
+          "end": 238400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 238400,
+          "end": 238600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "20,",
+          "start": 238600,
+          "end": 238800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "000",
+          "start": 238800,
+          "end": 239000
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 239200,
+          "end": 239400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " leaves",
+          "start": 239600,
+          "end": 239800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 23",
+          "start": 240000,
+          "end": 240200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " payments",
+          "start": 240600,
+          "end": 240800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " at",
+          "start": 241000,
+          "end": 241200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " the current",
+          "start": 241200,
+          "end": 241400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " EMI.",
+          "start": 241600,
+          "end": 241800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " The estimated",
+          "start": 242600,
+          "end": 242800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " net",
+          "start": 243200,
+          "end": 243400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " saving",
+          "start": 243600,
+          "end": 243800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " after",
+          "start": 244000,
+          "end": 244200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " the",
+          "start": 244200,
+          "end": 244400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 244400,
+          "end": 244600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "200",
+          "start": 244600,
+          "end": 244800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupee",
+          "start": 245000,
+          "end": 245200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " fee",
+          "start": 245200,
+          "end": 245400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " is",
+          "start": 245800,
+          "end": 246000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 246000,
+          "end": 246200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "5,",
+          "start": 246200,
+          "end": 246400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "083",
+          "start": 246400,
+          "end": 246600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 247200,
+          "end": 247400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 8",
+          "start": 247800,
+          "end": 248000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " paise",
+          "start": 248000,
+          "end": 248200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 248200,
+          "end": 248400
+        },
+        {
+          "type": "session.usage.updated"
+        }
+      ],
+      "notice": []
+    },
+    {
+      "journey": 2,
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(3) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " one",
+          "start": 271800,
+          "end": 272000
+        },
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " months",
+          "start": 272000,
+          "end": 272200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " failed",
+          "start": 272200,
+          "end": 272400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " payment,",
+          "start": 272400,
+          "end": 272600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " reference",
+          "start": 273000,
+          "end": 273200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " PAY",
+          "start": 273600,
+          "end": 273800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " dash",
+          "start": 274200,
+          "end": 274400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 274800,
+          "end": 275000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "804",
+          "start": 275000,
+          "end": 275200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " for",
+          "start": 275600,
+          "end": 275800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 275800,
+          "end": 276000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "8,",
+          "start": 276000,
+          "end": 276200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "400",
+          "start": 276200,
+          "end": 276400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 277000,
+          "end": 277200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 277200,
+          "end": 277400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " If you'd",
+          "start": 278000,
+          "end": 278200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " like",
+          "start": 278200,
+          "end": 278400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " to",
+          "start": 278400,
+          "end": 278600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " dispute",
+          "start": 278600,
+          "end": 278800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " that",
+          "start": 279000,
+          "end": 279200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " record,",
+          "start": 279200,
+          "end": 279400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " just",
+          "start": 279600,
+          "end": 279800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " tell",
+          "start": 280000,
+          "end": 280200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " me",
+          "start": 280200,
+          "end": 280400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " and",
+          "start": 280400,
+          "end": 280600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " I'll",
+          "start": 280800,
+          "end": 281000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " help",
+          "start": 281000,
+          "end": 281200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " start",
+          "start": 281400,
+          "end": 281600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " that.",
+          "start": 281600,
+          "end": 281800
+        },
+        {
+          "type": "session.usage.updated"
+        }
+      ],
+      "notice": []
+    },
+    {
+      "journey": 0,
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(3) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " change",
+          "start": 304600,
+          "end": 304800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " because",
+          "start": 304800,
+          "end": 305000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " your",
+          "start": 305000,
+          "end": 305200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " interest",
+          "start": 305200,
+          "end": 305400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rate",
+          "start": 305600,
+          "end": 305800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " reset",
+          "start": 306000,
+          "end": 306200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " from",
+          "start": 306400,
+          "end": 306600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 10",
+          "start": 306600,
+          "end": 306800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " percent",
+          "start": 307000,
+          "end": 307200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " to ",
+          "start": 307400,
+          "end": 307600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "12",
+          "start": 307600,
+          "end": 307800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " percent",
+          "start": 307800,
+          "end": 308000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " on",
+          "start": 308200,
+          "end": 308400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 308400,
+          "end": 308600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "1",
+          "start": 308600,
+          "end": 308800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " November,",
+          "start": 308800,
+          "end": 309000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " which",
+          "start": 309600,
+          "end": 309800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " increased",
+          "start": 309800,
+          "end": 310000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " your",
+          "start": 310200,
+          "end": 310400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " EMI",
+          "start": 310400,
+          "end": 310600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " to",
+          "start": 310800,
+          "end": 311000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 14",
+          "start": 311000,
+          "end": 311200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ",122",
+          "start": 311200,
+          "end": 311400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 312800,
+          "end": 313000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 313200,
+          "end": 313400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "04",
+          "start": 313400,
+          "end": 313600
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " paise",
+          "start": 314200,
+          "end": 314400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 314400,
+          "end": 314600
+        },
+        {
+          "type": "session.usage.updated"
+        }
+      ],
+      "notice": []
+    },
+    {
+      "journey": 1,
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(3) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " prepay",
+          "start": 340200,
+          "end": 340400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "ing",
+          "start": 340400,
+          "end": 340600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 20",
+          "start": 340800,
+          "end": 341000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ",000",
+          "start": 341000,
+          "end": 341200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 341400,
+          "end": 341600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " leaves",
+          "start": 342000,
+          "end": 342200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 342200,
+          "end": 342400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "23",
+          "start": 342400,
+          "end": 342600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " payments",
+          "start": 342800,
+          "end": 343000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " at",
+          "start": 343400,
+          "end": 343600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " the current",
+          "start": 343600,
+          "end": 343800
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " EMI.",
+          "start": 344000,
+          "end": 344200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " The",
+          "start": 344800,
+          "end": 345000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " estimated",
+          "start": 345000,
+          "end": 345200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " net",
+          "start": 345400,
+          "end": 345600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " saving,",
+          "start": 345800,
+          "end": 346000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " after",
+          "start": 346200,
+          "end": 346400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " the",
+          "start": 346400,
+          "end": 346600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 200",
+          "start": 346600,
+          "end": 346800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupee",
+          "start": 347200,
+          "end": 347400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " fee,",
+          "start": 347400,
+          "end": 347600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " is",
+          "start": 348000,
+          "end": 348200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 5",
+          "start": 348200,
+          "end": 348400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ",083",
+          "start": 348400,
+          "end": 348600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 349200,
+          "end": 349400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 8",
+          "start": 349800,
+          "end": 350000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " paise",
+          "start": 350000,
+          "end": 350200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 350200,
+          "end": 350400
+        },
+        {
+          "type": "session.usage.updated"
+        }
+      ],
+      "notice": []
+    },
+    {
+      "journey": 2,
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(3) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " one",
+          "start": 374000,
+          "end": 374200
+        },
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " months",
+          "start": 374200,
+          "end": 374400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " failed",
+          "start": 374200,
+          "end": 374400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " payment,",
+          "start": 374600,
+          "end": 374800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " reference",
+          "start": 375200,
+          "end": 375400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " PAY",
+          "start": 375800,
+          "end": 376000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " dash",
+          "start": 376600,
+          "end": 376800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 804",
+          "start": 377000,
+          "end": 377200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " for",
+          "start": 377800,
+          "end": 378000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 378200,
+          "end": 378400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "8,",
+          "start": 378400,
+          "end": 378600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "400",
+          "start": 378600,
+          "end": 378800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 379400,
+          "end": 379600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 379600,
+          "end": 379800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " If",
+          "start": 380200,
+          "end": 380400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " you'd",
+          "start": 380400,
+          "end": 380600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " like",
+          "start": 380600,
+          "end": 380800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " to dispute",
+          "start": 380800,
+          "end": 381000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " that",
+          "start": 381400,
+          "end": 381600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " specific",
+          "start": 381600,
+          "end": 381800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " record,",
+          "start": 382000,
+          "end": 382200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " just",
+          "start": 382600,
+          "end": 382800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " say",
+          "start": 382800,
+          "end": 383000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " and",
+          "start": 383200,
+          "end": 383400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " I'll",
+          "start": 383400,
+          "end": 383600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " help",
+          "start": 383600,
+          "end": 383800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " start",
+          "start": 383800,
+          "end": 384000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " it.",
+          "start": 384200,
+          "end": 384400
+        },
+        {
+          "type": "session.usage.updated"
+        }
+      ],
+      "notice": []
+    },
+    {
+      "journey": 0,
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(3) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "8,",
+          "start": 378400,
+          "end": 378600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "400",
+          "start": 378600,
+          "end": 378800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 379400,
+          "end": 379600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 379600,
+          "end": 379800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " If",
+          "start": 380200,
+          "end": 380400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " you'd",
+          "start": 380400,
+          "end": 380600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " like",
+          "start": 380600,
+          "end": 380800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " to dispute",
+          "start": 380800,
+          "end": 381000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " that",
+          "start": 381400,
+          "end": 381600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " specific",
+          "start": 381600,
+          "end": 381800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " record,",
+          "start": 382000,
+          "end": 382200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " just",
+          "start": 382600,
+          "end": 382800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " say",
+          "start": 382800,
+          "end": 383000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " and",
+          "start": 383200,
+          "end": 383400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " I'll",
+          "start": 383400,
+          "end": 383600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " help",
+          "start": 383600,
+          "end": 383800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " start",
+          "start": 383800,
+          "end": 384000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " it.",
+          "start": 384200,
+          "end": 384400
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " Mm-mm-mm",
+          "start": 408000,
+          "end": 408200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " No rush",
+          "start": 408800,
+          "end": 409000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 409000,
+          "end": 409200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " I'm",
+          "start": 409400,
+          "end": 409600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " here",
+          "start": 409800,
+          "end": 410000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " whenever",
+          "start": 410000,
+          "end": 410200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " you're",
+          "start": 410200,
+          "end": 410400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ready.",
+          "start": 410400,
+          "end": 410600
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.usage.updated"
+        }
+      ],
+      "notice": []
+    },
+    {
+      "journey": 1,
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(3) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " you're",
+          "start": 455200,
+          "end": 455400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " thinking",
+          "start": 455400,
+          "end": 455600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " about",
+          "start": 455600,
+          "end": 455800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " a different",
+          "start": 455800,
+          "end": 456000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " amount",
+          "start": 456200,
+          "end": 456400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " or",
+          "start": 456600,
+          "end": 456800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " timing,",
+          "start": 456800,
+          "end": 457000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " I",
+          "start": 457600,
+          "end": 457800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " can",
+          "start": 457800,
+          "end": 458000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " check",
+          "start": 458000,
+          "end": 458200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " that",
+          "start": 458200,
+          "end": 458400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " too.",
+          "start": 458400,
+          "end": 458600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " And",
+          "start": 459200,
+          "end": 459400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " if",
+          "start": 459400,
+          "end": 459600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " you'd",
+          "start": 459600,
+          "end": 459800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " like",
+          "start": 459800,
+          "end": 460000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " to",
+          "start": 460000,
+          "end": 460200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " proceed",
+          "start": 460200,
+          "end": 460400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " with",
+          "start": 460600,
+          "end": 460800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " any",
+          "start": 460800,
+          "end": 461000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " action,",
+          "start": 461000,
+          "end": 461200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " I'll",
+          "start": 461400,
+          "end": 461600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ask",
+          "start": 461600,
+          "end": 461800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " for your",
+          "start": 462000,
+          "end": 462200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " explicit",
+          "start": 462200,
+          "end": 462400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " confirmation",
+          "start": 462800,
+          "end": 463000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " before",
+          "start": 463400,
+          "end": 463600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " doing",
+          "start": 463800,
+          "end": 464000
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " anything.",
+          "start": 464000,
+          "end": 464200
+        }
+      ],
+      "notice": []
+    },
+    {
+      "journey": 2,
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(3) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " I see",
+          "start": 477400,
+          "end": 477600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " one",
+          "start": 477600,
+          "end": 477800
+        },
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " months",
+          "start": 477800,
+          "end": 478000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " failed",
+          "start": 478000,
+          "end": 478200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " payment,",
+          "start": 478200,
+          "end": 478400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " reference",
+          "start": 478800,
+          "end": 479000
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " PAY",
+          "start": 479400,
+          "end": 479600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " dash",
+          "start": 480000,
+          "end": 480200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 804",
+          "start": 480400,
+          "end": 480600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " for",
+          "start": 481000,
+          "end": 481200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 8",
+          "start": 481400,
+          "end": 481600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ",400",
+          "start": 481600,
+          "end": 481800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 482600,
+          "end": 482800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 482800,
+          "end": 483000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " If",
+          "start": 483400,
+          "end": 483600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " you'd like",
+          "start": 483800,
+          "end": 484000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " to",
+          "start": 484000,
+          "end": 484200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " dispute",
+          "start": 484200,
+          "end": 484400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " that",
+          "start": 484600,
+          "end": 484800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " specific",
+          "start": 484800,
+          "end": 485000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " record,",
+          "start": 485200,
+          "end": 485400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " just",
+          "start": 485800,
+          "end": 486000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " say",
+          "start": 486000,
+          "end": 486200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " and",
+          "start": 486400,
+          "end": 486600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " I'll",
+          "start": 486600,
+          "end": 486800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " help",
+          "start": 487000,
+          "end": 487200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " start",
+          "start": 487200,
+          "end": 487400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " that.",
+          "start": 487400,
+          "end": 487600
+        },
+        {
+          "type": "session.usage.updated"
+        }
+      ],
+      "notice": []
+    },
+    {
+      "journey": 0,
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(3) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " PAY",
+          "start": 479400,
+          "end": 479600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " dash",
+          "start": 480000,
+          "end": 480200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 804",
+          "start": 480400,
+          "end": 480600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " for",
+          "start": 481000,
+          "end": 481200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 8",
+          "start": 481400,
+          "end": 481600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ",400",
+          "start": 481600,
+          "end": 481800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 482600,
+          "end": 482800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 482800,
+          "end": 483000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " If",
+          "start": 483400,
+          "end": 483600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " you'd like",
+          "start": 483800,
+          "end": 484000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " to",
+          "start": 484000,
+          "end": 484200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " dispute",
+          "start": 484200,
+          "end": 484400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " that",
+          "start": 484600,
+          "end": 484800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " specific",
+          "start": 484800,
+          "end": 485000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " record,",
+          "start": 485200,
+          "end": 485400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " just",
+          "start": 485800,
+          "end": 486000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " say",
+          "start": 486000,
+          "end": 486200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " and",
+          "start": 486400,
+          "end": 486600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " I'll",
+          "start": 486600,
+          "end": 486800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " help",
+          "start": 487000,
+          "end": 487200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " start",
+          "start": 487200,
+          "end": 487400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " that.",
+          "start": 487400,
+          "end": 487600
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " Take",
+          "start": 510800,
+          "end": 511000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " your",
+          "start": 511000,
+          "end": 511200
+        },
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " Mm-mm-mm",
+          "start": 511200,
+          "end": 511400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " time.",
+          "start": 511200,
+          "end": 511400
+        },
+        {
+          "type": "session.usage.updated"
+        }
+      ],
+      "notice": []
+    },
+    {
+      "journey": 1,
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(3) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "ing",
+          "start": 545600,
+          "end": 545800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 546000,
+          "end": 546200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "20,",
+          "start": 546200,
+          "end": 546400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "000",
+          "start": 546400,
+          "end": 546600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 546800,
+          "end": 547000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " leaves",
+          "start": 547200,
+          "end": 547400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 23",
+          "start": 547600,
+          "end": 547800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " payments",
+          "start": 548000,
+          "end": 548200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " at",
+          "start": 548600,
+          "end": 548800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " the current",
+          "start": 548800,
+          "end": 549000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " EMI.",
+          "start": 549200,
+          "end": 549400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " The",
+          "start": 550200,
+          "end": 550400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " estimated",
+          "start": 550400,
+          "end": 550600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " net",
+          "start": 551000,
+          "end": 551200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " saving,",
+          "start": 551200,
+          "end": 551400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " after",
+          "start": 551800,
+          "end": 552000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " the",
+          "start": 552000,
+          "end": 552200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 200",
+          "start": 552200,
+          "end": 552400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupee",
+          "start": 552800,
+          "end": 553000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " fee,",
+          "start": 553000,
+          "end": 553200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " is",
+          "start": 553600,
+          "end": 553800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 5",
+          "start": 553800,
+          "end": 554000
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ",083",
+          "start": 554000,
+          "end": 554200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 555000,
+          "end": 555200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 555600,
+          "end": 555800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "8",
+          "start": 555800,
+          "end": 556000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " paise",
+          "start": 556000,
+          "end": 556200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 556200,
+          "end": 556400
+        },
+        {
+          "type": "session.usage.updated"
+        }
+      ],
+      "notice": []
+    },
+    {
+      "journey": 2,
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(3) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " one",
+          "start": 578800,
+          "end": 579000
+        },
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " months",
+          "start": 579000,
+          "end": 579200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " failed",
+          "start": 579200,
+          "end": 579400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " payment,",
+          "start": 579400,
+          "end": 579600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " reference",
+          "start": 580000,
+          "end": 580200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " PAY",
+          "start": 580600,
+          "end": 580800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " dash",
+          "start": 581400,
+          "end": 581600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 804",
+          "start": 581800,
+          "end": 582000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " for",
+          "start": 582400,
+          "end": 582600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 8",
+          "start": 582800,
+          "end": 583000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ",400",
+          "start": 583000,
+          "end": 583200
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 584000,
+          "end": 584200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 584200,
+          "end": 584400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " If",
+          "start": 584800,
+          "end": 585000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " you'd",
+          "start": 585000,
+          "end": 585200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " like",
+          "start": 585200,
+          "end": 585400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " to",
+          "start": 585400,
+          "end": 585600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " dispute",
+          "start": 585600,
+          "end": 585800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " that",
+          "start": 586000,
+          "end": 586200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " specific",
+          "start": 586200,
+          "end": 586400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " record,",
+          "start": 586600,
+          "end": 586800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " just",
+          "start": 587200,
+          "end": 587400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " say",
+          "start": 587400,
+          "end": 587600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " and",
+          "start": 587800,
+          "end": 588000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " I'll",
+          "start": 588200,
+          "end": 588400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " help",
+          "start": 588400,
+          "end": 588600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " start",
+          "start": 588600,
+          "end": 588800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " that.",
+          "start": 588800,
+          "end": 589000
+        },
+        {
+          "type": "session.usage.updated"
+        }
+      ],
+      "notice": []
+    },
+    {
+      "journey": 0,
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(3) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " EMI",
+          "start": 612000,
+          "end": 612200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " Because",
+          "start": 612000,
+          "end": 612200
+        },
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " change",
+          "start": 612400,
+          "end": 612600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " your",
+          "start": 612400,
+          "end": 612600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " interest",
+          "start": 612600,
+          "end": 612800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rate",
+          "start": 613000,
+          "end": 613200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " reset",
+          "start": 613400,
+          "end": 613600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " from",
+          "start": 613800,
+          "end": 614000
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 10",
+          "start": 614000,
+          "end": 614200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " percent",
+          "start": 614200,
+          "end": 614400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " to ",
+          "start": 614800,
+          "end": 615000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "12",
+          "start": 615000,
+          "end": 615200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " percent",
+          "start": 615200,
+          "end": 615400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " on ",
+          "start": 615800,
+          "end": 616000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "1",
+          "start": 616000,
+          "end": 616200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " November,",
+          "start": 616200,
+          "end": 616400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " which",
+          "start": 616800,
+          "end": 617000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " increased",
+          "start": 617200,
+          "end": 617400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " your",
+          "start": 617600,
+          "end": 617800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " EMI",
+          "start": 617800,
+          "end": 618000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " to ",
+          "start": 618200,
+          "end": 618400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "14,",
+          "start": 618400,
+          "end": 618600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "122",
+          "start": 618600,
+          "end": 618800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 620200,
+          "end": 620400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 620600,
+          "end": 620800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "04",
+          "start": 620800,
+          "end": 621000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " paise",
+          "start": 621400,
+          "end": 621600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 621600,
+          "end": 621800
+        },
+        {
+          "type": "session.usage.updated"
+        }
+      ],
+      "notice": []
+    },
+    {
+      "journey": 1,
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(3) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "083",
+          "start": 657600,
+          "end": 657800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 658400,
+          "end": 658600
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 8",
+          "start": 659000,
+          "end": 659200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " paise",
+          "start": 659400,
+          "end": 659600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 659600,
+          "end": 659800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " If",
+          "start": 660400,
+          "end": 660600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " you'd",
+          "start": 660600,
+          "end": 660800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " like",
+          "start": 660800,
+          "end": 661000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " to compare",
+          "start": 661000,
+          "end": 661200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " a different",
+          "start": 661400,
+          "end": 661600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " amount",
+          "start": 661800,
+          "end": 662000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " or",
+          "start": 662200,
+          "end": 662400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " just",
+          "start": 662600,
+          "end": 662800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " talk",
+          "start": 663000,
+          "end": 663200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " through",
+          "start": 663200,
+          "end": 663400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " what",
+          "start": 663400,
+          "end": 663600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " a pre",
+          "start": 663600,
+          "end": 663800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "payment",
+          "start": 663800,
+          "end": 664000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " would",
+          "start": 664200,
+          "end": 664400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " do,",
+          "start": 664400,
+          "end": 664600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " we",
+          "start": 665200,
+          "end": 665400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " can",
+          "start": 665400,
+          "end": 665600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " do",
+          "start": 665600,
+          "end": 665800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " that",
+          "start": 665800,
+          "end": 666000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " without",
+          "start": 666000,
+          "end": 666200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " committing",
+          "start": 666200,
+          "end": 666400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " to",
+          "start": 666600,
+          "end": 666800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " anything.",
+          "start": 666800,
+          "end": 667000
+        },
+        {
+          "type": "session.usage.updated"
+        }
+      ],
+      "notice": []
+    },
+    {
+      "journey": 2,
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(3) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " months",
+          "start": 683800,
+          "end": 684000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " failed",
+          "start": 684000,
+          "end": 684200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " payment,",
+          "start": 684200,
+          "end": 684400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " reference",
+          "start": 684800,
+          "end": 685000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " PAY",
+          "start": 685400,
+          "end": 685600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " dash",
+          "start": 686200,
+          "end": 686400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 686400,
+          "end": 686600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "804",
+          "start": 686600,
+          "end": 686800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " for",
+          "start": 687200,
+          "end": 687400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 8",
+          "start": 687600,
+          "end": 687800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ",400",
+          "start": 687800,
+          "end": 688000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 688800,
+          "end": 689000
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 689000,
+          "end": 689200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " If",
+          "start": 689600,
+          "end": 689800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " you'd",
+          "start": 689800,
+          "end": 690000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " like",
+          "start": 690000,
+          "end": 690200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " to",
+          "start": 690200,
+          "end": 690400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " dispute",
+          "start": 690400,
+          "end": 690600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " that",
+          "start": 690800,
+          "end": 691000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " specific",
+          "start": 691000,
+          "end": 691200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " record,",
+          "start": 691400,
+          "end": 691600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " just",
+          "start": 692000,
+          "end": 692200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " say",
+          "start": 692200,
+          "end": 692400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " and",
+          "start": 692600,
+          "end": 692800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " I'll",
+          "start": 693000,
+          "end": 693200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " help",
+          "start": 693200,
+          "end": 693400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " start",
+          "start": 693400,
+          "end": 693600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " that.",
+          "start": 693600,
+          "end": 693800
+        },
+        {
+          "type": "session.usage.updated"
+        }
+      ],
+      "notice": []
+    },
+    {
+      "journey": 0,
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(3) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " Because",
+          "start": 715000,
+          "end": 715200
+        },
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " change",
+          "start": 715200,
+          "end": 715400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " your",
+          "start": 715200,
+          "end": 715400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " interest",
+          "start": 715400,
+          "end": 715600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rate",
+          "start": 715800,
+          "end": 716000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " reset",
+          "start": 716000,
+          "end": 716200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " from",
+          "start": 716600,
+          "end": 716800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 10",
+          "start": 716800,
+          "end": 717000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " percent",
+          "start": 717200,
+          "end": 717400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " to ",
+          "start": 717600,
+          "end": 717800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "12",
+          "start": 717800,
+          "end": 718000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " percent",
+          "start": 718200,
+          "end": 718400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " on",
+          "start": 718600,
+          "end": 718800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 718800,
+          "end": 719000
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "1 November",
+          "start": 719000,
+          "end": 719200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ",",
+          "start": 719200,
+          "end": 719400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " which",
+          "start": 719800,
+          "end": 720000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " increased",
+          "start": 720200,
+          "end": 720400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " your",
+          "start": 720600,
+          "end": 720800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " EMI",
+          "start": 720800,
+          "end": 721000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " to",
+          "start": 721200,
+          "end": 721400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 14",
+          "start": 721400,
+          "end": 721600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ",122",
+          "start": 721600,
+          "end": 721800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 723200,
+          "end": 723400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 723800,
+          "end": 724000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "04",
+          "start": 724000,
+          "end": 724200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " paise",
+          "start": 724600,
+          "end": 724800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 724800,
+          "end": 725000
+        },
+        {
+          "type": "session.usage.updated"
+        }
+      ],
+      "notice": []
+    },
+    {
+      "journey": 1,
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(3) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "ing",
+          "start": 749400,
+          "end": 749600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 20",
+          "start": 749800,
+          "end": 750000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ",000",
+          "start": 750000,
+          "end": 750200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 750400,
+          "end": 750600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " leaves",
+          "start": 751000,
+          "end": 751200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 751200,
+          "end": 751400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "23",
+          "start": 751400,
+          "end": 751600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " payments",
+          "start": 751800,
+          "end": 752000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " at the",
+          "start": 752400,
+          "end": 752600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " current",
+          "start": 752600,
+          "end": 752800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " EMI.",
+          "start": 753000,
+          "end": 753200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " The",
+          "start": 753800,
+          "end": 754000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " estimated",
+          "start": 754000,
+          "end": 754200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " net",
+          "start": 754400,
+          "end": 754600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " saving,",
+          "start": 754800,
+          "end": 755000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " after",
+          "start": 755400,
+          "end": 755600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " the ",
+          "start": 755600,
+          "end": 755800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "200",
+          "start": 755800,
+          "end": 756000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupee",
+          "start": 756200,
+          "end": 756400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " fee,",
+          "start": 756600,
+          "end": 756800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " is",
+          "start": 757000,
+          "end": 757200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 757200,
+          "end": 757400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "5,",
+          "start": 757400,
+          "end": 757600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "083",
+          "start": 757600,
+          "end": 757800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 758600,
+          "end": 758800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 759000,
+          "end": 759200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "8",
+          "start": 759200,
+          "end": 759400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " paise",
+          "start": 759400,
+          "end": 759600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 759600,
+          "end": 759800
+        },
+        {
+          "type": "session.usage.updated"
+        }
+      ],
+      "notice": []
+    },
+    {
+      "journey": 2,
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(3) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " months",
+          "start": 782000,
+          "end": 782200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " one",
+          "start": 782000,
+          "end": 782200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " failed",
+          "start": 782200,
+          "end": 782400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " payment,",
+          "start": 782400,
+          "end": 782600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " reference",
+          "start": 783000,
+          "end": 783200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " PAY",
+          "start": 783600,
+          "end": 783800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " dash",
+          "start": 784400,
+          "end": 784600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 804",
+          "start": 784800,
+          "end": 785000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " for",
+          "start": 785600,
+          "end": 785800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 785800,
+          "end": 786000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "8,",
+          "start": 786000,
+          "end": 786200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "400",
+          "start": 786200,
+          "end": 786400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 787000,
+          "end": 787200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 787200,
+          "end": 787400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " If",
+          "start": 788000,
+          "end": 788200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " you'd",
+          "start": 788200,
+          "end": 788400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " like",
+          "start": 788400,
+          "end": 788600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " to",
+          "start": 788600,
+          "end": 788800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " dispute",
+          "start": 788800,
+          "end": 789000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " that",
+          "start": 789200,
+          "end": 789400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " specific",
+          "start": 789400,
+          "end": 789600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " record,",
+          "start": 789800,
+          "end": 790000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " just",
+          "start": 790400,
+          "end": 790600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " say",
+          "start": 790800,
+          "end": 791000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " and",
+          "start": 791000,
+          "end": 791200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " I'll",
+          "start": 791400,
+          "end": 791600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " help",
+          "start": 791600,
+          "end": 791800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " start",
+          "start": 791800,
+          "end": 792000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " that.",
+          "start": 792000,
+          "end": 792200
+        },
+        {
+          "type": "session.usage.updated"
+        }
+      ],
+      "notice": []
+    },
+    {
+      "journey": 0,
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(3) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " Because",
+          "start": 813400,
+          "end": 813600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " your",
+          "start": 813600,
+          "end": 813800
+        },
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " change",
+          "start": 813800,
+          "end": 814000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " interest",
+          "start": 813800,
+          "end": 814000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rate",
+          "start": 814200,
+          "end": 814400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " reset",
+          "start": 814400,
+          "end": 814600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " from",
+          "start": 814800,
+          "end": 815000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 10",
+          "start": 815200,
+          "end": 815400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " percent",
+          "start": 815400,
+          "end": 815600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " to",
+          "start": 815800,
+          "end": 816000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 12",
+          "start": 816000,
+          "end": 816200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " percent",
+          "start": 816400,
+          "end": 816600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " on",
+          "start": 816800,
+          "end": 817000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 817000,
+          "end": 817200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "1 November",
+          "start": 817200,
+          "end": 817400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ",",
+          "start": 817400,
+          "end": 817600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " which",
+          "start": 818000,
+          "end": 818200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " increased",
+          "start": 818400,
+          "end": 818600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " your",
+          "start": 818800,
+          "end": 819000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " EMI",
+          "start": 819000,
+          "end": 819200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " to",
+          "start": 819400,
+          "end": 819600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 14",
+          "start": 819600,
+          "end": 819800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ",122",
+          "start": 819800,
+          "end": 820000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 821400,
+          "end": 821600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 822000,
+          "end": 822200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "04",
+          "start": 822200,
+          "end": 822400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " paise",
+          "start": 822800,
+          "end": 823000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 823000,
+          "end": 823200
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.usage.updated"
+        }
+      ],
+      "notice": []
+    },
+    {
+      "journey": 1,
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(3) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "ing",
+          "start": 847200,
+          "end": 847400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 20",
+          "start": 847600,
+          "end": 847800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ",000",
+          "start": 847800,
+          "end": 848000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 848200,
+          "end": 848400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " leaves",
+          "start": 848800,
+          "end": 849000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 849000,
+          "end": 849200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "23",
+          "start": 849200,
+          "end": 849400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " payments",
+          "start": 849600,
+          "end": 849800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " at the",
+          "start": 850200,
+          "end": 850400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " current",
+          "start": 850400,
+          "end": 850600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " EMI.",
+          "start": 850800,
+          "end": 851000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " The",
+          "start": 851600,
+          "end": 851800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " estimated",
+          "start": 851800,
+          "end": 852000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " net",
+          "start": 852200,
+          "end": 852400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " saving,",
+          "start": 852600,
+          "end": 852800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " after",
+          "start": 853000,
+          "end": 853200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " the",
+          "start": 853200,
+          "end": 853400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 200",
+          "start": 853400,
+          "end": 853600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupee",
+          "start": 854000,
+          "end": 854200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " fee,",
+          "start": 854200,
+          "end": 854400
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " is",
+          "start": 854800,
+          "end": 855000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 5",
+          "start": 855000,
+          "end": 855200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ",083",
+          "start": 855200,
+          "end": 855400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 856200,
+          "end": 856400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 856800,
+          "end": 857000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "8",
+          "start": 857000,
+          "end": 857200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " paise",
+          "start": 857200,
+          "end": 857400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 857400,
+          "end": 857600
+        },
+        {
+          "type": "session.usage.updated"
+        }
+      ],
+      "notice": []
+    },
+    {
+      "journey": 2,
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(3) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " months",
+          "start": 880800,
+          "end": 881000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " one",
+          "start": 880800,
+          "end": 881000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " failed",
+          "start": 881200,
+          "end": 881400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " payment,",
+          "start": 881400,
+          "end": 881600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " reference",
+          "start": 882000,
+          "end": 882200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " PAY",
+          "start": 882600,
+          "end": 882800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " dash",
+          "start": 883400,
+          "end": 883600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 804",
+          "start": 883800,
+          "end": 884000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " for",
+          "start": 884400,
+          "end": 884600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 884800,
+          "end": 885000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "8,",
+          "start": 885000,
+          "end": 885200
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "400",
+          "start": 885200,
+          "end": 885400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 886000,
+          "end": 886200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 886200,
+          "end": 886400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " If you'd",
+          "start": 887000,
+          "end": 887200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " like",
+          "start": 887200,
+          "end": 887400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " to",
+          "start": 887400,
+          "end": 887600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " dispute",
+          "start": 887600,
+          "end": 887800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " that",
+          "start": 888000,
+          "end": 888200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " specific",
+          "start": 888200,
+          "end": 888400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " record,",
+          "start": 888600,
+          "end": 888800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " just",
+          "start": 889200,
+          "end": 889400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " say",
+          "start": 889400,
+          "end": 889600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " and",
+          "start": 889800,
+          "end": 890000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " I'll",
+          "start": 890200,
+          "end": 890400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " help",
+          "start": 890400,
+          "end": 890600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " start",
+          "start": 890600,
+          "end": 890800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " that.",
+          "start": 890800,
+          "end": 891000
+        },
+        {
+          "type": "session.usage.updated"
+        }
+      ],
+      "notice": []
+    },
+    {
+      "journey": 0,
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(3) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " EMI",
+          "start": 912400,
+          "end": 912600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " Because",
+          "start": 912600,
+          "end": 912800
+        },
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " change",
+          "start": 912800,
+          "end": 913000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " your interest",
+          "start": 913000,
+          "end": 913200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rate",
+          "start": 913600,
+          "end": 913800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " reset",
+          "start": 913800,
+          "end": 914000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " from",
+          "start": 914200,
+          "end": 914400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 10",
+          "start": 914400,
+          "end": 914600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " percent",
+          "start": 914800,
+          "end": 915000
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " to ",
+          "start": 915200,
+          "end": 915400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "12",
+          "start": 915400,
+          "end": 915600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " percent",
+          "start": 915800,
+          "end": 916000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " on",
+          "start": 916200,
+          "end": 916400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 916400,
+          "end": 916600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "1 November",
+          "start": 916600,
+          "end": 916800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ",",
+          "start": 916800,
+          "end": 917000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " which",
+          "start": 917400,
+          "end": 917600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " increased",
+          "start": 917600,
+          "end": 917800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " your",
+          "start": 918200,
+          "end": 918400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " EMI",
+          "start": 918400,
+          "end": 918600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " to ",
+          "start": 918800,
+          "end": 919000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "14,",
+          "start": 919000,
+          "end": 919200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "122",
+          "start": 919200,
+          "end": 919400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 920800,
+          "end": 921000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 921400,
+          "end": 921600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "04",
+          "start": 921600,
+          "end": 921800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " paise",
+          "start": 922200,
+          "end": 922400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 922400,
+          "end": 922600
+        },
+        {
+          "type": "session.usage.updated"
+        }
+      ],
+      "notice": []
+    },
+    {
+      "journey": 1,
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(3) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " prepay",
+          "start": 948200,
+          "end": 948400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "ing",
+          "start": 948400,
+          "end": 948600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 20",
+          "start": 949000,
+          "end": 949200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ",000",
+          "start": 949200,
+          "end": 949400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 949600,
+          "end": 949800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " leaves",
+          "start": 950000,
+          "end": 950200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 950400,
+          "end": 950600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "23",
+          "start": 950600,
+          "end": 950800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " payments",
+          "start": 951000,
+          "end": 951200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " at",
+          "start": 951400,
+          "end": 951600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " the current",
+          "start": 951600,
+          "end": 951800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " EMI.",
+          "start": 952000,
+          "end": 952200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " The",
+          "start": 952800,
+          "end": 953000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " estimated",
+          "start": 953000,
+          "end": 953200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " net",
+          "start": 953600,
+          "end": 953800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " saving,",
+          "start": 953800,
+          "end": 954000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " after",
+          "start": 954400,
+          "end": 954600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " the",
+          "start": 954600,
+          "end": 954800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 200",
+          "start": 954800,
+          "end": 955000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupee",
+          "start": 955200,
+          "end": 955400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " fee,",
+          "start": 955600,
+          "end": 955800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " is",
+          "start": 956200,
+          "end": 956400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 5",
+          "start": 956400,
+          "end": 956600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ",083",
+          "start": 956600,
+          "end": 956800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 957600,
+          "end": 957800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 958200,
+          "end": 958400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "8",
+          "start": 958400,
+          "end": 958600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " paise",
+          "start": 958600,
+          "end": 958800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 958800,
+          "end": 959000
+        },
+        {
+          "type": "session.usage.updated"
+        }
+      ],
+      "notice": []
+    },
+    {
+      "journey": 2,
+      "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('article').nth(3) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " estimated",
+          "start": 953000,
+          "end": 953200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " net",
+          "start": 953600,
+          "end": 953800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " saving,",
+          "start": 953800,
+          "end": 954000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " after",
+          "start": 954400,
+          "end": 954600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " the",
+          "start": 954600,
+          "end": 954800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 200",
+          "start": 954800,
+          "end": 955000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupee",
+          "start": 955200,
+          "end": 955400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " fee,",
+          "start": 955600,
+          "end": 955800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " is",
+          "start": 956200,
+          "end": 956400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " 5",
+          "start": 956400,
+          "end": 956600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ",083",
+          "start": 956600,
+          "end": 956800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " rupees",
+          "start": 957600,
+          "end": 957800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ",
+          "start": 958200,
+          "end": 958400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "8",
+          "start": 958400,
+          "end": 958600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " paise",
+          "start": 958600,
+          "end": 958800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 958800,
+          "end": 959000
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " Uh-uh",
+          "start": 980200,
+          "end": 980400
+        },
+        {
+          "type": "session.input_transcript.delta",
+          "delta": "-uh-",
+          "start": 980400,
+          "end": 980600
+        },
+        {
+          "type": "session.input_transcript.delta",
+          "delta": "uh",
+          "start": 980600,
+          "end": 980800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " No",
+          "start": 982000,
+          "end": 982200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " problem.",
+          "start": 982200,
+          "end": 982400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " I'm",
+          "start": 982800,
+          "end": 983000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " here",
+          "start": 983200,
+          "end": 983400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " whenever",
+          "start": 983400,
+          "end": 983600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " you're",
+          "start": 983800,
+          "end": 984000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " ready.",
+          "start": 984000,
+          "end": 984200
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.usage.updated"
+        }
+      ],
+      "notice": []
+    }
+  ]
+}

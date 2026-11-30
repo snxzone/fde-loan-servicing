@@ -1,0 +1,61 @@
+{
+  "mode": "voice-case",
+  "requested": 1,
+  "results": [
+    {
+      "correctCard": true,
+      "payment": "CARD-245",
+      "slowBackend": true,
+      "playbackEchoGain": 1.5,
+      "playbackEchoDelayMs": 275,
+      "paymentLookupsMs": [
+        762.77,
+        759.84
+      ],
+      "verificationMs": [
+        13810.78
+      ],
+      "readbackPhases": [
+        {
+          "operation": "voice.readback.record",
+          "ms": 13072.7,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_transcript",
+          "ms": 5.73,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_audio",
+          "ms": 731.91,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.verify",
+          "ms": 13810.78,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.cache.hit",
+          "ms": 0.01,
+          "outcome": "ok"
+        }
+      ],
+      "questionEndToPreviewMs": 2174,
+      "questionEndToFirstReadbackAudioMs": 15974,
+      "replayRequestEndToFirstAudioMs": 1650,
+      "readbackAudioDurationMs": 9250,
+      "interruptedLocalPlayoutMs": 305,
+      "blockedSpokenConfirmationDuringReadback": true,
+      "caseOpenedOnlyAfterExplicitConfirmation": true,
+      "caseAuditRows": 1,
+      "spokenReadback": true,
+      "spokenConfirmation": true,
+      "receiptRecovered": true,
+      "spokenStatus": true,
+      "statusTranscript": " It’s still open. Your dispute for payment CARD two forty five is open, and the case reference is in the chat.",
+      "statusPlayoutSpanMs": 6937
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "mode": "voice-case",
+  "requested": 1,
+  "results": [
+    {
+      "correctCard": true,
+      "payment": "CARD-245",
+      "slowBackend": true,
+      "playbackEchoGain": 1.5,
+      "callerPauseGain": 0.65,
+      "playbackEchoDelayMs": 275,
+      "paymentLookupsMs": [
+        762.63,
+        763.13
+      ],
+      "verificationMs": [
+        13736.54
+      ],
+      "readbackPhases": [
+        {
+          "operation": "voice.readback.record",
+          "ms": 12849.24,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_transcript",
+          "ms": 3.01,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_audio",
+          "ms": 884.01,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.verify",
+          "ms": 13736.54,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.cache.hit",
+          "ms": 0.04,
+          "outcome": "ok"
+        }
+      ],
+      "questionEndToPreviewMs": 2671,
+      "questionEndToFirstReadbackAudioMs": 16411,
+      "replayRequestEndToFirstAudioMs": 1897,
+      "readbackAudioDurationMs": 9750,
+      "interruptedLocalPlayoutMs": 68,
+      "nonConsentPausedWithoutSubmitting": true,
+      "confirmedDuringReadback": true,
+      "filedReviewReplayed": true,
+      "confirmToReceiptMs": 3086,
+      "firstConfirmation": " Your dispute is open for payment reference CARD two four five, and the case reference is in the chat.",
+      "repeatedConfirmation": " You’ve already confirmed that card dispute and your case is open. Can I help you with anything else?",
+      "caseOpenedOnlyAfterExplicitConfirmation": true,
+      "caseAuditRows": 1,
+      "spokenReadback": true,
+      "spokenConfirmation": true,
+      "receiptRecovered": true,
+      "spokenStatus": true,
+      "statusTranscript": " Your dispute for payment reference C A R D two four five is open. The case reference is in the chat.",
+      "statusPlayoutSpanMs": 7460
+    }
+  ]
+}

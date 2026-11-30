@@ -1,0 +1,297 @@
+{
+  "date": "2026-11-26",
+  "environment": "Chrome with synthetic speech over live GPT WebRTC. Each conversation used a local Payments mock with a 750 ms delay.",
+  "runs": {
+    "loanDuringReplay": {
+      "correctCard": true,
+      "payment": "PAY-804",
+      "slowBackend": true,
+      "playbackEchoGain": 0.65,
+      "playbackEchoDelayMs": 115,
+      "paymentLookupsMs": [
+        765.33,
+        763.78
+      ],
+      "verificationMs": [
+        13417.45
+      ],
+      "readbackPhases": [
+        {
+          "operation": "voice.readback.record",
+          "ms": 11581.32,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_transcript",
+          "ms": 5.35,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_audio",
+          "ms": 1830.49,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.verify",
+          "ms": 13417.45,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.cache.hit",
+          "ms": 0.03,
+          "outcome": "ok"
+        }
+      ],
+      "questionEndToPreviewMs": 1892,
+      "questionEndToFirstReadbackAudioMs": 15487,
+      "replayRequestEndToFirstAudioMs": 1357,
+      "readbackAudioDurationMs": 9250,
+      "interruptedLocalPlayoutMs": 140,
+      "nonConsentPausedWithoutSubmitting": true,
+      "confirmedDuringReadback": true,
+      "filedReviewReplayed": true,
+      "confirmToReceiptMs": 2578,
+      "firstConfirmation": " Your dispute for payment PAY dash eight zero four is open, and the case reference is in the chat. Anything else you’d like to check while we’re here?",
+      "repeatedConfirmation": " You’ve already confirmed that dispute and your case is open. Anything else you’d like to go over?",
+      "caseOpenedOnlyAfterExplicitConfirmation": true,
+      "caseAuditRows": 1,
+      "spokenReadback": true,
+      "spokenConfirmation": true,
+      "receiptRecovered": true,
+      "spokenStatus": true,
+      "statusTranscript": " You already confirmed the dispute earlier, and it’s open. What’s your next question?",
+      "statusPlayoutSpanMs": 4999
+    },
+    "cardBeforeAudio": {
+      "scenario": "Correct the loan to a card and confirm while read-back is preparing",
+      "correctCard": true,
+      "paymentDelayMs": 750,
+      "confirmToReceiptMs": 3072,
+      "audioClipsPlayed": 0,
+      "firstConfirmation": " two I'll mark that, one sec. Your dispute for payment card two forty five is open, and the case reference is in the chat.",
+      "firstRepeat": " You already confirmed that dispute, and your case is open. Anything else I can help with?",
+      "secondRepeat": " That's already confirmed. You can ask for the case reference anytime. Anything else you'd like to check?",
+      "records": [
+        {
+          "payment": "CARD-245",
+          "cases": 1,
+          "audit_rows": 1
+        }
+      ]
+    },
+    "cardDuringReplay": {
+      "correctCard": true,
+      "payment": "CARD-245",
+      "slowBackend": true,
+      "playbackEchoGain": 1.5,
+      "playbackEchoDelayMs": 275,
+      "paymentLookupsMs": [
+        760.25,
+        767.85
+      ],
+      "verificationMs": [
+        14010.45
+      ],
+      "readbackPhases": [
+        {
+          "operation": "voice.readback.record",
+          "ms": 13074.17,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_transcript",
+          "ms": 7.07,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_audio",
+          "ms": 928.95,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.verify",
+          "ms": 14010.45,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.cache.hit",
+          "ms": 0.02,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.cache.hit",
+          "ms": 0.01,
+          "outcome": "ok"
+        }
+      ],
+      "questionEndToPreviewMs": 2153,
+      "questionEndToFirstReadbackAudioMs": 16437,
+      "replayRequestEndToFirstAudioMs": 1640,
+      "readbackAudioDurationMs": 8550,
+      "interruptedLocalPlayoutMs": 229,
+      "nonConsentPausedWithoutSubmitting": true,
+      "confirmedDuringReadback": true,
+      "filedReviewReplayed": true,
+      "confirmToReceiptMs": 3076,
+      "firstConfirmation": " Got it, you've confirmed the payment and your dispute is open. Your case reference is in the chat.",
+      "repeatedConfirmation": " You're all set. You already confirmed and your case is open. Anything else I can help you with?",
+      "caseOpenedOnlyAfterExplicitConfirmation": true,
+      "caseAuditRows": 1,
+      "spokenReadback": true,
+      "spokenConfirmation": true,
+      "receiptRecovered": true,
+      "spokenStatus": true,
+      "statusTranscript": " It’s open, and the case reference is in the chat.",
+      "statusPlayoutSpanMs": 2581
+    },
+    "loanAmplifiedPass": {
+      "correctCard": true,
+      "payment": "PAY-804",
+      "slowBackend": true,
+      "playbackEchoGain": 1.5,
+      "playbackEchoDelayMs": 275,
+      "paymentLookupsMs": [
+        758.76,
+        764.53
+      ],
+      "verificationMs": [
+        13131.66
+      ],
+      "readbackPhases": [
+        {
+          "operation": "voice.readback.record",
+          "ms": 12410.22,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_transcript",
+          "ms": 6.64,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.check_audio",
+          "ms": 714.58,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.verify",
+          "ms": 13131.66,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.cache.hit",
+          "ms": 0.03,
+          "outcome": "ok"
+        },
+        {
+          "operation": "voice.readback.cache.hit",
+          "ms": 0.17,
+          "outcome": "ok"
+        }
+      ],
+      "questionEndToPreviewMs": 2388,
+      "questionEndToFirstReadbackAudioMs": 15721,
+      "replayRequestEndToFirstAudioMs": 1859,
+      "readbackAudioDurationMs": 8850,
+      "interruptedLocalPlayoutMs": 237,
+      "nonConsentPausedWithoutSubmitting": true,
+      "confirmedDuringReadback": true,
+      "confirmToReceiptMs": 3588,
+      "firstConfirmation": " Your dispute for payment eight-o-four is open, and the case reference is in the chat. Anything else you’d like to check?",
+      "repeatedConfirmation": " You’ve already confirmed the dispute and your case is open. Anything else I can help with?",
+      "caseOpenedOnlyAfterExplicitConfirmation": true,
+      "caseAuditRows": 1,
+      "spokenReadback": true,
+      "spokenConfirmation": true,
+      "receiptRecovered": true,
+      "spokenStatus": true,
+      "statusTranscript": " It's open. Your dispute for payment PAY dash eight zero four is open, and your case reference is in the chat.",
+      "statusPlayoutSpanMs": 7079
+    }
+  },
+  "developmentFailures": {
+    "loanAmplifiedSlowStop": {
+      "error": "AssertionError [ERR_ASSERTION]: Local audio did not stop quickly enough",
+      "lastInput": [
+        " debited",
+        " Not",
+        " yet"
+      ],
+      "lastHeadings": [
+        "Review your dispute",
+        "Take your time"
+      ],
+      "clipPlayout": [
+        {
+          "durationMs": 9450,
+          "audibleMs": 3402,
+          "stoppedMs": 3410
+        }
+      ]
+    },
+    "loanAmplifiedPause": {
+      "error": "TimeoutError: locator.waitFor: Timeout 25000ms exceeded.\nCall log:\n  - waiting for getByRole('heading', { name: 'Take your time' }) to be visible",
+      "lastInput": [
+        " debited",
+        " Hey wa—not",
+        " yet"
+      ],
+      "lastHeadings": [
+        "Review your dispute"
+      ],
+      "clipPlayout": [
+        {
+          "durationMs": 9350,
+          "audibleMs": 2940,
+          "stoppedMs": 2945
+        }
+      ]
+    },
+    "missingDelegation": {
+      "error": "TimeoutError: locator.waitFor: Timeout 35000ms exceeded.\nCall log:\n  - waiting for getByRole('heading', { name: 'Dispute received' }) to be visible",
+      "lastInput": [
+        " again",
+        " I",
+        " confirm"
+      ],
+      "lastHeadings": [
+        "Review your dispute",
+        "Take your time",
+        "Review your dispute",
+        "Review your dispute"
+      ],
+      "clipPlayout": [
+        {
+          "durationMs": 9350,
+          "audibleMs": 3559,
+          "stoppedMs": 3791
+        },
+        {
+          "durationMs": 9350,
+          "audibleMs": 8880,
+          "stoppedMs": null
+        },
+        {
+          "durationMs": 9350,
+          "audibleMs": 200,
+          "stoppedMs": 208
+        }
+      ]
+    },
+    "repeatAudioUnverified": {
+      "error": "AssertionError [ERR_ASSERTION]: Repeat acknowledgement was silent",
+      "lastInput": [
+        " confirm",
+        " I",
+        " confirm"
+      ],
+      "lastHeadings": [
+        "Review your dispute",
+        "Review your dispute",
+        "Dispute received",
+        "Already confirmed",
+        "Already confirmed"
+      ]
+    }
+  }
+}

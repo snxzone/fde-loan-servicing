@@ -1,0 +1,54 @@
+{
+  "mode": "options-faults",
+  "requested": 1,
+  "results": [
+    {
+      "prompt": "What are my options?",
+      "visibleMs": 235,
+      "correctCard": true,
+      "borrower": "asha",
+      "case": "loan options",
+      "sources": [
+        "SCH-03",
+        "PP-03",
+        "PAY-804"
+      ]
+    },
+    {
+      "prompt": "What are my options?",
+      "visibleMs": 253,
+      "correctCard": true,
+      "borrower": "asha"
+    },
+    {
+      "prompt": "What are my options?",
+      "visibleMs": 1400,
+      "correctCard": true,
+      "borrower": "asha"
+    },
+    {
+      "prompt": "What are my options?",
+      "visibleMs": 117,
+      "correctCard": true,
+      "borrower": "dev",
+      "case": "loan options",
+      "sources": [
+        "SCH-12",
+        "PP-03",
+        "PAY-901"
+      ]
+    },
+    {
+      "prompt": "What are my options?",
+      "visibleMs": 207,
+      "correctCard": true,
+      "borrower": "dev"
+    },
+    {
+      "prompt": "What are my options?",
+      "visibleMs": 1335,
+      "correctCard": true,
+      "borrower": "dev"
+    }
+  ]
+}

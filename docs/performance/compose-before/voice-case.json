@@ -1,0 +1,151 @@
+{
+  "mode": "voice-case",
+  "requested": 1,
+  "results": [
+    {
+      "error": "TimeoutError: locator.waitFor: Timeout 35000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('heading', { name: 'Review your dispute' }) to be visible\u001b[22m\n",
+      "events": [
+        {
+          "type": "session.started"
+        },
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " I",
+          "start": 5200,
+          "end": 5400
+        },
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " want to",
+          "start": 5400,
+          "end": 5600
+        },
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " dispute my",
+          "start": 6000,
+          "end": 6200
+        },
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " failed",
+          "start": 6400,
+          "end": 6600
+        },
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " loan",
+          "start": 6800,
+          "end": 7000
+        },
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " payment",
+          "start": 7200,
+          "end": 7400
+        },
+        {
+          "type": "session.delegation.created",
+          "offset": 7400
+        },
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " .My",
+          "start": 8400,
+          "end": 8600
+        },
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " bank",
+          "start": 8600,
+          "end": 8800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " Mm-h",
+          "start": 8600,
+          "end": 8800
+        },
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " says",
+          "start": 8800,
+          "end": 9000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": "mm.",
+          "start": 8800,
+          "end": 9000
+        },
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " I",
+          "start": 9000,
+          "end": 9200
+        },
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " was",
+          "start": 9200,
+          "end": 9400
+        },
+        {
+          "type": "session.input_transcript.delta",
+          "delta": " debited",
+          "start": 9600,
+          "end": 9800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " Okay",
+          "start": 9600,
+          "end": 9800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " —",
+          "start": 10000,
+          "end": 10200
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " I’ll",
+          "start": 10200,
+          "end": 10400
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " check",
+          "start": 10400,
+          "end": 10600
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " that",
+          "start": 10600,
+          "end": 10800
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": " payment",
+          "start": 10800,
+          "end": 11000
+        },
+        {
+          "type": "session.output_transcript.delta",
+          "delta": ".",
+          "start": 11000,
+          "end": 11200
+        },
+        {
+          "type": "session.usage.updated"
+        },
+        {
+          "type": "session.usage.updated"
+        }
+      ],
+      "cards": []
+    }
+  ]
+}

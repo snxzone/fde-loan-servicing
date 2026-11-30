@@ -1,0 +1,128 @@
+{
+  "mode": "voice-account",
+  "requested": 1,
+  "results": [
+    {
+      "prompt": "What are my options",
+      "visibleMs": 1700,
+      "firstAudioMs": 3216,
+      "spoken": " You can keep your monthly instalment of fourteen thousand one hundred twenty-two rupees and four paise. You can prepay part of your loan for a fee of one percent of the amount you prepay. I couldn't verify terms for a full payoff or a penalty waiver. I can also review the failed payment on your account.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "asha",
+      "case": "loan options",
+      "sources": [
+        "SCH-03",
+        "PP-03",
+        "PAY-804"
+      ],
+      "audibleTranscript": "You can keep your monthly installment of 14,122 rupees and 4 paise. You can prepay part of your loan for a fee of 1% of the amount you prepay. I couldn't verify terms for a full payoff or a penalty waiver. I can also review the failed payment on your account."
+    },
+    {
+      "prompt": "What is my outstanding balance",
+      "visibleMs": 2024,
+      "firstAudioMs": 3555,
+      "spoken": " Your outstanding principal is three lakh rupees.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "asha"
+    },
+    {
+      "prompt": "What is my annual interest rate",
+      "visibleMs": 2091,
+      "firstAudioMs": 3792,
+      "spoken": " Your current annual interest rate is twelve percent.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "asha"
+    },
+    {
+      "prompt": "Show my failed payments in the last six months and explain why",
+      "visibleMs": 1948,
+      "firstAudioMs": 3421,
+      "spoken": " Your payment of eight thousand four hundred rupees is marked failed, payment reference P A Y eight zero four. The ledger shows the failure; it gives no bank decline reason or proof of a debit.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "asha"
+    },
+    {
+      "prompt": "What is my email address",
+      "visibleMs": 2353,
+      "firstAudioMs": 3927,
+      "spoken": " Email on file is asha at example dot test.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "asha"
+    },
+    {
+      "prompt": "Okay",
+      "visibleMs": 2772,
+      "firstAudioMs": 3830,
+      "spoken": " What else would you like to know?",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "asha"
+    },
+    {
+      "prompt": "What are my options",
+      "visibleMs": 1700,
+      "firstAudioMs": 2674,
+      "spoken": " You can keep your monthly instalment of eight thousand nine hundred ninety rupees, or you can prepay part of your loan for a fee of 1 percent of the amount you prepay. I wasn't able to confirm the terms for a full payoff or a penalty waiver. I can also review the failed payment on your account if you want.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "dev",
+      "case": "loan options",
+      "sources": [
+        "SCH-12",
+        "PP-03",
+        "PAY-901"
+      ],
+      "audibleTranscript": "You can keep your monthly installment of 8,990 rupees or you can prepay part of your loan for a fee of 1% of the amount you prepay. I wasn't able to confirm the terms for a full payoff or a penalty waiver. I can also review the failed payment on your account if you want."
+    },
+    {
+      "prompt": "What is my outstanding balance",
+      "visibleMs": 1519,
+      "firstAudioMs": 2232,
+      "spoken": " Your outstanding principal is one lakh eighty-five thousand rupees.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "dev"
+    },
+    {
+      "prompt": "What is my annual interest rate",
+      "visibleMs": 1575,
+      "firstAudioMs": 2734,
+      "spoken": " Your current annual interest rate is 10 percent.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "dev"
+    },
+    {
+      "prompt": "Show my failed payments in the last six months and explain why",
+      "visibleMs": 1452,
+      "firstAudioMs": 2741,
+      "spoken": " You have one failed payment of four thousand nine hundred ninety rupees, payment reference P A Y nine zero one. The ledger shows the failure, but doesn't include a bank decline reason, and there's no proof of a debit.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "dev"
+    },
+    {
+      "prompt": "What is my email address",
+      "visibleMs": 2349,
+      "firstAudioMs": 3098,
+      "spoken": " The email on file for you is dev at example dot test.",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "dev"
+    },
+    {
+      "prompt": "Okay",
+      "visibleMs": 2263,
+      "firstAudioMs": 2907,
+      "spoken": " All right. What else would you like to know?",
+      "correctCard": true,
+      "spokenVerified": true,
+      "borrower": "dev"
+    }
+  ]
+}

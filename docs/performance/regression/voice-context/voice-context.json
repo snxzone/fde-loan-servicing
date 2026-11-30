@@ -1,0 +1,40 @@
+{
+  "mode": "voice-context",
+  "requested": 1,
+  "results": [
+    {
+      "scenario": "Greeting before borrower speech",
+      "spoken": " Hello, how can I help?",
+      "audibleMs": 1121,
+      "correctCard": true,
+      "spokenVerified": true
+    },
+    {
+      "prompt": "Why did my EMI change",
+      "visibleMs": 1261,
+      "firstAudioMs": 2459,
+      "spoken": " Your loan records don’t give a reason for the change. Your EMI went up by forty rupees.",
+      "localMuteMs": 79,
+      "correctCard": true,
+      "spokenVerified": true
+    },
+    {
+      "prompt": "Can you give me the cause",
+      "visibleMs": 2072,
+      "firstAudioMs": 3034,
+      "spoken": " Your loan records don’t give a reason for the change. Your EMI went up by forty rupees.",
+      "localMuteMs": 78,
+      "correctCard": true,
+      "spokenVerified": true
+    },
+    {
+      "prompt": "Okay",
+      "visibleMs": 2270,
+      "firstAudioMs": 2884,
+      "spoken": " Sure. What else would you like to know?",
+      "localMuteMs": 55,
+      "correctCard": true,
+      "spokenVerified": true
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "mode": "loan-overview",
+  "requested": 1,
+  "results": [
+    {
+      "prompt": ", can you tell me my loan",
+      "visibleMs": 103,
+      "correctCard": true,
+      "input": ", can you tell me my loan",
+      "borrower": "asha",
+      "reply": "On loan 4812, your outstanding principal is ₹3,00,000.00. Your monthly instalment is ₹14,122.04 and your annual interest rate is 12%. Which of those would you like to look at more closely?",
+      "schedule": "SCH-03"
+    },
+    {
+      "prompt": "What can you tell me about my loan?",
+      "visibleMs": 48,
+      "correctCard": true,
+      "input": "What can you tell me about my loan?",
+      "borrower": "asha",
+      "reply": "On loan 4812, your outstanding principal is ₹3,00,000.00. Your monthly instalment is ₹14,122.04 and your annual interest rate is 12%. Which of those would you like to look at more closely?",
+      "schedule": "SCH-03"
+    },
+    {
+      "prompt": "How much do I still owe?",
+      "visibleMs": 55,
+      "correctCard": true,
+      "input": "How much do I still owe?",
+      "borrower": "asha",
+      "reply": "Your posted principal on loan 4812 is ₹3,00,000.00 as of 2026-11-26.",
+      "schedule": "SCH-03"
+    },
+    {
+      "prompt": ", can you tell me my loan",
+      "visibleMs": 59,
+      "correctCard": true,
+      "input": ", can you tell me my loan",
+      "borrower": "dev",
+      "reply": "On loan 9127, your outstanding principal is ₹1,85,000.00. Your monthly instalment is ₹8,990.00 and your annual interest rate is 10%. Which of those would you like to look at more closely?",
+      "schedule": "SCH-12"
+    },
+    {
+      "prompt": "What can you tell me about my loan?",
+      "visibleMs": 51,
+      "correctCard": true,
+      "input": "What can you tell me about my loan?",
+      "borrower": "dev",
+      "reply": "On loan 9127, your outstanding principal is ₹1,85,000.00. Your monthly instalment is ₹8,990.00 and your annual interest rate is 10%. Which of those would you like to look at more closely?",
+      "schedule": "SCH-12"
+    },
+    {
+      "prompt": "How much do I still owe?",
+      "visibleMs": 50,
+      "correctCard": true,
+      "input": "How much do I still owe?",
+      "borrower": "dev",
+      "reply": "Your posted principal on loan 9127 is ₹1,85,000.00 as of 2026-11-26.",
+      "schedule": "SCH-12"
+    }
+  ]
+}

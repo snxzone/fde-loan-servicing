@@ -1,0 +1,102 @@
+{
+  "mode": "options",
+  "requested": 1,
+  "results": [
+    {
+      "prompt": "What are my options?",
+      "visibleMs": 438,
+      "correctCard": true,
+      "borrower": "asha",
+      "case": "loan options",
+      "sources": [
+        "SCH-03",
+        "PP-03",
+        "PAY-804"
+      ]
+    },
+    {
+      "prompt": "Am I eligible for foreclosure without a penalty?",
+      "visibleMs": 54,
+      "correctCard": true,
+      "borrower": "asha"
+    },
+    {
+      "prompt": "Based on my current loan and applicable terms, what are my options?",
+      "visibleMs": 66,
+      "correctCard": true,
+      "borrower": "asha",
+      "case": "loan options",
+      "sources": [
+        "SCH-03",
+        "PP-03",
+        "PAY-804"
+      ]
+    },
+    {
+      "prompt": "Can you give me my EMI status?",
+      "visibleMs": 54,
+      "correctCard": true,
+      "borrower": "asha"
+    },
+    {
+      "prompt": "Status",
+      "visibleMs": 66,
+      "correctCard": true,
+      "borrower": "asha"
+    },
+    {
+      "prompt": "Details",
+      "visibleMs": 70,
+      "correctCard": true,
+      "borrower": "asha"
+    },
+    {
+      "prompt": "What are my options?",
+      "visibleMs": 57,
+      "correctCard": true,
+      "borrower": "dev",
+      "case": "loan options",
+      "sources": [
+        "SCH-12",
+        "PP-03",
+        "PAY-901"
+      ]
+    },
+    {
+      "prompt": "Am I eligible for foreclosure without a penalty?",
+      "visibleMs": 55,
+      "correctCard": true,
+      "borrower": "dev"
+    },
+    {
+      "prompt": "Based on my current loan and applicable terms, what are my options?",
+      "visibleMs": 52,
+      "correctCard": true,
+      "borrower": "dev",
+      "case": "loan options",
+      "sources": [
+        "SCH-12",
+        "PP-03",
+        "PAY-901"
+      ]
+    },
+    {
+      "prompt": "Can you give me my EMI status?",
+      "visibleMs": 56,
+      "correctCard": true,
+      "borrower": "dev"
+    },
+    {
+      "prompt": "Status",
+      "visibleMs": 48,
+      "correctCard": true,
+      "borrower": "dev"
+    },
+    {
+      "prompt": "Details",
+      "visibleMs": 50,
+      "correctCard": true,
+      "borrower": "dev"
+    }
+  ]
+}
